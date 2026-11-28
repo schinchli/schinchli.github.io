@@ -7,7 +7,7 @@
   // close the mobile menu after choosing a link (Bootstrap collapse)
   nav.addEventListener('click', function (e) {
     var link = e.target.closest('a');
-    if (!link || !(nav.classList.contains('show') || nav.classList.contains('collapsing'))) return;
+    if (!link || !link.getAttribute('href').startsWith('#') || !(nav.classList.contains('show') || nav.classList.contains('collapsing'))) return;
     e.preventDefault();
     var collapse = bootstrap.Collapse.getOrCreateInstance(nav);
     nav.addEventListener('hidden.bs.collapse', function () {

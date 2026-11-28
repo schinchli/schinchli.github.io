@@ -4,9 +4,9 @@
 - [Architecture practice](https://schinchli.github.io/#architecture): cloud platforms, enterprise DevSecOps and secure AI
 - [Engineering projects](https://schinchli.github.io/#projects): AWS SOW Validator and Strands Calendar Agent; educational reference implementations
 - [AWS contributions](https://schinchli.github.io/#aws-contributions): AWS Blog co-author, former trainer and architect, Community Builder (AI), AWS User Group Indore Co-lead, open-source contributor
-- [Experience](https://schinchli.github.io/#experience)
+- [Experience](https://schinchli.github.io/portfolio/#experience)
 - [Writing and open source](https://schinchli.github.io/#writing)
-- [Speaking](https://schinchli.github.io/#speaking)
+- [Speaking](https://schinchli.github.io/portfolio/#speaking)
 - [Resume (PDF)](https://schinchli.github.io/resume.pdf)
 - [Verified credentials and validity](https://www.credly.com/users/shashank-chinchli)
 - [LinkedIn](https://www.linkedin.com/in/shashankk/)
@@ -15,3 +15,13 @@
 - [Architecture note: enforce calendar rules in code](https://schinchli.github.io/writing/reliable-ai-tools/): implementation, tradeoffs and validation for AI agent tools
 
 Credentials: 13x AWS Certified, GCP and Azure certifications, CCSP. See linked credential pages for validity.
+
+- [Free AWS learning paths](https://schinchli.github.io/portfolio/#learning): Mr Cloud Architect playlists for cloud fundamentals, networking, AI Practitioner and certification tips
+- [AWS User Group Indore initiatives](https://schinchli.github.io/portfolio/#indore-initiatives): community relaunch and the free SAA-C03 bootcamp, 14 November 2026 to 2 January 2027
+- [Contribution directory](https://schinchli.github.io/portfolio/#contribution-directory): projects, articles, public GitHub PRs, GitLab contributions, talks and credentials; public PR status checked 28 November 2026
+
+- [AWS speaker, emcee and community portfolio in Bengaluru](https://schinchli.github.io/aws-community/): Shashank Chinchli — AWS Community Builder (AI), AWS User Group Indore Co-lead; initiatives, teaching, publications, public open-source contributions and session archive
+
+Shashank is based in Bengaluru (Bangalore), India. His work includes solutions architecture, solutions engineering (SE), AWS and GenAI technical speaking, community emceeing and workshop facilitation.
+
+- [Detailed career, writing, videos, mentoring and credentials](https://schinchli.github.io/portfolio/): full evidence-backed contribution record
