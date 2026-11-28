@@ -8,7 +8,7 @@ test('page loads clean with key content', async ({ page }) => {
   await expect(page).toHaveTitle(/Shashank Chinchli/);
   await expect(page.locator('h1')).toContainText('Shashank Chinchli');
   await expect(page.locator('.role-line')).toContainText('GitLab');
-  await expect(page.locator('.hero-summary')).toContainText('AWS speaker');
+  await expect(page.locator('.hero-summary')).toContainText('cloud architectures');
   await expect(page.locator('#architecture')).toContainText('Solutions engineering');
   await expect(page.locator('.contribution-grid a')).toHaveCount(6);
   expect(errors).toEqual([]);
@@ -46,12 +46,28 @@ test('mentoring proof and content tabs work', async ({ page }) => {
 
 test('AWS showcase is reachable and separates merged contributions', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('link', { name: 'AWS contributions', exact: true }).click();
+  await page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'AWS contributions', exact: true }).click();
   await expect(page).toHaveURL(/\/aws-community\/$/);
-  await expect(page.locator('h1')).toContainText('Community leadership');
-  await expect(page.locator('#leadership')).toContainText('SAA-C03');
+  await expect(page.locator('h1')).toContainText('Year by year');
+  await expect(page.locator('#year-2026')).toContainText('SAA-C03');
   await expect(page.locator('.status.merged')).toHaveCount(5);
   await expect(page.locator('.status.open')).toHaveCount(8);
+  await page.getByLabel('Community or source').selectOption('AWS User Group Indore');
+  await expect(page.locator('.host-group:visible .timeline-entry')).toHaveCount(4);
+  await expect(page.getByRole('status')).toContainText('AWS User Group Indore');
+});
+
+test('blog search, topics and original articles work', async ({ page }) => {
+  await page.goto('/blog/');
+  await page.getByRole('searchbox', { name: 'Search articles' }).fill('Indore');
+  await expect(page.getByRole('status')).toHaveText('1 article');
+  await page.getByRole('searchbox', { name: 'Search articles' }).fill('');
+  await page.getByLabel('Topic', { exact: true }).selectOption('Security');
+  await expect(page.getByRole('status')).toHaveText('3 articles');
+  await page.getByLabel('Topic', { exact: true }).selectOption('');
+  await page.getByRole('link', { name: 'Study AWS architecture with the Indore community', exact: true }).click();
+  await expect(page).toHaveURL(/\/blog\/aws-architecture-indore\/$/);
+  await expect(page.getByRole('heading', { level: 1 })).toContainText('Indore');
 });
 
 test('static files and internal links resolve', async ({ page, request }) => {
