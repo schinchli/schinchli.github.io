@@ -48,7 +48,7 @@ test('AWS showcase is reachable and separates merged contributions', async ({ pa
   await page.goto('/');
   await page.getByRole('link', { name: 'AWS contributions', exact: true }).click();
   await expect(page).toHaveURL(/\/aws-community\/$/);
-  await expect(page.locator('h1')).toContainText('Bengaluru');
+  await expect(page.locator('h1')).toContainText('Community leadership');
   await expect(page.locator('#leadership')).toContainText('SAA-C03');
   await expect(page.locator('.status.merged')).toHaveCount(5);
   await expect(page.locator('.status.open')).toHaveCount(8);
