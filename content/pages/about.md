@@ -30,7 +30,7 @@ I’m an AWS Community Builder in AI and AWS User Group Indore Co-lead. My contr
 
 [Browse my AWS contributions by year and community](/aws-community/)
 
-I have earned 13 AWS certifications and the Golden Jacket recognition. [Credly](https://www.credly.com/users/shashank-chinchli/badges) records the issuance and current validity of individual credentials.
+I have earned 14 AWS certifications and the Golden Jacket recognition. [Credly](https://www.credly.com/users/shashank-chinchli/badges) records the issuance and current validity of individual credentials.
 
 ## Connect
 

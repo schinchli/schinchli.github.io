@@ -15,7 +15,7 @@ function filterContributions(expandMatches) {
     if (expandMatches && count) year.open = true;
     total += count;
   });
-  document.getElementById('archive-count').textContent = `${total} contributions${hostFilter.value ? ' · ' + hostFilter.value : ' · all communities and sources'}`;
+  document.getElementById('archive-count').textContent = `${total} ${total === 1 ? 'contribution' : 'contributions'}${hostFilter.value ? ' · ' + hostFilter.value : ' · all communities and sources'}`;
 }
 
 function openContributionYear() {

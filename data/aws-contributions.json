@@ -18,7 +18,11 @@
         ]
       ],
       "photo": "",
-      "host": "Bangalore YugabyteDB User Group"
+      "host": "Bangalore YugabyteDB User Group",
+      "event": "Building the Memory Layer for AI Agents",
+      "location": "Yugabyte, IndiQube Orion, HSR Layout, Bengaluru",
+      "topic": "Amazon Bedrock segment within a workshop on persistent agent memory and distributed SQL",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-07-11",
@@ -30,10 +34,25 @@
         [
           "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
           "Post"
+        ],
+        [
+          "https://acd.awsugblr.in/",
+          "Community Day website"
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Bengaluru"
+      "host": "AWS User Group Bengaluru",
+      "event": "AWS Community Day Bengaluru 2026",
+      "location": "Bengaluru, India",
+      "topic": "Live whiteboarding, architecture trade-offs, deployability and AWS cost reviews",
+      "collaboration": {
+        "label": "Co-hosts",
+        "names": [
+          "Adit N Modi",
+          "Prabhu G."
+        ]
+      },
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-06",
@@ -48,7 +67,20 @@
         ]
       ],
       "photo": "",
-      "host": "GitLab technical workshops"
+      "host": "GitLab technical workshops",
+      "event": "GitLab Duo Agent Platform × Amazon Bedrock workshop",
+      "location": "Mumbai, India",
+      "topic": "Secure agentic software delivery, AI-generated pipelines, governance and DORA metrics",
+      "collaboration": {
+        "label": "Workshop team",
+        "names": [
+          "Rashi Chaubal",
+          "Ying Xin Loh",
+          "Louise Choi",
+          "Anuj Lalchandani"
+        ]
+      },
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-05-28",
@@ -67,7 +99,11 @@
         ]
       ],
       "photo": "",
-      "host": "AWS Summits & workshops"
+      "host": "AWS Summits & workshops",
+      "event": "AWS Summit Mumbai 2026 · PRT102-S",
+      "location": "Mumbai, India",
+      "topic": "GitLab Duo Agent Platform integration with Amazon Bedrock",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-05-17",
@@ -82,7 +118,17 @@
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Bhopal"
+      "host": "AWS User Group Bhopal",
+      "event": "AWS User Group Bhopal meetup",
+      "location": "Nothing Before Coffee, Bittan Market, Bhopal",
+      "topic": "Production GenAI architecture, model selection, security, latency and cost",
+      "collaboration": {
+        "label": "Also speaking",
+        "names": [
+          "Satyam Sharma"
+        ]
+      },
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-05-16",
@@ -105,7 +151,17 @@
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Indore"
+      "host": "AWS User Group Indore",
+      "event": "AWS UG Indore relaunch · Build, Ship & Scale in the Cloud",
+      "location": "Pritamlaldua Auditorium and Art Gallery, Indore",
+      "topic": "Amazon Bedrock and agents; community relaunch, cloud architecture and developer learning",
+      "collaboration": {
+        "label": "Relaunch co-host",
+        "names": [
+          "Suyog Mittal"
+        ]
+      },
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-04-23",
@@ -124,7 +180,11 @@
         ]
       ],
       "photo": "",
-      "host": "AWS Summits & workshops"
+      "host": "AWS Summits & workshops",
+      "event": "AWS Summit Bengaluru 2026 · DEV114",
+      "location": "Bengaluru, India",
+      "topic": "AI architect agent, AWS cost analysis and architecture best practices",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-04-22",
@@ -142,8 +202,19 @@
           "Post"
         ]
       ],
-      "photo": "",
-      "host": "AWS Summits & workshops"
+      "host": "AWS Summits & workshops",
+      "event": "AWS Summit Bengaluru 2026 · PRT103-S",
+      "location": "Bengaluru, India",
+      "topic": "Agentic DevSecOps with GitLab Duo Agent Platform and Amazon Bedrock",
+      "reviewed": "2026-11-28",
+      "photos": [
+        {
+          "src": "/img/community/summit-bengaluru-2026.webp",
+          "caption": "GitLab booth team · AWS Summit Bengaluru 2026",
+          "source": "https://www.linkedin.com/posts/shashankk_aws-gitlab-amazonbedrock-activity-7453233109866565632-FmcN",
+          "alt": "GitLab team at the AWS Summit Bengaluru 2026 booth"
+        }
+      ]
     },
     {
       "date": "2026-04-04",
@@ -162,7 +233,11 @@
         ]
       ],
       "photo": "",
-      "host": "CHARUSAT student community"
+      "host": "CHARUSAT student community",
+      "event": "AWS Student Community Day CHARUSAT 2026",
+      "location": "CHARUSAT, Gujarat, India",
+      "topic": "Building practical AI agents with Amazon services",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2025-12-17",
@@ -180,8 +255,32 @@
           "Faculty recap"
         ]
       ],
-      "photo": "<img class=\"timeline-photo\" src=\"/img/charusat/endowment-teaching.webp\" loading=\"lazy\" alt=\"Shashank Chinchli teaching during the CHARUSAT Endowment Chair program\">",
-      "host": "CHARUSAT student community"
+      "host": "CHARUSAT student community",
+      "event": "CHARUSAT Endowment Chair visit · 17–19 December 2025",
+      "location": "CHARUSAT, Changa, Gujarat",
+      "topic": "Cloud computing, Terraform, DevOps, CI/CD, MLOps and project architecture reviews",
+      "collaboration": {
+        "label": "Coordinated by",
+        "names": [
+          "Dr. Sanket Suthar",
+          "Sagar Patel"
+        ]
+      },
+      "reviewed": "2026-11-28",
+      "photos": [
+        {
+          "src": "/img/charusat/endowment-teaching.webp",
+          "caption": "Teaching and architecture discussions · CHARUSAT",
+          "source": "https://www.linkedin.com/posts/dr-sanket-suthar_aws-awsacademy-awscertified-activity-7408790228334993408-FYAG",
+          "alt": "Teaching and architecture discussions · CHARUSAT"
+        },
+        {
+          "src": "/img/charusat/endowment-group.webp",
+          "caption": "CHARUSAT Endowment Chair program · December 2025",
+          "source": "https://www.linkedin.com/posts/dr-sanket-suthar_aws-awsacademy-awscertified-activity-7408790228334993408-FYAG",
+          "alt": "CHARUSAT Endowment Chair program · December 2025"
+        }
+      ]
     },
     {
       "date": "2025-12-13",
@@ -200,7 +299,11 @@
         ]
       ],
       "photo": "",
-      "host": "AWS UG Women in Tech Nepal"
+      "host": "AWS UG Women in Tech Nepal",
+      "event": "AWS UG Women in Tech Nepal × Web Weekend Kathmandu",
+      "location": "SecurityPal Office, Baluwatar, Kathmandu, Nepal",
+      "topic": "RAG chatbots, Knowledge Bases, Agents for Amazon Bedrock and secure application integration",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2025-11-25",
@@ -212,10 +315,25 @@
         [
           "https://www.youtube.com/watch?v=6GJMoxCP5L4",
           "Recording"
+        ],
+        [
+          "https://www.linkedin.com/posts/hack2skill_aiforbharat-generativeai-amazonbedrock-activity-7397910571863601152-ESQ5",
+          "Organizer announcement"
         ]
       ],
-      "photo": "",
-      "host": "AI for Bharat"
+      "host": "AI for Bharat",
+      "event": "AI for Bharat · hands-on learning lab",
+      "location": "Online · 4–7 PM IST",
+      "topic": "Document summarization with Amazon Bedrock and Streamlit; foundation-model integration",
+      "reviewed": "2026-11-28",
+      "photos": [
+        {
+          "src": "/img/community/ai-for-bharat-2025.webp",
+          "caption": "Workshop announcement · Hack2skill / AI for Bharat",
+          "source": "https://www.linkedin.com/posts/hack2skill_aiforbharat-generativeai-amazonbedrock-activity-7397910571863601152-ESQ5",
+          "alt": "AI for Bharat poster announcing Shashank’s Amazon Bedrock content summarizer workshop"
+        }
+      ]
     },
     {
       "date": "2025-08-23",
@@ -237,8 +355,31 @@
           "Original photos"
         ]
       ],
-      "photo": "<img class=\"timeline-photo\" src=\"/img/aws-pune/workshop-speakers.webp\" width=\"1440\" height=\"1440\" loading=\"lazy\" alt=\"Shashank Chinchli and Deepayan Pandharkar leading the Amazon Bedrock workshop at AWS Community Day Pune\">",
-      "host": "AWS User Group Pune"
+      "host": "AWS User Group Pune",
+      "event": "AWS Community Day Pune 2025 · Annual Edition",
+      "location": "Hyatt Regency, Pune, India",
+      "topic": "Building and customizing Amazon Bedrock agents in a hands-on workshop",
+      "collaboration": {
+        "label": "Co-presenter",
+        "names": [
+          "Deepayan Pandharkar"
+        ]
+      },
+      "reviewed": "2026-11-28",
+      "photos": [
+        {
+          "src": "/img/aws-pune/workshop-speakers.webp",
+          "caption": "Workshop co-leads · Shashank Chinchli and Deepayan Pandharkar",
+          "source": "https://www.instagram.com/p/DO47QHKiVpN/",
+          "alt": "Shashank Chinchli and Deepayan Pandharkar leading the Amazon Bedrock workshop"
+        },
+        {
+          "src": "/img/aws-pune/workshop-room.webp",
+          "caption": "Hands-on learning · AWS Community Day Pune 2025",
+          "source": "https://www.instagram.com/p/DO47QHKiVpN/",
+          "alt": "Participants building Amazon Bedrock agents at the Pune workshop"
+        }
+      ]
     },
     {
       "date": "2025-01-22",
@@ -253,7 +394,11 @@
         ]
       ],
       "photo": "",
-      "host": "BeSA Cloud Academy"
+      "host": "BeSA Cloud Academy",
+      "event": "BeSA Cloud Academy",
+      "location": "Online",
+      "topic": "Bedrock foundations, Knowledge Bases, guardrails and security",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2024-05-11",
@@ -265,10 +410,18 @@
         [
           "https://www.meetup.com/awsugmum/events/300774049/",
           "Event page"
+        ],
+        [
+          "https://www.linkedin.com/posts/sanchitdilipjain_back-to-normal-mode-we-are-looking-forward-activity-7191626519239127040-WJki",
+          "Organizer announcement"
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Mumbai"
+      "host": "AWS User Group Mumbai",
+      "event": "AWS User Group Mumbai monthly meetup",
+      "location": "ITM IDM, Mumbai, India",
+      "topic": "Amazon Q and practical generative AI innovation",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2024-04-06",
@@ -284,10 +437,31 @@
         [
           "https://www.youtube.com/watch?v=4xi_btH4LBw",
           "Recording"
+        ],
+        [
+          "https://www.linkedin.com/posts/awsugmum_aws-cloud-cloudcomputing-activity-7171126915976687616-o1pi",
+          "Organizer speaker announcement"
         ]
       ],
-      "photo": "",
-      "host": "AWS User Group Mumbai"
+      "host": "AWS User Group Mumbai",
+      "event": "AWS Community Day Mumbai 2024 · Track 2",
+      "location": "Mumbai, India",
+      "topic": "Generative AI for cloud security assessment, threat detection and proactive controls",
+      "collaboration": {
+        "label": "Co-presenter",
+        "names": [
+          "Ravindra Ved"
+        ]
+      },
+      "reviewed": "2026-11-28",
+      "photos": [
+        {
+          "src": "/img/community/mumbai-2024.webp",
+          "caption": "Speaker announcement · AWS User Group Mumbai",
+          "source": "https://www.linkedin.com/posts/awsugmum_aws-cloud-cloudcomputing-activity-7171126915976687616-o1pi",
+          "alt": "AWS Community Day Mumbai 2024 speaker poster for Shashank Chinchli"
+        }
+      ]
     },
     {
       "date": "2023-03-18",
@@ -303,10 +477,31 @@
         [
           "https://www.meetup.com/awsughyd/events/291652439/",
           "Event page"
+        ],
+        [
+          "https://www.linkedin.com/posts/shashankk_aws-awscommunity-awsugindia-activity-7043457420794179584-OPFC",
+          "Speaker recap & photos"
         ]
       ],
-      "photo": "",
-      "host": "AWS User Group Hyderabad"
+      "host": "AWS User Group Hyderabad",
+      "event": "AWS Community Day Hyderabad 2023 · Track 2",
+      "location": "Hyderabad, India",
+      "topic": "Shared responsibility, NIST security functions and mapping AWS security services to cloud risks",
+      "collaboration": {
+        "label": "Co-presenter",
+        "names": [
+          "Medha Shree"
+        ]
+      },
+      "reviewed": "2026-11-28",
+      "photos": [
+        {
+          "src": "/img/community/hyderabad-2023.webp",
+          "caption": "Speaker recap · AWS Community Day Hyderabad 2023",
+          "source": "https://www.linkedin.com/posts/shashankk_aws-awscommunity-awsugindia-activity-7043457420794179584-OPFC",
+          "alt": "Photo collage from Shashank’s AWS Community Day Hyderabad 2023 recap"
+        }
+      ]
     },
     {
       "date": "2023-03-11",
@@ -325,7 +520,11 @@
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Mumbai"
+      "host": "AWS User Group Mumbai",
+      "event": "AWS UG Mumbai · Raise Your Security Posture, Session 1",
+      "location": "Online",
+      "topic": "AWS cloud security foundations",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-11-28",
@@ -348,7 +547,17 @@
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Indore"
+      "host": "AWS User Group Indore",
+      "event": "AWS UG Indore · SAA-C03 community bootcamp",
+      "location": "Online · AWS User Group Indore",
+      "topic": "Transit Gateway, Direct Connect, EC2 workload fit and purchasing options",
+      "collaboration": {
+        "label": "Community collaboration",
+        "names": [
+          "AWS Student Builder Group CHARUSAT"
+        ]
+      },
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-11-14",
@@ -375,7 +584,17 @@
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Indore"
+      "host": "AWS User Group Indore",
+      "event": "AWS UG Indore · SAA-C03 community bootcamp",
+      "location": "Online · AWS User Group Indore",
+      "topic": "Eight-week architecture study series; Week 1 AWS foundations, IAM, MFA and least privilege",
+      "collaboration": {
+        "label": "Community collaboration",
+        "names": [
+          "AWS Student Builder Group CHARUSAT"
+        ]
+      },
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-10-31",
@@ -453,11 +672,11 @@
       "host": "Technical publications"
     },
     {
-      "date": "2024",
+      "date": "2023-05-07",
       "title": "How to Improve the Security Posture of Your AWS Cloud",
       "category": "Writing",
       "role": "Author",
-      "body": "Architecture guidance for strengthening security across an AWS estate.",
+      "body": "Security guidance and takeaways from the AWS User Group Mumbai Raise Your Security Posture series.",
       "links": [
         [
           "https://www.linkedin.com/pulse/how-improve-security-posture-your-aws-cloud-shashank-chinchli",
@@ -468,11 +687,11 @@
       "host": "Technical publications"
     },
     {
-      "date": "2017-08-14",
+      "date": "2025-03",
       "title": "Build Your Own Face Recognition Service Using Amazon Rekognition",
       "category": "Writing",
-      "role": "Co-author",
-      "body": "AWS Machine Learning Blog architecture combining Rekognition, Lambda and DynamoDB.",
+      "role": "Co-author · March 2025 update",
+      "body": "Reviewed and updated the Rekognition, Lambda and DynamoDB architecture with Achintya Veer Singh and Aashi Agrawal in March 2025. The original article was published on 14 August 2017.",
       "links": [
         [
           "https://aws.amazon.com/blogs/machine-learning/build-your-own-face-recognition-service-using-amazon-rekognition/",
@@ -796,6 +1015,10 @@
         [
           "/portfolio/#also",
           "Portfolio session record"
+        ],
+        [
+          "https://www.linkedin.com/posts/shashankk_its-always-day-1-activity-7414478298417713152-Xahm",
+          "AWS chapter recap"
         ]
       ],
       "photo": "",
@@ -814,11 +1037,15 @@
         ]
       ],
       "photo": "",
-      "host": "CHARUSAT student community"
+      "host": "CHARUSAT student community",
+      "event": "AWS Cloud Club CHARUSAT Infrastructure Camp",
+      "location": "CHARUSAT, Gujarat, India",
+      "topic": "Cloud infrastructure and architecture foundations",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2023-11-04",
-      "title": "Introducing Amazon Security Lake",
+      "title": "Protecting Your Cloud Assets: Building a Secure Cloud Foundation with Amazon Security Lake",
       "category": "Speaking",
       "role": "Speaker",
       "body": "AWS Community Day Vadodara session.",
@@ -826,25 +1053,48 @@
         [
           "/portfolio/#also",
           "Portfolio session record"
+        ],
+        [
+          "https://www.linkedin.com/posts/awsugbdq_awscommunityday-vadodara2023-awsvadodara-activity-7126536621780348928-EIXi",
+          "Organizer session recap"
         ]
       ],
-      "photo": "",
-      "host": "AWS Community Day Vadodara"
+      "host": "AWS User Group Vadodara",
+      "event": "AWS Community Day Vadodara 2023",
+      "location": "Sun City Club & Resort, Vadodara",
+      "topic": "Amazon Security Lake and building a secure AWS cloud foundation",
+      "reviewed": "2026-11-28",
+      "photos": [
+        {
+          "src": "/img/community/vadodara-2023.webp",
+          "caption": "Session recap · AWS User Group Vadodara",
+          "source": "https://www.linkedin.com/posts/awsugbdq_awscommunityday-vadodara2023-awsvadodara-activity-7126536621780348928-EIXi",
+          "alt": "Organizer recap poster of Shashank presenting Amazon Security Lake at Vadodara 2023"
+        }
+      ]
     },
     {
       "date": "2023",
       "title": "AWS Community Day Nashik",
       "category": "Speaking",
       "role": "Speaker",
-      "body": "Cloud and DevOps talk recorded in the speaking portfolio.",
+      "body": "Cloud and DevOps session in the speaking portfolio; attendee recaps corroborate participation. The exact session date remains unconfirmed.",
       "links": [
         [
           "/portfolio/#also",
           "Portfolio session record"
+        ],
+        [
+          "https://in.linkedin.com/in/aastha-zade-61a2851a3",
+          "Attendee session recap"
         ]
       ],
       "photo": "",
-      "host": "AWS Community Day Nashik"
+      "host": "AWS User Group Nashik",
+      "event": "AWS Community Day Nashik 2023",
+      "location": "Nashik, India",
+      "topic": "Modern application lifecycles and DevOps on AWS",
+      "reviewed": "2026-11-28"
     },
     {
       "date": "2026-11-21",
@@ -863,7 +1113,64 @@
         ]
       ],
       "photo": "",
-      "host": "AWS User Group Indore"
+      "host": "AWS User Group Indore",
+      "event": "AWS UG Indore · SAA-C03 community bootcamp",
+      "location": "Online · AWS User Group Indore",
+      "topic": "VPCs, subnets, routing, NAT gateways, security groups and network ACLs",
+      "collaboration": {
+        "label": "Community collaboration",
+        "names": [
+          "AWS Student Builder Group CHARUSAT"
+        ]
+      },
+      "reviewed": "2026-11-28"
+    }
+  ],
+  "communities": [
+    {
+      "name": "AWS User Group Indore",
+      "archive": "https://www.awsugindore.in/",
+      "note": "Community leadership, relaunch and the SAA-C03 bootcamp"
+    },
+    {
+      "name": "AWS User Group Bengaluru",
+      "archive": "https://acd.awsugblr.in/",
+      "note": "2026 Community Day · Show Me Your Architecture"
+    },
+    {
+      "name": "AWS User Group Pune",
+      "archive": "https://acd25.awsugpune.org/",
+      "note": "2025 annual Community Day · Bedrock agents workshop"
+    },
+    {
+      "name": "AWS User Group Mumbai",
+      "archive": "https://acd.awsugmum.in/dev-page-acd/",
+      "note": "2024 Community Day and security learning sessions"
+    },
+    {
+      "name": "AWS User Group Bhopal",
+      "archive": "https://www.meetup.com/aws-user-group-bhopal/events/314584960/",
+      "note": "2026 production GenAI architecture meetup"
+    },
+    {
+      "name": "AWS User Group Hyderabad",
+      "archive": "https://awsughyd.com/acd/",
+      "note": "2023 Community Day · joint cloud security session"
+    },
+    {
+      "name": "AWS User Group Vadodara",
+      "archive": "https://www.linkedin.com/company/awsugbdq/",
+      "note": "Organizer archive · 2023 Security Lake session"
+    },
+    {
+      "name": "AWS UG Women in Tech Nepal",
+      "archive": "https://www.meetup.com/women-awsugnepal/events/312206661/",
+      "note": "2025 Kathmandu · Bedrock Knowledge Bases and Agents"
+    },
+    {
+      "name": "CHARUSAT student community",
+      "archive": "https://cspit.charusat.ac.in/club/AWS",
+      "note": "Student community programs, teaching and mentoring"
     }
   ]
 }
