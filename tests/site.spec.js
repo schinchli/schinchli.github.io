@@ -21,7 +21,7 @@ test('no horizontal overflow', async ({ page }) => {
 });
 
 test('Jeff Barr photo links to Instagram post', async ({ page }) => {
-  await page.goto('/');
+  await page.goto('/aws-community/');
   await expect(page.locator('a[href="https://www.instagram.com/p/DcFel3WNhsY/"]').first()).toBeAttached();
 });
 
