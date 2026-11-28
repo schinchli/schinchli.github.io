@@ -1,0 +1,45 @@
+# Add a blog post or custom page
+
+The site publishes static HTML on GitHub Pages. Codex can create, review, build and publish content from this repository. There is no separate web admin or paid CMS.
+
+## Blog posts
+
+Add `content/posts/my-topic.md`:
+
+```markdown
+---
+title: A clear article title
+description: A specific summary of at most 160 characters.
+date: 2026-11-28
+category: Architecture
+---
+
+Write the article here. Use Markdown headings, lists, links and code blocks.
+```
+
+It publishes at `/blog/my-topic/`. Set `draft: true` in the front matter to keep a new post out of the build. To withdraw an already published post, also remove its generated HTML and sitemap entry as part of the change.
+
+## Custom pages
+
+Add the same front matter to `content/pages/my-page.md`, with `slug: my-page`. The generated page appears at `/my-page/`. Do not reuse `blog`, `portfolio`, `aws-community` or `writing`, which are existing sections.
+
+## Build and publish
+
+```sh
+npm ci
+npm run build:content
+```
+
+Review the generated HTML, links, dates and mobile layout before committing. Commit the Markdown source and generated files, then merge into `main`; the existing GitHub Pages deployment publishes the result. The generator updates the blog index, RSS and sitemap.
+
+Example request to Codex: “Add a blog post about [topic] using these notes, preview it, and publish it to my portfolio.” For a custom page: “Create a page at /[slug]/ from this content, link it from [destination], and publish it.”
+
+## AWS contributions
+
+Edit `data/aws-contributions.json`. Each record needs a date, host/community, category, role, short context, and source links. Keep an unknown month/day unknown: `2025` is preferable to an invented full date.
+
+```sh
+python3 scripts/render-community.py
+```
+
+The archive is grouped by year, community/source, and descending date within each group. Update pull-request statuses only after checking their source.

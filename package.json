@@ -1,1 +1,11 @@
-{"private":true,"devDependencies":{"@playwright/test":"^1.50.0"}}
+{
+  "private": true,
+  "devDependencies": {
+    "@playwright/test": "^1.50.0",
+    "marked": "^18.3.0"
+  },
+  "scripts": {
+    "build:content": "node scripts/build-content.mjs",
+    "build:community": "python3 scripts/render-community.py"
+  }
+}

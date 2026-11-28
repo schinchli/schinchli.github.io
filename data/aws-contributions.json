@@ -1,0 +1,869 @@
+{
+  "updated": "2026-11-28",
+  "records": [
+    {
+      "date": "2026-09-19",
+      "title": "Building the Memory Layer for AI Agents",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "Yugabyte workshop, Bangalore YugabyteDB User Group. Presented the Amazon Bedrock segment.",
+      "links": [
+        [
+          "https://www.meetup.com/bangalore-yugabytedb-user-group/events/316349639/",
+          "Event page"
+        ],
+        [
+          "https://www.linkedin.com/posts/sidharth-5ba087172_buildwithyb-meko-workshop-activity-7509313531692089344-I2-G",
+          "Post"
+        ]
+      ],
+      "photo": "",
+      "host": "Bangalore YugabyteDB User Group"
+    },
+    {
+      "date": "2026-07-11",
+      "title": "Show Me Your Architecture track",
+      "category": "Speaking",
+      "role": "Co-host",
+      "body": "AWS Community Day Bengaluru 2026.",
+      "links": [
+        [
+          "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
+          "Post"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Bengaluru"
+    },
+    {
+      "date": "2026-06",
+      "title": "GitLab Duo Agent Platform × Amazon Bedrock workshop",
+      "category": "Speaking",
+      "role": "Co-lead",
+      "body": "Hands-on workshop for engineering teams.",
+      "links": [
+        [
+          "https://www.linkedin.com/posts/kayleefung_gitlab-gitlabduo-awsbedrock-activity-7472112757203599360-ry1J",
+          "Post"
+        ]
+      ],
+      "photo": "",
+      "host": "GitLab technical workshops"
+    },
+    {
+      "date": "2026-05-28",
+      "title": "GitLab Duo Agent Platform on Amazon Bedrock",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS Summit Mumbai, PRT102-S lightning talk.",
+      "links": [
+        [
+          "https://registration.awsevents.com/flow/awsevents/summitbom26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+          "Session catalog"
+        ],
+        [
+          "https://aws.amazon.com/events/summits/mumbai/",
+          "Summit site"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS Summits & workshops"
+    },
+    {
+      "date": "2026-05-17",
+      "title": "Building Production-Ready GenAI Apps using Amazon Bedrock",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS User Group Bhopal meetup.",
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-bhopal/events/314584960/",
+          "Event page"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Bhopal"
+    },
+    {
+      "date": "2026-05-16",
+      "title": "From Amazon Bedrock to Agents: Building Real GenAI Systems on AWS",
+      "category": "Speaking",
+      "role": "Speaker, Co-organizer",
+      "body": "AWS User Group Indore relaunch day. I also co-hosted the relaunch meetup as a co-organizer.",
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+          "Event page"
+        ],
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/314628984/",
+          "Relaunch meetup"
+        ],
+        [
+          "https://www.awsugindore.in/",
+          "AWS UG Indore"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Indore"
+    },
+    {
+      "date": "2026-04-23",
+      "title": "How I Built an AI Agent as My AWS Architect: Cost & Best Practices",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS Summit Bengaluru, DEV114, Developer Community Zone.",
+      "links": [
+        [
+          "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+          "Session catalog"
+        ],
+        [
+          "https://aws.amazon.com/events/summits/bengaluru/",
+          "Summit site"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS Summits & workshops"
+    },
+    {
+      "date": "2026-04-22",
+      "title": "Accelerating Innovation with GitLab DAP powered by Amazon Bedrock",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS Summit Bengaluru, PRT103-S lightning talk, plus GitLab booth demos.",
+      "links": [
+        [
+          "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+          "Session catalog"
+        ],
+        [
+          "https://www.linkedin.com/posts/shashankk_aws-gitlab-amazonbedrock-activity-7453233109866565632-FmcN",
+          "Post"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS Summits & workshops"
+    },
+    {
+      "date": "2026-04-04",
+      "title": "From Chatbots to Coworkers: Building Real AI Agents with Amazon",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS Student Community Day 2026, organized by AWS Cloud Clubs CHARUSAT. Session in the Agentic AI & GenAI on AWS track.",
+      "links": [
+        [
+          "https://aws-community-day-rose.vercel.app/",
+          "Event & agenda"
+        ],
+        [
+          "https://www.linkedin.com/posts/asc-charusat_awscommunityday-charusat-cloudnative-activity-7452937045955764225-TVnS",
+          "Organizer recap"
+        ]
+      ],
+      "photo": "",
+      "host": "CHARUSAT student community"
+    },
+    {
+      "date": "2025-12-17",
+      "title": "Endowment Chair: Cloud, Security and AI",
+      "category": "Teaching",
+      "role": "Endowment Chair, trainer & mentor",
+      "body": "Three-day program with KDPIT, CSPIT, CHARUSAT, documented by the AWS Student Builder Group. Sessions covered cloud computing, Terraform, DevOps, CI/CD, MLOps and AI on cloud platforms. Mentored student cloud projects with architecture reviews and feedback, contributed to hands-on workshops and career guidance, and discussed research and industry collaboration with faculty.",
+      "links": [
+        [
+          "https://cspit.charusat.ac.in/club/AWS",
+          "University activity report & gallery"
+        ],
+        [
+          "https://www.linkedin.com/posts/dr-sanket-suthar_aws-awsacademy-awscertified-activity-7408790228334993408-FYAG",
+          "Faculty recap"
+        ]
+      ],
+      "photo": "<img class=\"timeline-photo\" src=\"/img/charusat/endowment-teaching.webp\" loading=\"lazy\" alt=\"Shashank Chinchli teaching during the CHARUSAT Endowment Chair program\">",
+      "host": "CHARUSAT student community"
+    },
+    {
+      "date": "2025-12-13",
+      "title": "Building Chatbots with Amazon Bedrock Knowledge Bases and Agents",
+      "category": "Teaching",
+      "role": "Workshop lead",
+      "body": "Hands-on workshop for AWS User Group Women in Tech Nepal and Web Weekend Kathmandu.",
+      "links": [
+        [
+          "https://www.meetup.com/women-awsugnepal/events/312206661/",
+          "Event page"
+        ],
+        [
+          "https://community.wwktm.com/t/workshop-building-chatbots-with-amazon-bedrock-knowledge-bases-and-agents/40",
+          "Community page"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS UG Women in Tech Nepal"
+    },
+    {
+      "date": "2025-11-25",
+      "title": "Building a content summarizer using Amazon Bedrock",
+      "category": "Teaching",
+      "role": "Workshop lead",
+      "body": "AI for Bharat, Workshop 1.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=6GJMoxCP5L4",
+          "Recording"
+        ]
+      ],
+      "photo": "",
+      "host": "AI for Bharat"
+    },
+    {
+      "date": "2025-08-23",
+      "title": "Building Agents for Amazon Bedrock",
+      "category": "Teaching",
+      "role": "Workshop co-lead",
+      "body": "AWS Community Day Pune 2025 Annual Edition, organized by AWS User Group Pune. I co-led this hands-on workshop with Deepayan Pandharkar, guiding participants through building and customizing Amazon Bedrock agents for practical applications.",
+      "links": [
+        [
+          "https://acd25.awsugpune.org/",
+          "Event"
+        ],
+        [
+          "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7375814483681742848/",
+          "Organizer recap"
+        ],
+        [
+          "https://www.instagram.com/p/DO47QHKiVpN/",
+          "Original photos"
+        ]
+      ],
+      "photo": "<img class=\"timeline-photo\" src=\"/img/aws-pune/workshop-speakers.webp\" width=\"1440\" height=\"1440\" loading=\"lazy\" alt=\"Shashank Chinchli and Deepayan Pandharkar leading the Amazon Bedrock workshop at AWS Community Day Pune\">",
+      "host": "AWS User Group Pune"
+    },
+    {
+      "date": "2025-01-22",
+      "title": "A beginners guide to Amazon Bedrock, Amazon Bedrock Knowledge Bases, Guardrails and Security",
+      "category": "Speaking",
+      "role": "Lead presenter",
+      "body": "BeSA Cloud Academy session.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=BY4YlxhSKr8",
+          "Recording"
+        ]
+      ],
+      "photo": "",
+      "host": "BeSA Cloud Academy"
+    },
+    {
+      "date": "2024-05-11",
+      "title": "Let's Innovate with Amazon Q",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS User Group Mumbai, in person.",
+      "links": [
+        [
+          "https://www.meetup.com/awsugmum/events/300774049/",
+          "Event page"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Mumbai"
+    },
+    {
+      "date": "2024-04-06",
+      "title": "Enhancing your Cloud Security Posture with GenAI",
+      "category": "Speaking",
+      "role": "Co-speaker, with Ravindra Ved",
+      "body": "AWS Community Day Mumbai 2024, Track 2.",
+      "links": [
+        [
+          "https://acd.awsugmum.in/dev-page-acd/",
+          "Event site"
+        ],
+        [
+          "https://www.youtube.com/watch?v=4xi_btH4LBw",
+          "Recording"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Mumbai"
+    },
+    {
+      "date": "2023-03-18",
+      "title": "Fortifying the Cloud: Essential Security Strategies to Protect Resources",
+      "category": "Speaking",
+      "role": "Co-speaker, with Medha Shree",
+      "body": "AWS Community Day Hyderabad 2023, Track 2.",
+      "links": [
+        [
+          "https://awsughyd.com/acd/",
+          "Event site"
+        ],
+        [
+          "https://www.meetup.com/awsughyd/events/291652439/",
+          "Event page"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Hyderabad"
+    },
+    {
+      "date": "2023-03-11",
+      "title": "Overview of Security on the Cloud",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS User Group Mumbai Security Series, Session 1.",
+      "links": [
+        [
+          "https://www.meetup.com/awsugmum/events/292065278/",
+          "Event page"
+        ],
+        [
+          "https://www.youtube.com/watch?v=5banQvHheMM",
+          "Recording"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Mumbai"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Transit Gateway, Direct Connect & EC2 — SAA-C03 Week 3",
+      "category": "Community learning",
+      "role": "Presenter & mentor",
+      "body": "Free AWS User Group Indore session connecting multi-VPC and hybrid networking to EC2 workload and purchasing choices.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
+          "Watch on AWS UG Indore"
+        ],
+        [
+          "https://www.youtube.com/watch?v=5yGz_c_zWXI",
+          "Watch replay"
+        ],
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317612532/",
+          "Event record"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Indore"
+    },
+    {
+      "date": "2026-11-14",
+      "title": "AWS User Group Indore: free eight-week SAA-C03 bootcamp",
+      "category": "Leadership",
+      "role": "UG Co-lead, mentor & presenter",
+      "body": "Community study series running 14 November 2026–2 January 2027, in collaboration with AWS Student Builder Group CHARUSAT. Concepts, demos, practice questions and Q&A every Saturday.",
+      "links": [
+        [
+          "https://www.awsugindore.in/events/solutions-architect-associate-8-week-bootcamp",
+          "Agenda & weekly RSVP"
+        ],
+        [
+          "https://www.youtube.com/watch?v=wkTnMNkhFQc",
+          "Week 1 recording"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Official Indore bootcamp playlist"
+        ],
+        [
+          "https://aws-architecting-field-guide.schinchli.chatgpt.site/",
+          "Companion field guide"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Indore"
+    },
+    {
+      "date": "2026-10-31",
+      "title": "Enforce calendar rules in code when building an AI agent",
+      "category": "Writing",
+      "role": "Author",
+      "body": "Architecture note on typed tools, conflict checks and persistence with Strands Agents, Amazon Bedrock and SQLite.",
+      "links": [
+        [
+          "https://schinchli.github.io/writing/reliable-ai-tools/",
+          "Read article"
+        ]
+      ],
+      "photo": "",
+      "host": "Technical publications"
+    },
+    {
+      "date": "2026-07-11",
+      "title": "Instanote: From Scattered Notes to a Calm, AI-Planned Day",
+      "category": "Writing",
+      "role": "Author",
+      "body": "AWS Builder Center guide to an AI productivity workspace and explicit approval for state-changing actions.",
+      "links": [
+        [
+          "https://builder.aws.com/content/3GL3PS4JwwNBgwph16KjLhc0qLE/weekend-productivity-challenge-instanote-from-scattered-notes-to-a-calm-ai-planned-day",
+          "Read article"
+        ]
+      ],
+      "photo": "",
+      "host": "Technical publications"
+    },
+    {
+      "date": "2026-01-11",
+      "title": "Build Secure and Responsible GenAI with Guardrails for Amazon Bedrock",
+      "category": "Writing",
+      "role": "Author",
+      "body": "Practical guide to content controls and responsible generative-AI architecture.",
+      "links": [
+        [
+          "https://aws.plainenglish.io/build-secure-and-responsible-genai-with-guardrails-for-amazon-bedrock-01d112a49244",
+          "Read article"
+        ]
+      ],
+      "photo": "",
+      "host": "Technical publications"
+    },
+    {
+      "date": "2025-12-03",
+      "title": "Automated Vulnerability Detection and Remediation with AWS Security Agent",
+      "category": "Writing",
+      "role": "Author",
+      "body": "Technical walkthrough of the security agent announced at re:Invent 2025.",
+      "links": [
+        [
+          "https://aws.plainenglish.io/how-to-use-aws-security-agent-for-automated-vulnerability-detection-and-remediation-cfdaef9af5b8",
+          "Read article"
+        ]
+      ],
+      "photo": "",
+      "host": "Technical publications"
+    },
+    {
+      "date": "2025-01-27",
+      "title": "How I Prepared for AWS Solutions Architect – Professional",
+      "category": "Writing",
+      "role": "Author",
+      "body": "Study plan, resources and exam preparation for SAP-C02 on AWS Builder Center.",
+      "links": [
+        [
+          "https://builder.aws.com/content/2rDdOp0uuF9vGNdvkQmp3hygzzX/how-did-i-prepare-for-aws-certified-solutions-architect-professional-course-sap-c02",
+          "Read article"
+        ]
+      ],
+      "photo": "",
+      "host": "Technical publications"
+    },
+    {
+      "date": "2024",
+      "title": "How to Improve the Security Posture of Your AWS Cloud",
+      "category": "Writing",
+      "role": "Author",
+      "body": "Architecture guidance for strengthening security across an AWS estate.",
+      "links": [
+        [
+          "https://www.linkedin.com/pulse/how-improve-security-posture-your-aws-cloud-shashank-chinchli",
+          "Read article"
+        ]
+      ],
+      "photo": "",
+      "host": "Technical publications"
+    },
+    {
+      "date": "2017-08-14",
+      "title": "Build Your Own Face Recognition Service Using Amazon Rekognition",
+      "category": "Writing",
+      "role": "Co-author",
+      "body": "AWS Machine Learning Blog architecture combining Rekognition, Lambda and DynamoDB.",
+      "links": [
+        [
+          "https://aws.amazon.com/blogs/machine-learning/build-your-own-face-recognition-service-using-amazon-rekognition/",
+          "Read article"
+        ]
+      ],
+      "photo": "",
+      "host": "Technical publications"
+    },
+    {
+      "date": "2025-12-29",
+      "title": "AWS Cloud Practitioner: Core Services Explained in 6 Minutes",
+      "category": "Video education",
+      "role": "Creator & instructor",
+      "body": "Compute, databases, networking, storage, monitoring and IAM.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=PA_xh7b45I0",
+          "Watch tutorial"
+        ]
+      ],
+      "photo": "",
+      "host": "Mr Cloud Architect"
+    },
+    {
+      "date": "2025-11-29",
+      "title": "AWS AI Practitioner AIF-C01 Study Guide",
+      "category": "Video education",
+      "role": "Creator & instructor",
+      "body": "Bedrock, prompt engineering, RAG, agents and guardrails, with chapters and a linked study mindmap.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=DhQlXZlbJKA",
+          "Watch tutorial"
+        ]
+      ],
+      "photo": "",
+      "host": "Mr Cloud Architect"
+    },
+    {
+      "date": "2025-11-05",
+      "title": "AWS Security Groups Explained",
+      "category": "Video education",
+      "role": "Creator & instructor",
+      "body": "EC2 inbound and outbound rules, stateful traffic, and security groups across a three-tier application.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=Kh0nO2uYcAE",
+          "Watch tutorial"
+        ]
+      ],
+      "photo": "",
+      "host": "Mr Cloud Architect"
+    },
+    {
+      "date": "2025-04-28",
+      "title": "AWS VPC Explained",
+      "category": "Video education",
+      "role": "Creator & instructor",
+      "body": "Public and private subnets, route tables, Internet Gateways and NAT Gateways.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=juFkeosSt84",
+          "Watch tutorial"
+        ]
+      ],
+      "photo": "",
+      "host": "Mr Cloud Architect"
+    },
+    {
+      "date": "2025-03-23",
+      "title": "Deploy WordPress on AWS with Terraform & Amazon Q Developer",
+      "category": "Video education",
+      "role": "Creator & instructor",
+      "body": "Hands-on EC2 and RDS deployment, from Terraform init and plan through apply and destroy.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=E6W517x_nTA",
+          "Watch tutorial"
+        ]
+      ],
+      "photo": "",
+      "host": "Mr Cloud Architect"
+    },
+    {
+      "date": "2026-11-07",
+      "title": "Validate TypeScript interventions strings",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/5930",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "Reject invalid TypeScript background-task selectors",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/5085",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-10-12",
+      "title": "Reject invalid Python background-task selectors",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/5084",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-10-03",
+      "title": "Isolate bash tool commands in the TypeScript SDK",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/4844",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "Release the Python GIL while Shell runs a command",
+      "category": "Open source",
+      "role": "<span class=\"status merged\">Merged</span> · Contributor",
+      "body": "strands-agents/shell. Merged upstream.",
+      "links": [
+        [
+          "https://github.com/strands-agents/shell/pull/125",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-10-08",
+      "title": "Clarify callback handling for Python agents used as tools",
+      "category": "Open source",
+      "role": "<span class=\"status merged\">Merged</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Merged upstream.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/4790",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-10-01",
+      "title": "Clarify memory-injection limits",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/4787",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-09-30",
+      "title": "Add a turn-by-turn TypeScript calendar-assistant sample",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/samples. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/samples/pull/318",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Repair TypeScript sample installation and migrate to the 1.x API",
+      "category": "Open source",
+      "role": "<span class=\"status merged\">Merged</span> · Contributor",
+      "body": "strands-agents/samples. Merged upstream.",
+      "links": [
+        [
+          "https://github.com/strands-agents/samples/pull/317",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-10-13",
+      "title": "Make the first-agent sample installable and pin its model",
+      "category": "Open source",
+      "role": "<span class=\"status merged\">Merged</span> · Contributor",
+      "body": "strands-agents/samples. Merged upstream.",
+      "links": [
+        [
+          "https://github.com/strands-agents/samples/pull/315",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Keep model-facing number formatting independent of host locale",
+      "category": "Open source",
+      "role": "<span class=\"status merged\">Merged</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Merged upstream.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/4682",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Validate Python interventions strings",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/4680",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-09-29",
+      "title": "Include trace attributes on memory spans",
+      "category": "Open source",
+      "role": "<span class=\"status open\">Open</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "links": [
+        [
+          "https://github.com/strands-agents/harness-sdk/pull/4675",
+          "Pull request & status"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2026-08-31",
+      "title": "POC Validator sample for Amazon Bedrock AgentCore",
+      "category": "Open source",
+      "role": "Contributor · Closed, not merged",
+      "body": "Submitted an upstream sample proposal for deterministic scope-of-work review using Amazon Nova. The proposal was closed without merging; the public AWS SOW Validator implementation remains available.",
+      "links": [
+        [
+          "https://github.com/awslabs/agentcore-samples/pull/1947",
+          "Upstream record"
+        ],
+        [
+          "https://github.com/schinchli/aws-sow-validator",
+          "Public implementation"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2025-05-11",
+      "title": "Feedback on the Bedrock multi-agent Financial Analyst sample",
+      "category": "Open source",
+      "role": "Issue reporter",
+      "body": "Raised content feedback for the Financial Analyst and Portfolio multi-agent sample.",
+      "links": [
+        [
+          "https://github.com/awslabs/amazon-bedrock-agent-samples/issues/127",
+          "Issue record"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS & Strands open source"
+    },
+    {
+      "date": "2025",
+      "title": "Additional AWS sessions",
+      "category": "Speaking & teaching",
+      "role": "Speaker & workshop contributor",
+      "body": "AWS Summit 2025 Developer Lounge, and an Amazon Bedrock AgentCore hands-on workshop on moving local agents toward production.",
+      "links": [
+        [
+          "/portfolio/#also",
+          "Portfolio session record"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS Summits & workshops"
+    },
+    {
+      "date": "2024-03-04",
+      "title": "AWS Cloud Club CHARUSAT Infrastructure Camp",
+      "category": "Teaching",
+      "role": "Speaker & trainer",
+      "body": "Cloud infrastructure session recorded in the speaking portfolio.",
+      "links": [
+        [
+          "/portfolio/#also",
+          "Portfolio session record"
+        ]
+      ],
+      "photo": "",
+      "host": "CHARUSAT student community"
+    },
+    {
+      "date": "2023-11-04",
+      "title": "Introducing Amazon Security Lake",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "AWS Community Day Vadodara session.",
+      "links": [
+        [
+          "/portfolio/#also",
+          "Portfolio session record"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS Community Day Vadodara"
+    },
+    {
+      "date": "2023",
+      "title": "AWS Community Day Nashik",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "Cloud and DevOps talk recorded in the speaking portfolio.",
+      "links": [
+        [
+          "/portfolio/#also",
+          "Portfolio session record"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS Community Day Nashik"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "VPC networking — SAA-C03 Week 2",
+      "category": "Community learning",
+      "role": "Presenter & mentor",
+      "body": "AWS User Group Indore bootcamp lesson covering subnets, route tables, NAT, and security groups.",
+      "links": [
+        [
+          "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
+          "Watch Week 2"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Complete bootcamp playlist"
+        ]
+      ],
+      "photo": "",
+      "host": "AWS User Group Indore"
+    }
+  ]
+}
