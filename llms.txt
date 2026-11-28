@@ -14,7 +14,7 @@
 
 - [Architecture note: enforce calendar rules in code](https://schinchli.github.io/writing/reliable-ai-tools/): implementation, tradeoffs and validation for AI agent tools
 
-Credentials: 13x AWS Certified, GCP and Azure certifications, CCSP. See linked credential pages for validity.
+Credentials: 14x AWS Certified, GCP and Azure certifications, CCSP. See linked credential pages for validity.
 
 - [Free AWS learning paths](https://schinchli.github.io/portfolio/#learning): Mr Cloud Architect playlists for cloud fundamentals, networking, AI Practitioner and certification tips
 - [AWS User Group Indore initiatives](https://schinchli.github.io/portfolio/#indore-initiatives): community relaunch and the free SAA-C03 bootcamp, 14 November 2026 to 2 January 2027
