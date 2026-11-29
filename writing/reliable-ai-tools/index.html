@@ -28,7 +28,7 @@
 <article class="article-copy">
 <h2 id="problem">Start with the failure you need to prevent</h2>
 <p>A user asks an assistant to book a meeting at 3 p.m. Another appointment already occupies that time. The assistant should explain the conflict and offer alternatives. It should leave the calendar unchanged until the user chooses a valid time.</p>
-<p>A prompt can describe this behaviour, but the component that writes the appointment needs its own check. In my <a href="https://github.com/schinchli/strands-calendar-agent">Strands Calendar Agent reference project</a>, the application checks for overlapping appointments before creating or moving a booking.</p>
+<p>A prompt can describe this behaviour, but the component that writes the appointment needs its own check. In my <a href="https://github.com/schinchli/strands-calendar-agent" target="_blank" rel="noopener noreferrer">Strands Calendar Agent reference project</a>, the application checks for overlapping appointments before creating or moving a booking.</p>
 <div class="article-callout"><p><strong>Design decision:</strong> use the model to interpret the request and explain the result. Use application code to check the scheduling rule.</p></div>
 <h2 id="design">Put the decision at the write boundary</h2>
 <p>The example uses Strands Agents with Amazon Bedrock for the conversation, TypeScript tools for calendar operations and SQLite for persistence. The create tool follows this sequence:</p>
@@ -43,17 +43,17 @@ if conflicts exist:
     return conflict(conflicts, nearestAvailableSlots(request))
 
 return createAppointment(request)</code></pre>
-<p>Suggested times come from calendar logic, within the configured working day. The model can present those times to the user without calculating availability itself. The <a href="https://github.com/schinchli/strands-calendar-agent/blob/main/src/tools/AppointmentTools.ts">tool implementation</a> contains the input schemas, overlap checks and response construction.</p>
+<p>Suggested times come from calendar logic, within the configured working day. The model can present those times to the user without calculating availability itself. The <a href="https://github.com/schinchli/strands-calendar-agent/blob/main/src/tools/AppointmentTools.ts" target="_blank" rel="noopener noreferrer">tool implementation</a> contains the input schemas, overlap checks and response construction.</p>
 <h2 id="tradeoffs">State the limits of the example</h2>
 <p>This is a local reference application. It demonstrates a useful boundary, but the check-before-write flow alone does not establish a concurrency guarantee for a multi-user service. Two requests could both check a free slot before either writes. A deployed service needs an atomic reservation strategy appropriate to its database and transaction model.</p>
 <p>The cancellation tool also accepts a confirmation flag. That is useful for demonstrating a conversation flow, but a model-supplied Boolean is not independent evidence of user approval. For consequential actions, the application should record and validate approval outside the model’s arguments.</p>
 <p>Timezone handling, tenant isolation, authorisation and external calendar synchronisation need their own design and tests before adapting this pattern for a shared service.</p>
 <h2 id="validation">Test the rule separately from the conversation</h2>
-<p>The project includes <a href="https://github.com/schinchli/strands-calendar-agent/blob/main/test/calendar.test.ts">calendar rule and configuration tests</a>. For your own implementation, start with checks that do not depend on model output:</p>
+<p>The project includes <a href="https://github.com/schinchli/strands-calendar-agent/blob/main/test/calendar.test.ts" target="_blank" rel="noopener noreferrer">calendar rule and configuration tests</a>. For your own implementation, start with checks that do not depend on model output:</p>
 <ul><li>An overlapping create request leaves stored appointments unchanged.</li><li>A conflicting move preserves the original appointment.</li><li>Adjacent appointments follow the chosen interval boundary rule.</li><li>Suggested times fit the requested duration and working hours.</li><li>Invalid input fails before any mutation.</li></ul>
 <p>Then evaluate the conversation: does the assistant explain the conflict, use returned alternatives and ask the user to choose? For a shared service, add concurrent write tests and authorisation tests at the persistence boundary.</p>
 <p>Keeping these layers separate makes failures easier to diagnose. The model interprets intent. The tool checks the request. The persistence layer must enforce the guarantees the service promises.</p>
-<p class="source-note"><strong>Source and scope:</strong> based on the public <a href="https://github.com/schinchli/strands-calendar-agent">Strands Calendar Agent</a> educational project. The production considerations above are design recommendations, not claims about features implemented in the sample.</p>
+<p class="source-note"><strong>Source and scope:</strong> based on the public <a href="https://github.com/schinchli/strands-calendar-agent" target="_blank" rel="noopener noreferrer">Strands Calendar Agent</a> educational project. The production considerations above are design recommendations, not claims about features implemented in the sample.</p>
 </article></div>
 </main>
 <footer class="site"><div class="container d-flex flex-wrap justify-content-between gap-3"><span>© 2026 Shashank Chinchli · Views are my own.</span><a href="/#writing">More architecture writing →</a></div></footer>

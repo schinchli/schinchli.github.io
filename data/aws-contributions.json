@@ -342,7 +342,7 @@
       ],
       "host": "AI for Bharat",
       "event": "AI for Bharat · hands-on learning lab",
-      "location": "Online · 4–7 PM IST",
+      "location": "Online",
       "topic": "Document summarization with Amazon Bedrock and Streamlit; foundation-model integration",
       "reviewed": "2026-11-29",
       "photos": [
@@ -355,7 +355,8 @@
       ],
       "tab": "speaking",
       "titleUrl": "https://www.youtube.com/watch?v=6GJMoxCP5L4",
-      "recordingChannel": "Hack2skill / AI for Bharat"
+      "recordingChannel": "Hack2skill / AI for Bharat",
+      "time": "4–7 PM IST"
     },
     {
       "date": "2025-08-23",
@@ -677,7 +678,8 @@
         "Compare EC2 purchasing options for workload performance, flexibility and cost"
       ],
       "contentReviewed": "2026-11-29",
-      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters."
+      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-11-14",
@@ -1292,7 +1294,8 @@
         "Troubleshoot connectivity and compare security-group/NACL return traffic"
       ],
       "contentReviewed": "2026-11-29",
-      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters."
+      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-11-21",
@@ -1374,7 +1377,8 @@
           "https://www.instagram.com/awsugindore/",
           "AWS UG Indore on Instagram"
         ]
-      ]
+      ],
+      "time": "10:00 AM–1:00 PM IST"
     },
     {
       "date": "2026-05-16",
@@ -1403,7 +1407,8 @@
           "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/",
           "Relaunch recap"
         ]
-      ]
+      ],
+      "time": "2:00–4:00 PM IST"
     },
     {
       "date": "2026-11-14",
@@ -1432,7 +1437,8 @@
           "https://www.youtube.com/watch?v=wkTnMNkhFQc",
           "Watch replay"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-11-21",
@@ -1461,7 +1467,8 @@
           "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
           "Watch replay"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-11-28",
@@ -1490,7 +1497,8 @@
           "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
           "Watch replay"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-12-05",
@@ -1515,7 +1523,8 @@
           "https://www.meetup.com/aws-user-group-indore/events/317612590/",
           "Event listing"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-12-12",
@@ -1540,7 +1549,8 @@
           "https://www.meetup.com/aws-user-group-indore/events/317612601/",
           "Event listing"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-12-19",
@@ -1565,7 +1575,8 @@
           "https://www.meetup.com/aws-user-group-indore/events/317612604/",
           "Event listing"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-12-26",
@@ -1590,7 +1601,8 @@
           "https://www.meetup.com/aws-user-group-indore/events/317612610/",
           "Event listing"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2027-01-02",
@@ -1615,7 +1627,8 @@
           "https://www.meetup.com/aws-user-group-indore/events/317612710/",
           "Event listing"
         ]
-      ]
+      ],
+      "time": "10:30–11:30 AM IST"
     },
     {
       "date": "2026-11-14",
@@ -1670,7 +1683,8 @@
         "Multi-account reference architecture and ten IAM/security scenario questions"
       ],
       "contentReviewed": "2026-11-29",
-      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters."
+      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
+      "time": "10:30–11:30 AM IST"
     }
   ],
   "communities": [

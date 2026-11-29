@@ -6,6 +6,7 @@
   },
   "scripts": {
     "build:content": "node scripts/build-content.mjs",
-    "build:community": "python3 scripts/render-community.py"
+    "build:community": "python3 scripts/render-community.py",
+    "build:links": "python3 scripts/source_links.py"
   }
 }

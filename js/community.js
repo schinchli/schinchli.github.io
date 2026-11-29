@@ -2,20 +2,38 @@ const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
 const panels = Array.from(document.querySelectorAll('.archive-panel'));
 
 function filterPanel(panel, expandMatches = false) {
-  const filter = panel.querySelector('[data-host-filter]');
+  const host = panel.querySelector('[data-host-filter]').value;
+  const yearFilter = panel.querySelector('[data-year-filter]').value;
+  const query = panel.querySelector('[data-archive-search]').value.trim().toLocaleLowerCase();
+  const terms = query.split(/\s+/).filter(Boolean);
   let total = 0;
   panel.querySelectorAll('.year-archive').forEach(year => {
     let count = 0;
     year.querySelectorAll('.host-group').forEach(group => {
-      group.hidden = Boolean(filter.value && group.dataset.host !== filter.value);
-      if (!group.hidden) count += group.querySelectorAll('.timeline-entry').length;
+      let groupCount = 0;
+      group.querySelectorAll('.timeline-entry').forEach(entry => {
+        const text = entry.textContent.toLocaleLowerCase();
+        const matches = (!host || group.dataset.host === host)
+          && (!yearFilter || year.dataset.year === yearFilter)
+          && terms.every(term => text.includes(term));
+        entry.hidden = !matches;
+        if (matches) groupCount++;
+      });
+      group.hidden = groupCount === 0;
+      count += groupCount;
     });
     year.hidden = count === 0;
     year.querySelector('.year-count').textContent = `${count} ${count === 1 ? 'record' : 'records'}`;
     if (expandMatches && count) year.open = true;
     total += count;
   });
-  panel.querySelector('.archive-count').textContent = `${total} ${total === 1 ? 'record' : 'records'} · ${filter.value || 'all communities and sources'}`;
+  panel.querySelector('.archive-count').textContent = `${total} ${total === 1 ? 'contribution' : 'contributions'}${host ? ` · ${host}` : ''}${yearFilter ? ` · ${yearFilter}` : ''}`;
+  panel.querySelector('.archive-empty').hidden = total !== 0;
+}
+
+function clearFilters(panel) {
+  panel.querySelectorAll('[data-host-filter], [data-year-filter], [data-archive-search]').forEach(input => { input.value = ''; });
+  filterPanel(panel, true);
 }
 
 function activatePanel(id, focusTab = false) {
@@ -39,8 +57,7 @@ function openHash() {
   activatePanel(panel.id);
   if (target.matches('.year-archive')) {
     if (target.hidden) {
-      panel.querySelector('[data-host-filter]').value = '';
-      filterPanel(panel);
+      clearFilters(panel);
     }
     target.open = true;
   }
@@ -68,6 +85,10 @@ tabs.forEach((tab, index) => {
     history.replaceState(null, '', `#${id}`);
   });
 });
-panels.forEach(panel => panel.querySelector('[data-host-filter]').addEventListener('change', () => filterPanel(panel, true)));
+panels.forEach(panel => {
+  panel.querySelectorAll('[data-host-filter], [data-year-filter]').forEach(input => input.addEventListener('change', () => filterPanel(panel, true)));
+  panel.querySelector('[data-archive-search]').addEventListener('input', () => filterPanel(panel, true));
+  panel.querySelector('[data-reset-filters]').addEventListener('click', () => clearFilters(panel));
+});
 openHash();
 addEventListener('hashchange', openHash);
