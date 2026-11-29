@@ -633,6 +633,10 @@
         [
           "https://www.meetup.com/aws-user-group-indore/events/317612532/",
           "Event record"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
       "photo": "",
@@ -647,7 +651,20 @@
         ]
       },
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "concepts": [
+        "Transit Gateway hub connectivity and multi-VPC routing",
+        "Direct Connect and hybrid network architecture",
+        "EC2 workload fit and On-Demand versus Spot",
+        "Savings Plans and Reserved Instances"
+      ],
+      "demonstrations": [
+        "Networking and compute demos, architecture discussions and exam-style questions",
+        "Reason through multi-VPC and hybrid connectivity choices",
+        "Compare EC2 purchasing options for workload performance, flexibility and cost"
+      ],
+      "contentReviewed": "2026-11-29",
+      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters."
     },
     {
       "date": "2026-11-14",
@@ -1232,6 +1249,10 @@
         [
           "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
           "Complete bootcamp playlist"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
       "photo": "",
@@ -1246,7 +1267,19 @@
         ]
       },
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "concepts": [
+        "VPCs, public and private subnets, route tables and internet gateways",
+        "NAT gateways and private-instance outbound access",
+        "Stateful security groups versus stateless network ACLs"
+      ],
+      "demonstrations": [
+        "Two-tier web application: public load balancer and private application servers",
+        "Trace inbound web traffic and outbound software-update requests through network controls",
+        "Troubleshoot connectivity and compare security-group/NACL return traffic"
+      ],
+      "contentReviewed": "2026-11-29",
+      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters."
     },
     {
       "date": "2026-11-21",
@@ -1319,6 +1352,14 @@
         [
           "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/",
           "Relaunch recap"
+        ],
+        [
+          "https://www.instagram.com/awsugindore/reel/DYws2kUvsyF/",
+          "Watch official relaunch reel"
+        ],
+        [
+          "https://www.instagram.com/awsugindore/",
+          "AWS UG Indore on Instagram"
         ]
       ]
     },
@@ -1562,6 +1603,61 @@
           "Event listing"
         ]
       ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "AWS IAM & Account Security Explained | SAA-C03 Week 1",
+      "category": "Teaching",
+      "role": "Presenter, mentor & AWS UG Indore co-leader",
+      "body": "Presented the opening lesson of the eight-week AWS UG Indore SAA-C03 learning initiative. Connected identity and account-security concepts to architecture decisions through whiteboards, practical examples and knowledge checks.",
+      "host": "AWS User Group Indore",
+      "tab": "speaking",
+      "event": "SAA-C03 Week 1: AWS foundations & account security",
+      "location": "Online · India Standard Time",
+      "topic": "AWS foundations & account security",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317412137/",
+          "Event listing"
+        ],
+        [
+          "https://www.youtube.com/watch?v=wkTnMNkhFQc",
+          "Watch replay"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
+        ],
+        [
+          "https://www.youtube.com/watch?v=wkTnMNkhFQc&t=2229s",
+          "S3 policy walkthrough · 37:09"
+        ],
+        [
+          "https://www.youtube.com/watch?v=wkTnMNkhFQc&t=3404s",
+          "Knowledge check · 56:44"
+        ]
+      ],
+      "recordingChannel": "AWS User Group Indore · collaboration with Mr Cloud Architect",
+      "concepts": [
+        "AWS accounts, root-user security and least privilege",
+        "IAM users, groups, roles, STS and temporary credentials",
+        "Identity and resource policies, explicit deny and permissions boundaries",
+        "AWS Organizations, OUs, service control policies and account isolation"
+      ],
+      "demonstrations": [
+        "Whiteboard walkthrough of an AWS request, from authentication to authorization",
+        "Layered S3 access with identity, bucket and VPC endpoint policies",
+        "Multi-account reference architecture and ten IAM/security scenario questions"
+      ],
+      "contentReviewed": "2026-11-29",
+      "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters."
     }
   ],
   "communities": [
@@ -1624,6 +1720,8 @@
       "caption": "AWS UG Indore relaunch · 16 May 2026. Group photograph from Vaibhav Shukla’s event recap.",
       "source": "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/"
     },
-    "reviewed": "2026-11-29"
+    "reviewed": "2026-11-29",
+    "instagram": "https://www.instagram.com/awsugindore/",
+    "reel": "https://www.instagram.com/awsugindore/reel/DYws2kUvsyF/"
   }
 }
