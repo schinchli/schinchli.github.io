@@ -23,7 +23,12 @@
       "location": "Yugabyte, IndiQube Orion, HSR Layout, Bengaluru",
       "topic": "Amazon Bedrock segment within a workshop on persistent agent memory and distributed SQL",
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Agent applications need context that lasts beyond a single exchange. My Amazon Bedrock segment contributed to a wider workshop on persistent agent memory and distributed SQL.",
+      "readerLink": {
+        "url": "https://www.meetup.com/bangalore-yugabytedb-user-group/events/316349639/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-07-11",
@@ -54,7 +59,12 @@
         ]
       },
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Architecture choices become clearer when you can question them together. I co-hosted live whiteboarding discussions on trade-offs, deployability and AWS cost.",
+      "readerLink": {
+        "url": "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-06",
@@ -83,7 +93,12 @@
         ]
       },
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "AI-assisted delivery needs governance as well as speed. I co-led a workshop on secure agentic workflows, generated pipelines and the engineering measures that help teams evaluate them.",
+      "readerLink": {
+        "url": "https://www.linkedin.com/posts/kayleefung_gitlab-gitlabduo-awsbedrock-activity-7472112757203599360-ry1J",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-05-28",
@@ -107,7 +122,12 @@
       "location": "Mumbai, India",
       "topic": "GitLab Duo Agent Platform integration with Amazon Bedrock",
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Agentic tools are becoming part of software delivery. My AWS Summit Mumbai lightning talk explored GitLab Duo Agent Platform integration with Amazon Bedrock.",
+      "readerLink": {
+        "url": "https://registration.awsevents.com/flow/awsevents/summitbom26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-05-17",
@@ -133,7 +153,12 @@
         ]
       },
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Moving a GenAI idea toward production means weighing security, latency and cost. I presented how those requirements influence model selection and architecture with Amazon Bedrock.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-bhopal/events/314584960/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-05-16",
@@ -167,7 +192,12 @@
         ]
       },
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Turning a GenAI concept into a useful system requires architecture around the model. My Indore session explored Amazon Bedrock and agents as part of the community relaunch.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-04-23",
@@ -191,7 +221,12 @@
       "location": "Bengaluru, India",
       "topic": "AI architect agent, AWS cost analysis and architecture best practices",
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "An AI agent can help examine architecture decisions as well as answer questions. I shared an AWS architect-agent approach focused on cost analysis and architecture best practices.",
+      "readerLink": {
+        "url": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-04-22",
@@ -222,7 +257,12 @@
           "alt": "GitLab team at the AWS Summit Bengaluru 2026 booth"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Agentic DevSecOps connects AI assistance to the delivery workflow. My lightning talk and booth demos introduced GitLab Duo Agent Platform powered by Amazon Bedrock.",
+      "readerLink": {
+        "url": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-04-04",
@@ -246,7 +286,12 @@
       "location": "CHARUSAT, Gujarat, India",
       "topic": "Building practical AI agents with Amazon services",
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "A useful agent needs to do more than hold a conversation. This student-community session introduced practical AI-agent building with Amazon services.",
+      "readerLink": {
+        "url": "https://aws-community-day-rose.vercel.app/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2025-12-17",
@@ -290,7 +335,12 @@
           "alt": "CHARUSAT Endowment Chair program · December 2025"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Cloud learning becomes more concrete when it connects to a project. Across a three-day university program, I taught cloud and delivery concepts and reviewed project architectures.",
+      "readerLink": {
+        "url": "https://cspit.charusat.ac.in/club/AWS",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2025-12-13",
@@ -322,7 +372,12 @@
           "url": "https://np.linkedin.com/in/dipa-adhikari-a87a93303"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "A chatbot becomes more useful when it can work with relevant knowledge. I led a hands-on session on RAG, Bedrock Knowledge Bases, agents and secure application integration.",
+      "readerLink": {
+        "url": "https://www.meetup.com/women-awsugnepal/events/312206661/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2025-11-25",
@@ -356,7 +411,12 @@
       "tab": "speaking",
       "titleUrl": "https://www.youtube.com/watch?v=6GJMoxCP5L4",
       "recordingChannel": "Hack2skill / AI for Bharat",
-      "time": "4–7 PM IST"
+      "time": "4–7 PM IST",
+      "intro": "Long documents and call transcripts can hide useful information. I led a hands-on workshop on building a summarization application with Amazon Bedrock and Streamlit.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=6GJMoxCP5L4",
+        "label": "Watch the workshop"
+      }
     },
     {
       "date": "2025-08-23",
@@ -411,7 +471,12 @@
           "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7375814483681742848/"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Agent concepts are easier to understand when you build one. Deepayan Pandharkar and I co-led a hands-on workshop on building and customizing Amazon Bedrock agents.",
+      "readerLink": {
+        "url": "https://acd25.awsugpune.org/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2025-01-22",
@@ -431,7 +496,12 @@
       "location": "Online",
       "topic": "Bedrock foundations, Knowledge Bases, guardrails and security",
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Starting with GenAI means understanding knowledge access and safeguards together. This introductory session connects Amazon Bedrock foundations, Knowledge Bases, guardrails and security.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=BY4YlxhSKr8",
+        "label": "Watch the session"
+      }
     },
     {
       "date": "2024-05-11",
@@ -471,7 +541,12 @@
           "alt": "AWS User Group Mumbai poster for Shashank’s Let’s Innovate with Amazon Q session"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Developer assistance becomes meaningful when it supports practical work. My AWS User Group Mumbai session explored Amazon Q and generative AI innovation.",
+      "readerLink": {
+        "url": "https://www.meetup.com/awsugmum/events/300774049/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2024-04-06",
@@ -526,7 +601,12 @@
           "url": "https://in.linkedin.com/in/nishith-savla"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Cloud security teams need ways to connect findings to action. This session explored how GenAI can support security assessment, threat detection and proactive controls.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=4xi_btH4LBw",
+        "label": "Watch the session"
+      }
     },
     {
       "date": "2023-03-18",
@@ -575,7 +655,12 @@
           "url": "https://www.linkedin.com/posts/shashankk_aws-awscommunity-awsugindia-activity-7043457420794179584-OPFC"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "A secure cloud foundation starts with clear responsibilities and risk priorities. I presented shared responsibility, NIST security functions and the AWS services that support them.",
+      "readerLink": {
+        "url": "https://awsughyd.com/acd/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2023-03-11",
@@ -627,6 +712,11 @@
         "seriesRoles": "Confirmed by Shashank Chinchli on 29 November 2026: conceived the initiative, planned the programme, lined up speakers and topics, co-hosted, presented and participated in the closing panel.",
         "recording": "The linked 11 March 2023 recording verifies the opening session and Shashank's presentation. It is not the closing-panel recording.",
         "organiser": "Sanchit Jain, credited at Shashank's request; the recording introduction identifies Sanchit as a community lead and series host."
+      },
+      "intro": "I conceived and helped plan the Raise Your Security Posture series with Sanchit Jain. My opening talk connected cloud incidents, security frameworks and AWS architecture responsibilities.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=5banQvHheMM",
+        "label": "Watch the session"
       }
     },
     {
@@ -679,7 +769,12 @@
       ],
       "contentReviewed": "2026-11-29",
       "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "Networking and compute decisions shape the same architecture. I connected multi-VPC and hybrid connectivity to EC2 workload fit and purchasing choices through demos and exam scenarios.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
+        "label": "Watch the session"
+      }
     },
     {
       "date": "2026-11-14",
@@ -1173,7 +1268,12 @@
       ],
       "photo": "",
       "host": "AWS Summits & workshops",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "My additional AWS sessions include a Developer Lounge appearance and an AgentCore workshop on the path from local agents toward production. Follow the portfolio record for the available context.",
+      "readerLink": {
+        "url": "/portfolio/#also",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2024-03-04",
@@ -1193,7 +1293,12 @@
       "location": "CHARUSAT, Gujarat, India",
       "topic": "Cloud infrastructure and architecture foundations",
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Understanding infrastructure helps students reason about the systems they build. I contributed a session on cloud infrastructure and architecture foundations.",
+      "readerLink": {
+        "url": "/portfolio/#also",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2023-11-04",
@@ -1224,7 +1329,12 @@
           "alt": "Organizer recap poster of Shashank presenting Amazon Security Lake at Vadodara 2023"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Security data is more useful when it can support a broader cloud-security design. My Vadodara session focused on Amazon Security Lake and a secure AWS foundation.",
+      "readerLink": {
+        "url": "/portfolio/#also",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2023",
@@ -1248,7 +1358,12 @@
       "location": "Nashik, India",
       "topic": "Modern application lifecycles and DevOps on AWS",
       "reviewed": "2026-11-28",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Modern application delivery brings development and operations decisions together. My Nashik contribution covered application lifecycles and DevOps on AWS; the exact session date remains unconfirmed.",
+      "readerLink": {
+        "url": "/portfolio/#also",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-11-21",
@@ -1295,7 +1410,12 @@
       ],
       "contentReviewed": "2026-11-29",
       "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "Network diagrams become clearer when you trace a real request. I used a two-tier application to explain public and private subnets, routing, NAT and network controls.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
+        "label": "Watch the session"
+      }
     },
     {
       "date": "2026-11-21",
@@ -1340,7 +1460,12 @@
         }
       ],
       "reviewed": "2026-11-29",
-      "tab": "speaking"
+      "tab": "speaking",
+      "intro": "Agents need useful structure around the knowledge and tools they use. My DevFest session explored graph-grounded intelligence, MCP and agentic developer workflows.",
+      "readerLink": {
+        "url": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
+        "label": "Explore the session"
+      }
     },
     {
       "date": "2026-05-16",
@@ -1378,7 +1503,12 @@
           "AWS UG Indore on Instagram"
         ]
       ],
-      "time": "10:00 AM–1:00 PM IST"
+      "time": "10:00 AM–1:00 PM IST",
+      "intro": "I co-led the 2026 relaunch with Suyog Mittal, reconnecting the Indore AWS community through practical cloud sessions and conversations among students and practitioners.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/314628984/",
+        "label": "View the event"
+      }
     },
     {
       "date": "2026-05-16",
@@ -1408,7 +1538,12 @@
           "Relaunch recap"
         ]
       ],
-      "time": "2:00–4:00 PM IST"
+      "time": "2:00–4:00 PM IST",
+      "intro": "As an Indore co-leader and co-organizer, I helped organize the relaunch-day afternoon workshop on building and securing AI agents. This credit reflects my organizing role.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+        "label": "View the event"
+      }
     },
     {
       "date": "2026-11-14",
@@ -1438,7 +1573,12 @@
           "Watch replay"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=wkTnMNkhFQc",
+        "label": "Watch the session"
+      }
     },
     {
       "date": "2026-11-21",
@@ -1468,7 +1608,12 @@
           "Watch replay"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
+        "label": "Watch the session"
+      }
     },
     {
       "date": "2026-11-28",
@@ -1498,7 +1643,12 @@
           "Watch replay"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
+        "label": "Watch the session"
+      }
     },
     {
       "date": "2026-12-05",
@@ -1524,7 +1674,12 @@
           "Event listing"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/317612590/",
+        "label": "View the event"
+      }
     },
     {
       "date": "2026-12-12",
@@ -1550,7 +1705,12 @@
           "Event listing"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/317612601/",
+        "label": "View the event"
+      }
     },
     {
       "date": "2026-12-19",
@@ -1576,7 +1736,12 @@
           "Event listing"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/317612604/",
+        "label": "View the event"
+      }
     },
     {
       "date": "2026-12-26",
@@ -1602,7 +1767,12 @@
           "Event listing"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/317612610/",
+        "label": "View the event"
+      }
     },
     {
       "date": "2027-01-02",
@@ -1628,7 +1798,12 @@
           "Event listing"
         ]
       ],
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/317612710/",
+        "label": "View the event"
+      }
     },
     {
       "date": "2026-11-14",
@@ -1684,7 +1859,12 @@
       ],
       "contentReviewed": "2026-11-29",
       "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
-      "time": "10:30–11:30 AM IST"
+      "time": "10:30–11:30 AM IST",
+      "intro": "Access decisions begin with who is calling and what they are allowed to do. I connected IAM roles, policies and account boundaries through whiteboards and practical security scenarios.",
+      "readerLink": {
+        "url": "https://www.youtube.com/watch?v=wkTnMNkhFQc",
+        "label": "Watch the session"
+      }
     }
   ],
   "communities": [
