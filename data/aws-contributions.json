@@ -578,8 +578,8 @@
       "date": "2023-03-11",
       "title": "Overview of Security on the Cloud",
       "category": "Speaking",
-      "role": "Speaker",
-      "body": "AWS User Group Mumbai Security Series, Session 1.",
+      "role": "Initiative creator, planner, co-host, presenter and closing panelist",
+      "body": "I conceived the Raise Your Security Posture initiative and planned the series with organiser Sanchit Jain. I lined up speakers and topics, co-hosted the series, and presented the opening session, Overview of Security on the Cloud, on 11 March 2023. I also participated in the closing panel. My contribution covered the initial idea, programme planning, speaker coordination, technical delivery and the panel close. The opening session remains available as an on-demand community learning resource.",
       "links": [
         [
           "https://www.meetup.com/awsugmum/events/292065278/",
@@ -595,7 +595,7 @@
       "event": "AWS UG Mumbai · Raise Your Security Posture, Session 1",
       "location": "Online",
       "topic": "Cloud security incidents, NIST and MITRE frameworks, shared responsibility and AWS Well-Architected",
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-11-29",
       "mentions": [
         {
           "kind": "Organizer announcement",
@@ -613,7 +613,18 @@
         }
       ],
       "recordingChannel": "AWS User Group India",
-      "tab": "speaking"
+      "tab": "speaking",
+      "collaboration": {
+        "label": "Series organiser",
+        "names": [
+          "Sanchit Jain"
+        ]
+      },
+      "contributionEvidence": {
+        "seriesRoles": "Confirmed by Shashank Chinchli on 29 November 2026: conceived the initiative, planned the programme, lined up speakers and topics, co-hosted, presented and participated in the closing panel.",
+        "recording": "The linked 11 March 2023 recording verifies the opening session and Shashank's presentation. It is not the closing-panel recording.",
+        "organiser": "Sanchit Jain, credited at Shashank's request; the recording introduction identifies Sanchit as a community lead and series host."
+      }
     },
     {
       "date": "2026-11-28",
