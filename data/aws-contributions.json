@@ -1292,6 +1292,276 @@
       ],
       "reviewed": "2026-11-29",
       "tab": "speaking"
+    },
+    {
+      "date": "2026-05-16",
+      "title": "AWS UG Indore Relaunch: Build, Ship & Scale in the Cloud",
+      "category": "Community organizing",
+      "role": "Co-leader, co-organizer & speaker",
+      "body": "Co-led the 2026 community relaunch with Suyog Mittal, bringing practitioners and students together for AWS learning and networking.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "AWS UG Indore Relaunch: Build, Ship & Scale in the Cloud",
+      "location": "Indore, India",
+      "topic": "Community relaunch, cloud architecture and GenAI",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/314628984/",
+          "Event listing"
+        ],
+        [
+          "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/",
+          "Relaunch recap"
+        ]
+      ]
+    },
+    {
+      "date": "2026-05-16",
+      "title": "Building and securing OpenClaw on AWS",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer",
+      "body": "Afternoon workshop listed alongside the relaunch day. Organizing credit is distinct from the workshop presenter role.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "Building and securing OpenClaw on AWS",
+      "location": "Indore, India",
+      "topic": "Building and securing AI agents",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+          "Event listing"
+        ],
+        [
+          "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/",
+          "Relaunch recap"
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-14",
+      "title": "SAA-C03 Week 1: AWS foundations & account security",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer · presenter",
+      "body": "Completed · Week 1 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 1: AWS foundations & account security",
+      "location": "Online · India Standard Time",
+      "topic": "AWS foundations & account security",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317412137/",
+          "Event listing"
+        ],
+        [
+          "https://www.youtube.com/watch?v=wkTnMNkhFQc",
+          "Watch replay"
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-21",
+      "title": "SAA-C03 Week 2: VPC networking",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer · presenter",
+      "body": "Completed · Week 2 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 2: VPC networking",
+      "location": "Online · India Standard Time",
+      "topic": "VPC networking",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317438369/",
+          "Event listing"
+        ],
+        [
+          "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
+          "Watch replay"
+        ]
+      ]
+    },
+    {
+      "date": "2026-11-28",
+      "title": "SAA-C03 Week 3: Transit Gateway, Direct Connect & EC2",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer · presenter",
+      "body": "Completed · Week 3 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 3: Transit Gateway, Direct Connect & EC2",
+      "location": "Online · India Standard Time",
+      "topic": "Transit Gateway, Direct Connect & EC2",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317612532/",
+          "Event listing"
+        ],
+        [
+          "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
+          "Watch replay"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "title": "SAA-C03 Week 4: Storage for your workload",
+      "category": "Scheduled event",
+      "role": "Co-leader & co-organizer",
+      "body": "Scheduled · Week 4 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Ashwin Raiyani.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 4: Storage for your workload",
+      "location": "Online · India Standard Time",
+      "topic": "Storage for your workload",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317612590/",
+          "Event listing"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "title": "SAA-C03 Week 5: Databases & high availability",
+      "category": "Scheduled event",
+      "role": "Co-leader & co-organizer",
+      "body": "Scheduled · Week 5 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Purva Kutwal.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 5: Databases & high availability",
+      "location": "Online · India Standard Time",
+      "topic": "Databases & high availability",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317612601/",
+          "Event listing"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-19",
+      "title": "SAA-C03 Week 6: Scaling & monitoring",
+      "category": "Scheduled event",
+      "role": "Co-leader & co-organizer",
+      "body": "Scheduled · Week 6 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter to be announced.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 6: Scaling & monitoring",
+      "location": "Online · India Standard Time",
+      "topic": "Scaling & monitoring",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317612604/",
+          "Event listing"
+        ]
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "title": "SAA-C03 Week 7: Automation, containers & hybrid networking",
+      "category": "Scheduled event",
+      "role": "Co-leader & co-organizer",
+      "body": "Scheduled · Week 7 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter to be announced.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 7: Automation, containers & hybrid networking",
+      "location": "Online · India Standard Time",
+      "topic": "Automation, containers & hybrid networking",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317612610/",
+          "Event listing"
+        ]
+      ]
+    },
+    {
+      "date": "2027-01-02",
+      "title": "SAA-C03 Week 8: Serverless, edge & exam tactics",
+      "category": "Scheduled event",
+      "role": "Co-leader & co-organizer · presenter",
+      "body": "Scheduled · Week 8 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli.",
+      "host": "AWS User Group Indore",
+      "tab": "leadership",
+      "event": "SAA-C03 Week 8: Serverless, edge & exam tactics",
+      "location": "Online · India Standard Time",
+      "topic": "Serverless, edge & exam tactics",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317612710/",
+          "Event listing"
+        ]
+      ]
     }
   ],
   "communities": [
@@ -1345,5 +1615,15 @@
       "archive": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
       "note": "DevFest Bengaluru 2026 · Graph-Grounded Agents speaker announcement"
     }
-  ]
+  ],
+  "indoreLeadership": {
+    "organizerSource": "https://www.linkedin.com/feed/update/urn:li:activity:7450481880245751808/",
+    "photo": {
+      "src": "/img/community/indore-relaunch-group-2026.webp",
+      "alt": "AWS User Group Indore community group gathered at the 2026 relaunch event",
+      "caption": "AWS UG Indore relaunch · 16 May 2026. Group photograph from Vaibhav Shukla’s event recap.",
+      "source": "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/"
+    },
+    "reviewed": "2026-11-29"
+  }
 }
