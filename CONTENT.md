@@ -21,7 +21,7 @@ It publishes at `/blog/my-topic/`. Set `draft: true` in the front matter to keep
 
 ## Custom pages
 
-Add the same front matter to `content/pages/my-page.md`, with `slug: my-page`. The generated page appears at `/my-page/`. Do not reuse `blog`, `portfolio`, `aws-community` or `writing`, which are existing sections.
+Add the same front matter to `content/pages/my-page.md`, with `slug: my-page`. The generated page appears at `/my-page/`. Do not reuse `blog`, `portfolio`, `aws-community`, `community` or `writing`, which are existing sections.
 
 ## Build and publish
 
@@ -56,3 +56,5 @@ Images in the contribution archive open their credited original source in a new 
 Contribution entries use one short when/where/how overview, with longer facts and concepts under Know more. Add `time` only when a source documents it, including the time zone. Each tab has independent topic search, community and year filters.
 
 Speaking and Indore leadership use Bootstrap event cards. Keep a short, source-grounded `intro` and a `readerLink` with a useful label. The first credited photograph appears on the left; additional photographs, full metadata and concepts stay under Know more. Entries without verified photos use the full text column. Do not imply a recording exists when linking to an event page.
+
+The community generator builds two static archives: `/aws-community/` includes only records with `aws` in `ecosystems`; `/community/` includes every documented DevRel contribution. Explicit tagging keeps third-party hosts with AWS-focused sessions in the AWS view while excluding unrelated talks. Every event needs a `thumbnail` with a source, alt text, caption and kind. Prefer credited event photos, official event artwork and recording thumbnails; generated session overview artwork must be labeled as such.

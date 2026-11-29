@@ -2,12 +2,21 @@
 from pathlib import Path
 from datetime import datetime
 from html import escape as esc
-import json, re
+import json, re, sys, subprocess
 from source_links import link_sources
 
 ROOT = Path(__file__).resolve().parents[1]
+if len(sys.argv) == 1:
+    for selected_scope in ('aws', 'all'):
+        subprocess.run([sys.executable, __file__, selected_scope], check=True)
+    raise SystemExit(0)
+scope = sys.argv[1]
+if scope not in ('aws', 'all'):
+    raise SystemExit('Expected aws or all archive scope')
 data = json.loads((ROOT / 'data/aws-contributions.json').read_text())
-records = data['records']
+records = [r for r in data['records'] if scope == 'all' or 'aws' in r['ecosystems']]
+if scope == 'aws':
+    data['communities'] = [c for c in data['communities'] if c['name'] != 'GDG Cloud Bengaluru']
 priority = ['AWS User Group Indore', 'AWS User Group Bengaluru', 'AWS User Group Pune',
             'AWS User Group Mumbai', 'AWS User Group Bhopal', 'AWS User Group Hyderabad',
             'AWS User Group Vadodara', 'AWS User Group Nashik',
@@ -39,13 +48,14 @@ def entry(record):
     mentions = '<details class="session-evidence"><summary>Mentions &amp; community feedback</summary><ul>' + ''.join(f'<li><span class="evidence-kind">{esc(m["kind"])}</span><a href="{esc(m["url"],quote=True)}">{esc(m["author"])}</a><p>{esc(m["body"])}</p></li>' for m in record.get('mentions',[])) + '</ul></details>' if record.get('mentions') else ''
     if record['tab'] in ('speaking','leadership'):
         event_photos = record.get('photos', [])
+        thumbnail = record.get('thumbnail')
         if record['tab'] == 'leadership' and record['title'].startswith('AWS UG Indore Relaunch:'):
             event_photos = [data['indoreLeadership']['photo']]
         media = ''
-        if event_photos:
-            first = event_photos[0]
-            media = f'''<div class="col-md-3 event-card-media"><figure><a href="{esc(first['source'],quote=True)}" title="Open the original source in a new tab"><img src="{esc(first['src'],quote=True)}" alt="{esc(first['alt'],quote=True)}" loading="lazy" decoding="async"></a><figcaption>{esc(first['caption'])} · <a href="{esc(first['source'],quote=True)}">Source</a></figcaption></figure></div>'''
-        additional_photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["source"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in event_photos[1:]) + '</div>' if len(event_photos)>1 else ''
+        if thumbnail:
+            first = thumbnail
+            media = f'''<div class="col-md-3 event-card-media"><figure><a href="{esc(first['source'],quote=True)}" title="Open the linked event or recording in a new tab"><img src="{esc(first['src'],quote=True)}" alt="{esc(first['alt'],quote=True)}" loading="lazy" decoding="async"></a><figcaption>{esc(first['caption'])} · <a href="{esc(first['source'],quote=True)}">Source</a></figcaption></figure></div>'''
+        additional_photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["source"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in [photo for photo in event_photos if photo['src'] != thumbnail['src']]) + '</div>' if any(photo['src'] != thumbnail['src'] for photo in event_photos) else ''
         when = f'<time datetime="{record["date"]}">{date_label(record["date"])}</time>'
         if record.get('time'): when += ' · ' + esc(record['time'])
         where = esc(record.get('location') or record['host'])
@@ -106,17 +116,45 @@ lead_panel = lead_panel.replace('<div class="archive-controls">',feature+'<div c
 panels += lead_panel
 panels += render_panel('code','AWS code contributions','code','AWS and Strands SDK fixes, samples and documentation proposals. Status labels distinguish merged work from open or closed proposals. The 13 Strands pull requests include 5 merged and 8 open, recorded on 28 November 2026.')
 panels += render_panel('resources','Articles, tutorials & learning initiatives','learning-resources','Published architecture articles, independent video tutorials and community learning programs. Speaking engagements and code proposals have their own tabs. <a href="/blog/">Browse the blog</a> or <a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">watch the Indore SAA-C03 playlist</a>.')
+scope_links = '<nav class="archive-scope" aria-label="Community archive scope">' + ''.join(f'<a href="{url}" '+('aria-current="page"' if key == scope else '')+f'>{label}</a>' for key,url,label in [('aws','/aws-community/','AWS contributions'),('all','/community/','All DevRel activities')]) + '</nav>'
 section = f'''<section class="block alt" aria-labelledby="h-record"><div class="container">
-<div class="impact-heading"><p class="section-label">ON STAGE · WITH THE COMMUNITY</p><h2 id="h-record">Knowledge shared.<br>Conversations started.</h2><p>Sessions across AWS User Groups, community events and developer conferences.</p></div>{impact}<p class="impact-note">Counts reflect documented records, not unique events or audience totals. Individual bootcamp weeks and broader programs may appear separately. Feedback is summarized from linked public sources.</p>{tablist}<noscript><style>.archive-panel[hidden]{{display:block!important}}.contribution-tabs a{{display:inline-flex!important}}</style><p>JavaScript is disabled; all four archives are shown below.</p></noscript>{panels}{directory}<a id="leadership" href="#indore-leadership">Explore Indore leadership</a><p class="byline mt-4">Archive refreshed {data['updated']}. Dates and session times retain their source precision; times appear only where documented. Photographs, mentions and comments link to their original sources. Code status dates are preserved in the code tab.</p></div></section>'''
-page = ROOT / 'aws-community/index.html'
-s = page.read_text()
+{scope_links}<div class="impact-heading"><p class="section-label">ON STAGE · WITH THE COMMUNITY</p><h2 id="h-record">Knowledge shared.<br>Conversations started.</h2><p>Sessions across AWS User Groups, community events and developer conferences.</p></div>{impact}<p class="impact-note">Counts reflect documented records, not unique events or audience totals. Individual bootcamp weeks and broader programs may appear separately. Feedback is summarized from linked public sources.</p>{tablist}<noscript><style>.archive-panel[hidden]{{display:block!important}}.contribution-tabs a{{display:inline-flex!important}}</style><p>JavaScript is disabled; all four archives are shown below.</p></noscript>{panels}{directory}<a id="leadership" href="#indore-leadership">Explore Indore leadership</a><p class="byline mt-4">Archive refreshed {data['updated']}. Dates and session times retain their source precision; times appear only where documented. Photographs, mentions and comments link to their original sources. Code status dates are preserved in the code tab.</p></div></section>'''
+route = '/aws-community/' if scope == 'aws' else '/community/'
+page = ROOT / route.strip('/') / 'index.html'
+s = (ROOT / 'aws-community/index.html').read_text()
 start = s.index('<section class="block alt" aria-labelledby="h-record">')
 end = s.index('<section id="speaker"', start)
 s = s[:start] + section + s[end:]
-s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129e', s)
-s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129e', s)
+s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129f', s)
+s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129f', s)
 s = s.replace('AWS contributions.<br>Year by year.', 'Speaking &amp; workshops.<br>Year by year.')
 s = s.replace('A dated record of my AWS community leadership, teaching, speaking, published architecture, and open-source work.', 'Talks, workshops and community hosting, with session topics, photos and public mentions. Explore code contributions and learning resources in their own tabs.')
 s = s.replace('Records through 28 November 2026', 'Speaking archive reviewed 29 November 2026')
+title = 'AWS Community Contributions | Shashank Chinchli' if scope == 'aws' else 'DevRel & Community Contributions | Shashank Chinchli'
+description = 'AWS talks, workshops, user-group leadership, articles and code contributions by Shashank Chinchli, with dates, event thumbnails and recordings.' if scope == 'aws' else 'Explore Shashank Chinchli’s developer relations activities: technical speaking, workshops, community leadership, writing and open-source contributions.'
+label = 'AWS contributions' if scope == 'aws' else 'DevRel & community'
+s = re.sub(r'<title>.*?</title>', '<title>'+esc(title)+'</title>', s, count=1)
+s = re.sub(r'(<meta (?:name|property)="(?:description|og:description|twitter:description)" content=")[^"]*(")', lambda m:m[1]+esc(description,quote=True)+m[2], s)
+s = re.sub(r'(<meta (?:name|property)="(?:og:title|twitter:title)" content=")[^"]*(")', lambda m:m[1]+esc(title,quote=True)+m[2], s)
+s = re.sub(r'(<link rel="canonical" href=")[^"]*(")',lambda m:m[1]+'https://schinchli.github.io'+route+m[2],s)
+s = re.sub(r'(<meta property="og:url" content=")[^"]*(")',lambda m:m[1]+'https://schinchli.github.io'+route+m[2],s)
+s = re.sub(r'<body class="community-page"[^>]*>',f'<body class="community-page" data-archive-scope="{scope}">',s,count=1)
+s = re.sub(r'(<nav class="community-nav" aria-label=")[^"]*(")',lambda m:m[1]+esc(label,quote=True)+m[2],s,count=1)
+s = re.sub(r'(<a class="brand" href="/">).*?(</a>)',lambda m:m[1]+'Shashank Chinchli / '+esc(label)+m[2],s,count=1)
+s = re.sub(r'<h1>.*?</h1>','<h1>'+('AWS contributions.<br>Community by community.' if scope == 'aws' else 'Developer relations.<br>Community by community.')+'</h1>',s,count=1,flags=re.S)
+s = s.replace('Bengaluru-based AWS speaker, technical emcee, and workshop facilitator.', 'Bengaluru-based technical speaker, emcee, and workshop facilitator.' if scope == 'all' else 'Bengaluru-based AWS speaker, technical emcee, and workshop facilitator.')
+def schema_scope(match):
+    schema = json.loads(match[1])
+    for item in schema['@graph']:
+        if item['@type'] == 'ProfilePage':
+            item.update({'@id':'https://schinchli.github.io'+route+'#profile','url':'https://schinchli.github.io'+route,'name':title,'description':description})
+        elif item['@type'] == 'BreadcrumbList':
+            item['itemListElement'][-1].update({'name':label,'item':'https://schinchli.github.io'+route})
+        elif item['@type'] == 'Service':
+            item['url']='https://schinchli.github.io'+route+'#speaker'
+            if scope == 'all':item['name']='Technical speaking, emceeing and developer workshops'
+    return '<script type="application/ld+json">'+json.dumps(schema).replace('<','\\u003c')+'</script>'
+s = re.sub(r'<script type="application/ld\+json">(.*?)</script>',schema_scope,s,count=1,flags=re.S)
+page.parent.mkdir(exist_ok=True)
 page.write_text(link_sources(s))
-print(f'Rendered {len(records)} records across 4 tabs; {len(speaking)} speaking records, {photo_count} photos, {mention_count} public mentions.')
+print(f'Rendered {scope}: {len(records)} records across 4 tabs; {len(speaking)} speaking records, {photo_count} photos, {mention_count} public mentions.')

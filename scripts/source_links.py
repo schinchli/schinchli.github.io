@@ -10,6 +10,10 @@ ROOT = Path(__file__).resolve().parents[1]
 def photo_sources():
     data = json.loads((ROOT / 'data/aws-contributions.json').read_text())
     sources = {p['src'].lstrip('/'): p['source'] for r in data['records'] for p in r.get('photos', [])}
+    for record in data['records']:
+        if record.get('thumbnail'):
+            thumbnail = record['thumbnail']
+            sources[thumbnail['src'].lstrip('/')] = thumbnail['source']
     p = data['indoreLeadership']['photo']
     sources[p['src'].lstrip('/')] = p['source']
     sources.update({'img/with-jeff-barr.jpg': 'https://www.instagram.com/p/DcFel3WNhsY/',
@@ -44,6 +48,8 @@ class SourceLinks(HTMLParser):
             anchor = self.tags[self.anchors[-1]][1]
             if source: anchor['href'] = source
             anchor.setdefault('title','Open source in a new tab')
+            anchor['target'] = '_blank'
+            anchor['rel'] = ' '.join(sorted(set((anchor.get('rel') or '').split()) | {'noopener','noreferrer'}))
         elif source:
             label = 'View LinkedIn profile in a new tab' if 'shashank-chinchli.jpg' in attrs.get('src','') else 'Open original source in a new tab'
             opening = start_tag('a',{'href':source,'target':'_blank','rel':'noopener noreferrer','title':label})
