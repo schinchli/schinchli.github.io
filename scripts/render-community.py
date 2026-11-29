@@ -37,6 +37,24 @@ def entry(record):
     if learning: learning += '<p class="byline">'+esc(record['contentEvidence'])+'</p>'
     photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["src"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in record.get('photos', [])) + '</div>' if record.get('photos') else ''
     mentions = '<details class="session-evidence"><summary>Mentions &amp; community feedback</summary><ul>' + ''.join(f'<li><span class="evidence-kind">{esc(m["kind"])}</span><a href="{esc(m["url"],quote=True)}">{esc(m["author"])}</a><p>{esc(m["body"])}</p></li>' for m in record.get('mentions',[])) + '</ul></details>' if record.get('mentions') else ''
+    if record['tab'] in ('speaking','leadership'):
+        event_photos = record.get('photos', [])
+        if record['tab'] == 'leadership' and record['title'].startswith('AWS UG Indore Relaunch:'):
+            event_photos = [data['indoreLeadership']['photo']]
+        media = ''
+        if event_photos:
+            first = event_photos[0]
+            media = f'''<div class="col-md-3 event-card-media"><figure><a href="{esc(first['source'],quote=True)}" title="Open the original source in a new tab"><img src="{esc(first['src'],quote=True)}" alt="{esc(first['alt'],quote=True)}" loading="lazy" decoding="async"></a><figcaption>{esc(first['caption'])} · <a href="{esc(first['source'],quote=True)}">Source</a></figcaption></figure></div>'''
+        additional_photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["source"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in event_photos[1:]) + '</div>' if len(event_photos)>1 else ''
+        when = f'<time datetime="{record["date"]}">{date_label(record["date"])}</time>'
+        if record.get('time'): when += ' · ' + esc(record['time'])
+        where = esc(record.get('location') or record['host'])
+        metadata = f'<p class="event-card-meta">{when} · {where}</p>'
+        action = record['readerLink']
+        reader_link = f'<a class="event-reader-link" href="{esc(action["url"],quote=True)}">{esc(action["label"])}</a>'
+        expanded = f'<div class="event-expanded"><p class="event-role">{role}</p><p>{esc(record["body"])}</p>{facts}{learning}{additional_photos}{mentions}<div class="event-actions">{reader_link}<div class="links">{links}</div></div></div>'
+        column = 'col-md-9' if media else 'col-12'
+        return f'''<article class="timeline-entry event-card"><div class="row g-0">{media}<div class="{column}"><div class="entry-main"><span class="timeline-category">{esc(record['category'])}</span><h4>{title_html}</h4>{metadata}<p class="event-card-intro">{esc(record['intro'])}</p><details class="contribution-detail"><summary>Know more</summary>{expanded}</details></div></div></div></article>'''
     context = record.get('summary') or re.split(r'(?<=[.!?])\s+', record['body'])[0]
     if len(context) > 150:
         context = context[:147].rsplit(' ',1)[0].rstrip(' ,;:') + '…'
@@ -78,10 +96,11 @@ impact = '<div class="impact-grid">' + ''.join(f'<div><strong>{n}</strong><span>
 directory = '<details class="community-directory" id="community-sources"><summary>Explore the community event archives</summary><div class="community-source-grid">' + ''.join(f'<a href="{esc(c["archive"],quote=True)}"><strong>{esc(c["name"])}</strong><span>{esc(c["note"])}</span></a>' for c in data.get('communities',[])) + '</div></details>'
 tabs = [('speaking','Speaking & workshops','speaking-history'),('leadership','Indore co-lead','indore-leadership'),('code','Code contributions','code'),('resources','Articles & learning','learning-resources')]
 tablist = '<nav class="contribution-tabs" role="tablist" aria-label="Contribution categories">' + ''.join(f'<a href="#{pid}" role="tab" id="tab-{key}" aria-controls="{pid}" aria-selected="{str(key=="speaking").lower()}" tabindex="{0 if key=="speaking" else -1}">{esc(label)}<span>{sum(r["tab"]==key for r in records)}</span></a>' for key,label,pid in tabs) + '</nav>'
-panels = render_panel('speaking','Speaking & workshops','speaking-history','Talks, technical workshops, community hosting and teaching sessions, grouped by year and host. Scan when, where and how I contributed. Choose Know more for session topics, collaborators and community feedback.')
+panels = render_panel('speaking','Speaking & workshops','speaking-history','Talks, technical workshops, community hosting and teaching sessions, grouped by year and host. Browse the event cards by year and community. Choose Know more for my role, session topics, collaborators and recordings.')
 leadership = data['indoreLeadership']
 photo = leadership['photo']
-feature = f'''<div class="indore-lead-feature"><figure><a href="{esc(photo['src'],quote=True)}"><img src="{esc(photo['src'],quote=True)}" alt="{esc(photo['alt'],quote=True)}" loading="lazy" decoding="async" width="800" height="600"></a><figcaption>{esc(photo['caption'])} <a href="{esc(photo['source'],quote=True)}">Original photo &amp; recap</a></figcaption></figure><div><p class="section-label">COMMUNITY LEADERSHIP</p><h3>Co-leading AWS User Group Indore.</h3><p>As co-leader and co-organizer alongside Suyog Mittal, I help bring AWS learning to the Indore community: the 2026 relaunch, practical workshops and an eight-week Solutions Architect Associate study program.</p><div class="links"><a href="{esc(leadership['organizerSource'],quote=True)}">Organizing-team announcement</a><a href="https://www.awsugindore.in/">AWS UG Indore website</a><a href="{esc(leadership['instagram'],quote=True)}">Instagram · @awsugindore</a><a href="{esc(leadership['reel'],quote=True)}">Watch the relaunch reel</a><a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">Bootcamp recordings</a></div><p class="byline">As of 29 November 2026: 2 relaunch-day event listings; 8 bootcamp sessions, with 3 completed and 5 scheduled. Three published bootcamp talks are presented by Shashank Chinchli; concepts and walkthroughs appear in the speaking tab. These are event listings, not audience or attendance totals.</p></div></div>'''
+feature = f'''<div class="indore-lead-intro"><p>I co-lead AWS User Group Indore with Suyog Mittal, organizing practical AWS learning and the eight-week SAA-C03 study program.</p><div class="links"><a href="{esc(leadership['organizerSource'],quote=True)}">Meet the organizing team</a><a href="{esc(leadership['instagram'],quote=True)}">Instagram · @awsugindore</a><a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">Bootcamp recordings</a></div><p class="byline">As of 29 November 2026: 2 relaunch-day event listings; 8 bootcamp sessions, with 3 completed and 5 scheduled.</p></div>'''
+
 lead_panel = render_panel('leadership','AWS UG Indore co-leader & co-organizer','indore-leadership','The 2026 relaunch and documented event schedule, arranged by year. Presenter credits are listed separately from my organizing role. Upcoming sessions retain their scheduled status; the bootcamp program also appears in learning resources.')
 lead_panel = lead_panel.replace('<div class="archive-controls">',feature+'<div class="archive-controls">',1)
 panels += lead_panel
@@ -94,8 +113,8 @@ s = page.read_text()
 start = s.index('<section class="block alt" aria-labelledby="h-record">')
 end = s.index('<section id="speaker"', start)
 s = s[:start] + section + s[end:]
-s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129d', s)
-s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129d', s)
+s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129e', s)
+s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129e', s)
 s = s.replace('AWS contributions.<br>Year by year.', 'Speaking &amp; workshops.<br>Year by year.')
 s = s.replace('A dated record of my AWS community leadership, teaching, speaking, published architecture, and open-source work.', 'Talks, workshops and community hosting, with session topics, photos and public mentions. Explore code contributions and learning resources in their own tabs.')
 s = s.replace('Records through 28 November 2026', 'Speaking archive reviewed 29 November 2026')
