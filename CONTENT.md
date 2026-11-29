@@ -53,4 +53,4 @@ Indore leadership has its own sourced group photograph and organizing-team annou
 
 Images in the contribution archive open their credited original source in a new tab, as do external evidence and article links. Portraits link to the public LinkedIn profile. `scripts/source_links.py` applies the same behavior to all HTML pages; both content builders retain it. Run `npm run build:links` after editing static HTML directly. Preserve `noopener noreferrer` on links that open a new tab.
 
-Contribution entries use one short when/where/how overview, with longer facts and concepts under Details & evidence. Add `time` only when a source documents it, including the time zone. Each tab has independent topic search, community and year filters.
+Contribution entries use one short when/where/how overview, with longer facts and concepts under Know more. Add `time` only when a source documents it, including the time zone. Each tab has independent topic search, community and year filters.
