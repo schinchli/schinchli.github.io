@@ -1,7 +1,7 @@
 ---
 title: About Shashank Chinchli
 description: Meet Shashank Chinchli, a Bengaluru-based Senior Solutions Architect at GitLab, formerly AWS and KPMG, working across cloud architecture, DevSecOps and AI.
-date: 2026-11-28
+date: 2026-11-29
 slug: about
 ---
 
@@ -18,9 +18,9 @@ I help teams understand requirements, compare architecture options, review desig
 
 [Explore my detailed career and project record](/portfolio/)
 
-## What I build and share
+## Architecture decisions and reference implementations
 
-My public reference projects include an [AWS SOW Validator](https://github.com/schinchli/aws-sow-validator), a [Strands Calendar Agent](https://github.com/schinchli/strands-calendar-agent), and [animated Kubernetes learning labs](https://schinchli.github.io/learnk8s/).
+My public reference projects include an [AWS SOW Validator](/aws-sow-validator/), a [Strands Calendar Agent](/calendar-agent/), and [animated Kubernetes learning labs](https://schinchli.github.io/learnk8s/).
 
 I write about architectural decisions and implementations, contribute to open-source tools, and teach through talks, workshops and the [Mr Cloud Architect channel](https://www.youtube.com/@mr.cloudarchitect).
 
@@ -30,10 +30,14 @@ I’m an AWS Community Builder in AI and AWS User Group Indore Co-lead. My contr
 
 [Browse my AWS contributions by year and community](/aws-community/)
 
-I have earned 14 AWS certifications and the Golden Jacket recognition. [Credly](https://www.credly.com/users/shashank-chinchli/badges) records the issuance and current validity of individual credentials.
+My AWS learning includes certifications and the Golden Jacket recognition. [Credly](https://www.credly.com/users/shashank-chinchli/badges) records the issuance and current validity of individual credentials.
 
 ## Connect
 
 For architecture discussions, solutions-engineering conversations, technical workshops or community collaborations, [connect on LinkedIn](https://www.linkedin.com/in/shashankk/). You can also [view my résumé](/resume.pdf).
 
 Views expressed on this website are my own.
+
+## Public contribution record
+
+Explore [technical sessions, published writing and upstream work](/community/), or the focused [AWS contribution archive](/aws-community/). The yearly breakdown distinguishes completed work, scheduled sessions and merged or open code proposals.

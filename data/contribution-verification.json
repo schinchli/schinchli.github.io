@@ -1,0 +1,141 @@
+{
+  "reviewed": "2026-11-29",
+  "method": "Public GitHub REST API; authenticated read-only checks of author, state and merged_at",
+  "references": [
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/5930",
+      "verified": true,
+      "title": "fix(harness-ts): reject blank, mis-cased, and switch-like interventions strings",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/5085",
+      "verified": true,
+      "title": "fix(strands-ts): reject a bare string as a background tasks selector array",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/5084",
+      "verified": true,
+      "title": "fix(background-tasks): reject a bare string as a tool selector list",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/4844",
+      "verified": true,
+      "title": "fix(strands-ts): run bash tool commands in isolation",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/shell/pull/125",
+      "verified": true,
+      "title": "fix(python): release the GIL while Shell runs a command",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-11-21T03:27:18Z",
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/4790",
+      "verified": true,
+      "title": "docs(multi-agent): set callback_handler=None on Python agents used as tools",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-10-07T19:33:15Z",
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/4787",
+      "verified": true,
+      "title": "docs(memory): clarify that injection uses max_entries, not a store's max_search_results",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/samples/pull/318",
+      "verified": true,
+      "title": "feat(typescript/02-custom-tools): turn-by-turn calendar assistant with clash handling and configurable settings",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/samples/pull/317",
+      "verified": true,
+      "title": "fix(typescript): install the SDK from npm in 02, 03, 05 and 06, and migrate to the 1.x API",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-10-14T22:26:15Z",
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/samples/pull/315",
+      "verified": true,
+      "title": "fix(typescript/01-first-agent): install the SDK from npm and pin the model",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-10-12T22:29:17Z",
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/4682",
+      "verified": true,
+      "title": "fix(strands-ts): format model-facing numbers independently of the host locale",
+      "state": "closed",
+      "merged": true,
+      "merged_at": "2026-09-29T17:02:43Z",
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/4680",
+      "verified": true,
+      "title": "fix(harness-py): reject blank, mis-cased, and switch-like interventions strings",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/strands-agents/harness-sdk/pull/4675",
+      "verified": true,
+      "title": "fix(strands-ts): include traceAttributes on memory spans",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/awslabs/agentcore-samples/pull/1947",
+      "verified": true,
+      "title": "Add POC Validator agent sample",
+      "state": "closed",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    },
+    {
+      "url": "https://github.com/awslabs/amazon-bedrock-agent-samples/issues/127",
+      "verified": true,
+      "title": "Amazon Bedrock Agent Samples - Financial Analyst and Portfolio system - Multi-Agent example [Content Improvement]",
+      "state": "open",
+      "merged": false,
+      "merged_at": null,
+      "author": "schinchli"
+    }
+  ]
+}
