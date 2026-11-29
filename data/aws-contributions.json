@@ -28,6 +28,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/bangalore-yugabytedb-user-group/events/316349639/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/e5f1bd6ab4a4.svg",
+        "source": "https://www.meetup.com/bangalore-yugabytedb-user-group/events/316349639/",
+        "alt": "Session overview: Building the Memory Layer for AI Agents",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -64,6 +74,16 @@
       "readerLink": {
         "url": "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/c248e0736576.svg",
+        "source": "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
+        "alt": "Session overview: Show Me Your Architecture track",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -98,6 +118,16 @@
       "readerLink": {
         "url": "https://www.linkedin.com/posts/kayleefung_gitlab-gitlabduo-awsbedrock-activity-7472112757203599360-ry1J",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/c066c51f83c2.svg",
+        "source": "https://www.linkedin.com/posts/kayleefung_gitlab-gitlabduo-awsbedrock-activity-7472112757203599360-ry1J",
+        "alt": "Session overview: GitLab Duo Agent Platform × Amazon Bedrock workshop",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -127,6 +157,16 @@
       "readerLink": {
         "url": "https://registration.awsevents.com/flow/awsevents/summitbom26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/0946157b4d52.svg",
+        "source": "https://registration.awsevents.com/flow/awsevents/summitbom26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+        "alt": "Session overview: GitLab Duo Agent Platform on Amazon Bedrock",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -158,6 +198,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-bhopal/events/314584960/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/905774fc2d22.svg",
+        "source": "https://www.meetup.com/aws-user-group-bhopal/events/314584960/",
+        "alt": "Session overview: Building Production-Ready GenAI Apps using Amazon Bedrock",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -197,6 +247,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/0a0432288154.svg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+        "alt": "Session overview: From Amazon Bedrock to Agents: Building Real GenAI Systems on AWS",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -226,6 +286,16 @@
       "readerLink": {
         "url": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/b7e98343f130.svg",
+        "source": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+        "alt": "Session overview: How I Built an AI Agent as My AWS Architect: Cost & Best Practices",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -262,6 +332,16 @@
       "readerLink": {
         "url": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/summit-bengaluru-2026.webp",
+        "caption": "GitLab booth team · AWS Summit Bengaluru 2026",
+        "source": "https://www.linkedin.com/posts/shashankk_aws-gitlab-amazonbedrock-activity-7453233109866565632-FmcN",
+        "alt": "GitLab team at the AWS Summit Bengaluru 2026 booth",
+        "kind": "event-photo"
       }
     },
     {
@@ -291,6 +371,16 @@
       "readerLink": {
         "url": "https://aws-community-day-rose.vercel.app/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/f36b2afee513.svg",
+        "source": "https://aws-community-day-rose.vercel.app/",
+        "alt": "Session overview: From Chatbots to Coworkers: Building Real AI Agents with Amazon",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -340,6 +430,16 @@
       "readerLink": {
         "url": "https://cspit.charusat.ac.in/club/AWS",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/charusat/endowment-teaching.webp",
+        "caption": "Teaching and architecture discussions · CHARUSAT",
+        "source": "https://www.linkedin.com/posts/dr-sanket-suthar_aws-awsacademy-awscertified-activity-7408790228334993408-FYAG",
+        "alt": "Teaching and architecture discussions · CHARUSAT",
+        "kind": "event-photo"
       }
     },
     {
@@ -377,6 +477,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/women-awsugnepal/events/312206661/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/29af1a061bf6.svg",
+        "source": "https://www.meetup.com/women-awsugnepal/events/312206661/",
+        "alt": "Session overview: Building Chatbots with Amazon Bedrock Knowledge Bases and Agents",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -416,6 +526,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=6GJMoxCP5L4",
         "label": "Watch the workshop"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/ai-for-bharat-2025.webp",
+        "caption": "Workshop announcement · Hack2skill / AI for Bharat",
+        "source": "https://www.linkedin.com/posts/hack2skill_aiforbharat-generativeai-amazonbedrock-activity-7397910571863601152-ESQ5",
+        "alt": "AI for Bharat poster announcing Shashank’s Amazon Bedrock content summarizer workshop",
+        "kind": "event-photo"
       }
     },
     {
@@ -476,6 +596,16 @@
       "readerLink": {
         "url": "https://acd25.awsugpune.org/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/aws-pune/workshop-speakers.webp",
+        "caption": "Workshop co-leads · Shashank Chinchli and Deepayan Pandharkar",
+        "source": "https://www.instagram.com/p/DO47QHKiVpN/",
+        "alt": "Shashank Chinchli and Deepayan Pandharkar leading the Amazon Bedrock workshop",
+        "kind": "event-photo"
       }
     },
     {
@@ -501,6 +631,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=BY4YlxhSKr8",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/video-BY4YlxhSKr8.jpg",
+        "source": "https://www.youtube.com/watch?v=BY4YlxhSKr8",
+        "alt": "Recording thumbnail: A beginners guide to Amazon Bedrock, Amazon Bedrock Knowledge Bases, Guardrails and Security",
+        "caption": "Thumbnail from the linked recording",
+        "kind": "recording"
       }
     },
     {
@@ -546,6 +686,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/awsugmum/events/300774049/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/mumbai-amazon-q-2024.webp",
+        "caption": "Amazon Q meetup speaker announcement · AWS User Group Mumbai",
+        "source": "https://www.linkedin.com/feed/update/urn:li:activity:7191624892063092736/",
+        "alt": "AWS User Group Mumbai poster for Shashank’s Let’s Innovate with Amazon Q session",
+        "kind": "event-photo"
       }
     },
     {
@@ -606,6 +756,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=4xi_btH4LBw",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/mumbai-2024.webp",
+        "caption": "Speaker announcement · AWS User Group Mumbai",
+        "source": "https://www.linkedin.com/posts/awsugmum_aws-cloud-cloudcomputing-activity-7171126915976687616-o1pi",
+        "alt": "AWS Community Day Mumbai 2024 speaker poster for Shashank Chinchli",
+        "kind": "event-photo"
       }
     },
     {
@@ -660,6 +820,16 @@
       "readerLink": {
         "url": "https://awsughyd.com/acd/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/hyderabad-2023.webp",
+        "caption": "Speaker recap · AWS Community Day Hyderabad 2023",
+        "source": "https://www.linkedin.com/posts/shashankk_aws-awscommunity-awsugindia-activity-7043457420794179584-OPFC",
+        "alt": "Photo collage from Shashank’s AWS Community Day Hyderabad 2023 recap",
+        "kind": "event-photo"
       }
     },
     {
@@ -717,6 +887,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=5banQvHheMM",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/mumbai-security-studio-2023.webp",
+        "caption": "Raise Your Security Posture · studio photo shared by Sanchit Jain",
+        "source": "https://www.linkedin.com/feed/update/urn:li:activity:7040193603586994176/",
+        "alt": "Studio photograph shared for Shashank’s Overview of Security on the Cloud session",
+        "kind": "event-photo"
       }
     },
     {
@@ -774,6 +954,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/week-3.png",
+        "source": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
+        "alt": "AWS UG Indore SAA-C03 Week 3 event artwork",
+        "caption": "AWS User Group Indore · Week 3 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -812,7 +1002,10 @@
         ]
       },
       "reviewed": "2026-11-28",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-31",
@@ -828,7 +1021,10 @@
       ],
       "photo": "",
       "host": "Technical publications",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-07-11",
@@ -844,7 +1040,10 @@
       ],
       "photo": "",
       "host": "Technical publications",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-01-11",
@@ -860,7 +1059,10 @@
       ],
       "photo": "",
       "host": "Technical publications",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-12-03",
@@ -876,7 +1078,10 @@
       ],
       "photo": "",
       "host": "Technical publications",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-01-27",
@@ -892,7 +1097,10 @@
       ],
       "photo": "",
       "host": "Technical publications",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2023-05-07",
@@ -908,7 +1116,10 @@
       ],
       "photo": "",
       "host": "Technical publications",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-03",
@@ -924,7 +1135,10 @@
       ],
       "photo": "",
       "host": "Technical publications",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-12-29",
@@ -940,7 +1154,10 @@
       ],
       "photo": "",
       "host": "Mr Cloud Architect",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-11-29",
@@ -956,7 +1173,10 @@
       ],
       "photo": "",
       "host": "Mr Cloud Architect",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-11-05",
@@ -972,7 +1192,10 @@
       ],
       "photo": "",
       "host": "Mr Cloud Architect",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-04-28",
@@ -988,7 +1211,10 @@
       ],
       "photo": "",
       "host": "Mr Cloud Architect",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-03-23",
@@ -1004,7 +1230,10 @@
       ],
       "photo": "",
       "host": "Mr Cloud Architect",
-      "tab": "resources"
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-11-07",
@@ -1020,7 +1249,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-12",
@@ -1036,7 +1268,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-12",
@@ -1052,7 +1287,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-03",
@@ -1068,7 +1306,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-11-21",
@@ -1084,7 +1325,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-08",
@@ -1100,7 +1344,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-01",
@@ -1116,7 +1363,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-09-30",
@@ -1132,7 +1382,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-15",
@@ -1148,7 +1401,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-10-13",
@@ -1164,7 +1420,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-09-29",
@@ -1180,7 +1439,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-09-29",
@@ -1196,7 +1458,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-09-29",
@@ -1212,7 +1477,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2026-08-31",
@@ -1232,7 +1500,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025-05-11",
@@ -1248,7 +1519,10 @@
       ],
       "photo": "",
       "host": "AWS & Strands open source",
-      "tab": "code"
+      "tab": "code",
+      "ecosystems": [
+        "aws"
+      ]
     },
     {
       "date": "2025",
@@ -1273,6 +1547,16 @@
       "readerLink": {
         "url": "/portfolio/#also",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/d38c298aee96.svg",
+        "source": "/portfolio/#also",
+        "alt": "Session overview: Additional AWS sessions",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -1298,6 +1582,16 @@
       "readerLink": {
         "url": "/portfolio/#also",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/b2601dcd946b.svg",
+        "source": "/portfolio/#also",
+        "alt": "Session overview: AWS Cloud Club CHARUSAT Infrastructure Camp",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -1334,6 +1628,16 @@
       "readerLink": {
         "url": "/portfolio/#also",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/vadodara-2023.webp",
+        "caption": "Session recap · AWS User Group Vadodara",
+        "source": "https://www.linkedin.com/posts/awsugbdq_awscommunityday-vadodara2023-awsvadodara-activity-7126536621780348928-EIXi",
+        "alt": "Organizer recap poster of Shashank presenting Amazon Security Lake at Vadodara 2023",
+        "kind": "event-photo"
       }
     },
     {
@@ -1363,6 +1667,16 @@
       "readerLink": {
         "url": "/portfolio/#also",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/bed90055ea49.svg",
+        "source": "/portfolio/#also",
+        "alt": "Session overview: AWS Community Day Nashik",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -1415,6 +1729,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/week-2.jpg",
+        "source": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
+        "alt": "AWS UG Indore SAA-C03 Week 2 event artwork",
+        "caption": "AWS User Group Indore · Week 2 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1465,6 +1789,17 @@
       "readerLink": {
         "url": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
         "label": "Explore the session"
+      },
+      "ecosystems": [
+        "google",
+        "gitlab"
+      ],
+      "thumbnail": {
+        "src": "/img/community/devfest-bengaluru-2026.webp",
+        "caption": "DevFest Bengaluru 2026 · GDG Cloud Bengaluru speaker announcement",
+        "source": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
+        "alt": "DevFest Bengaluru speaker poster for Shashank Chinchli’s Graph-Grounded Agents session",
+        "kind": "event-photo"
       }
     },
     {
@@ -1508,6 +1843,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/314628984/",
         "label": "View the event"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/community/indore-relaunch-group-2026.webp",
+        "alt": "AWS User Group Indore community group gathered at the 2026 relaunch event",
+        "caption": "AWS UG Indore relaunch · 16 May 2026. Group photograph from Vaibhav Shukla’s event recap.",
+        "source": "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/",
+        "kind": "event-photo"
       }
     },
     {
@@ -1543,6 +1888,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
         "label": "View the event"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/5e9c0e75bd61.svg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+        "alt": "Session overview: Building and securing OpenClaw on AWS",
+        "caption": "Session overview · Shashank Chinchli portfolio",
+        "kind": "summary"
       }
     },
     {
@@ -1578,6 +1933,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=wkTnMNkhFQc",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/week-1.jpg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317412137/",
+        "alt": "AWS UG Indore SAA-C03 Week 1 event artwork",
+        "caption": "AWS User Group Indore · Week 1 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1613,6 +1978,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/week-2.jpg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317438369/",
+        "alt": "AWS UG Indore SAA-C03 Week 2 event artwork",
+        "caption": "AWS User Group Indore · Week 2 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1648,6 +2023,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/week-3.png",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317612532/",
+        "alt": "AWS UG Indore SAA-C03 Week 3 event artwork",
+        "caption": "AWS User Group Indore · Week 3 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1679,6 +2064,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/317612590/",
         "label": "View the event"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/upcoming-week-4.svg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317612590/",
+        "alt": "AWS UG Indore SAA-C03 Week 4 event artwork",
+        "caption": "AWS User Group Indore · Week 4 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1710,6 +2105,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/317612601/",
         "label": "View the event"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/upcoming-week-5.svg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317612601/",
+        "alt": "AWS UG Indore SAA-C03 Week 5 event artwork",
+        "caption": "AWS User Group Indore · Week 5 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1741,6 +2146,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/317612604/",
         "label": "View the event"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/upcoming-week-6.svg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317612604/",
+        "alt": "AWS UG Indore SAA-C03 Week 6 event artwork",
+        "caption": "AWS User Group Indore · Week 6 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1772,6 +2187,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/317612610/",
         "label": "View the event"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/upcoming-week-7.svg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317612610/",
+        "alt": "AWS UG Indore SAA-C03 Week 7 event artwork",
+        "caption": "AWS User Group Indore · Week 7 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1803,6 +2228,16 @@
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/317612710/",
         "label": "View the event"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/upcoming-week-8.svg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317612710/",
+        "alt": "AWS UG Indore SAA-C03 Week 8 event artwork",
+        "caption": "AWS User Group Indore · Week 8 artwork",
+        "kind": "event-artwork"
       }
     },
     {
@@ -1864,6 +2299,16 @@
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=wkTnMNkhFQc",
         "label": "Watch the session"
+      },
+      "ecosystems": [
+        "aws"
+      ],
+      "thumbnail": {
+        "src": "/img/events/week-1.jpg",
+        "source": "https://www.meetup.com/aws-user-group-indore/events/317412137/",
+        "alt": "AWS UG Indore SAA-C03 Week 1 event artwork",
+        "caption": "AWS User Group Indore · Week 1 artwork",
+        "kind": "event-artwork"
       }
     }
   ],
