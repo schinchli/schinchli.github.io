@@ -22,6 +22,8 @@ def date_label(date):
 
 def entry(record):
     role = record['role']
+    title_url = record.get('titleUrl') or record['links'][0][0]
+    title_html = f'<a href="{esc(title_url, quote=True)}">{esc(record["title"])}</a>'
     # Status badges are generated locally; all other role text is escaped.
     if not re.fullmatch(r'<span class="status (merged|open)">(Merged|Open)</span> · Contributor', role):
         role = esc(role)
@@ -43,7 +45,7 @@ def entry(record):
     where = esc(record.get('location') or record['host'])
     overview = f'<p class="contribution-summary"><span><strong>When</strong> {when}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>Where</strong> {where}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>How</strong> {role} — {esc(context)}</span></p>'
     detail = f'<details class="contribution-detail"><summary>Details &amp; evidence</summary><div><p>{esc(record["body"])}</p>{facts}{learning}{mentions}</div></details>'
-    return f'''<article class="timeline-entry"><div class="entry-main"><span class="timeline-category">{esc(record['category'])}</span><h4><a href="{esc(record['links'][0][0],quote=True)}">{esc(record['title'])}</a></h4>{overview}<div class="links">{links}</div>{photos}{record.get('photo','')}{detail}</div></article>'''
+    return f'''<article class="timeline-entry"><div class="entry-main"><span class="timeline-category">{esc(record['category'])}</span><h4>{title_html}</h4>{overview}<div class="links">{links}</div>{photos}{record.get('photo','')}{detail}</div></article>'''
 
 
 def render_panel(key, label, panel_id, intro):
