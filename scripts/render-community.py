@@ -3,6 +3,7 @@ from pathlib import Path
 from datetime import datetime
 from html import escape as esc
 import json, re
+from source_links import link_sources
 
 ROOT = Path(__file__).resolve().parents[1]
 data = json.loads((ROOT / 'data/aws-contributions.json').read_text())
@@ -34,7 +35,7 @@ def entry(record):
     if learning: learning += '<p class="byline">'+esc(record['contentEvidence'])+'</p>'
     photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["src"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in record.get('photos', [])) + '</div>' if record.get('photos') else ''
     mentions = '<details class="session-evidence"><summary>Mentions &amp; community feedback</summary><ul>' + ''.join(f'<li><span class="evidence-kind">{esc(m["kind"])}</span><a href="{esc(m["url"],quote=True)}">{esc(m["author"])}</a><p>{esc(m["body"])}</p></li>' for m in record.get('mentions',[])) + '</ul></details>' if record.get('mentions') else ''
-    return f'''<article class="timeline-entry"><div class="timeline-date"><time datetime="{record['date']}">{date_label(record['date'])}</time><span class="timeline-category">{esc(record['category'])}</span></div><div><h4>{esc(record['title'])}</h4><p class="timeline-role">{role}</p><p>{esc(record['body'])}</p>{facts}{learning}<div class="links">{links}</div>{photos}{mentions}{record.get('photo','')}</div></article>'''
+    return f'''<article class="timeline-entry"><div class="timeline-date"><time datetime="{record['date']}">{date_label(record['date'])}</time><span class="timeline-category">{esc(record['category'])}</span></div><div><h4><a href="{esc(record['links'][0][0],quote=True)}">{esc(record['title'])}</a></h4><p class="timeline-role">{role}</p><p>{esc(record['body'])}</p>{facts}{learning}<div class="links">{links}</div>{photos}{mentions}{record.get('photo','')}</div></article>'''
 
 def render_panel(key, label, panel_id, intro):
     rows = [r for r in records if r['tab'] == key]
@@ -86,5 +87,5 @@ s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129c', s)
 s = s.replace('AWS contributions.<br>Year by year.', 'Speaking &amp; workshops.<br>Year by year.')
 s = s.replace('A dated record of my AWS community leadership, teaching, speaking, published architecture, and open-source work.', 'Talks, workshops and community hosting, with session topics, photos and public mentions. Explore code contributions and learning resources in their own tabs.')
 s = s.replace('Records through 28 November 2026', 'Speaking archive reviewed 29 November 2026')
-page.write_text(s)
+page.write_text(link_sources(s))
 print(f'Rendered {len(records)} records across 4 tabs; {len(speaking)} speaking records, {photo_count} photos, {mention_count} public mentions.')

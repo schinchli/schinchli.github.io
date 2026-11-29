@@ -2,6 +2,7 @@ import { readFile, writeFile, mkdir, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import path from 'node:path';
 import { marked } from 'marked';
+import { execFileSync } from 'node:child_process';
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const origin = 'https://schinchli.github.io';
@@ -64,3 +65,5 @@ for (const {url} of [...generated,{url:'/blog/'}]) {
 sitemap = sitemap.replace('</urlset>',[...generated,{url:'/blog/',date:posts[0].date}].map(p=>`  <url><loc>${origin}${p.url}</loc><lastmod>${p.date}</lastmod></url>`).join('\n')+'\n</urlset>');
 await write('sitemap.xml',sitemap);
 console.log(`Built ${posts.length-1} Markdown blog post, ${generated.length-(posts.length-1)} custom page, an ${allPosts.length}-article blog index, RSS and sitemap entries.`);
+
+execFileSync('python3', [path.join(root, 'scripts/source_links.py')], {stdio:'inherit'});
