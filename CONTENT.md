@@ -43,3 +43,8 @@ python3 scripts/render-community.py
 ```
 
 The archive is grouped by year, community/source, and descending date within each group. Update pull-request statuses only after checking their source.
+
+
+The AWS contribution archive has three separate tabs. Set each record's `tab` to `speaking`, `code`, or `resources` in `data/aws-contributions.json`. Speaking is the default view. Keep SDK pull requests in `code`; articles, independent tutorials and program administration belong in `resources`. Public event recordings remain with their speaking sessions.
+
+Use `mentions` for sourced organizer posts, attendee recaps and public comments, with `kind`, `author`, `body` (a short factual paraphrase), and `url`. Keep these distinct from co-presenter credits. Store credited event assets in `photos`; do not infer a speaking role from being tagged or pictured. Run `npm run build:community` after data changes. The homepage’s open-source card links directly to `#code`.
