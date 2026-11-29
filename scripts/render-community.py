@@ -21,6 +21,9 @@ def date_label(date):
 
 def entry(record):
     role = record['role']
+    title_html = esc(record['title'])
+    if record.get('titleUrl'):
+        title_html = f'<a href="{esc(record["titleUrl"], quote=True)}">{title_html}</a>'
     # Status badges are generated locally; all other role text is escaped.
     if not re.fullmatch(r'<span class="status (merged|open)">(Merged|Open)</span> · Contributor', role):
         role = esc(role)
@@ -34,7 +37,7 @@ def entry(record):
     if learning: learning += '<p class="byline">'+esc(record['contentEvidence'])+'</p>'
     photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["src"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in record.get('photos', [])) + '</div>' if record.get('photos') else ''
     mentions = '<details class="session-evidence"><summary>Mentions &amp; community feedback</summary><ul>' + ''.join(f'<li><span class="evidence-kind">{esc(m["kind"])}</span><a href="{esc(m["url"],quote=True)}">{esc(m["author"])}</a><p>{esc(m["body"])}</p></li>' for m in record.get('mentions',[])) + '</ul></details>' if record.get('mentions') else ''
-    return f'''<article class="timeline-entry"><div class="timeline-date"><time datetime="{record['date']}">{date_label(record['date'])}</time><span class="timeline-category">{esc(record['category'])}</span></div><div><h4>{esc(record['title'])}</h4><p class="timeline-role">{role}</p><p>{esc(record['body'])}</p>{facts}{learning}<div class="links">{links}</div>{photos}{mentions}{record.get('photo','')}</div></article>'''
+    return f'''<article class="timeline-entry"><div class="timeline-date"><time datetime="{record['date']}">{date_label(record['date'])}</time><span class="timeline-category">{esc(record['category'])}</span></div><div><h4>{title_html}</h4><p class="timeline-role">{role}</p><p>{esc(record['body'])}</p>{facts}{learning}<div class="links">{links}</div>{photos}{mentions}{record.get('photo','')}</div></article>'''
 
 def render_panel(key, label, panel_id, intro):
     rows = [r for r in records if r['tab'] == key]
