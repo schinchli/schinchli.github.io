@@ -329,11 +329,11 @@
       "title": "Building a content summarizer using Amazon Bedrock",
       "category": "Teaching",
       "role": "Workshop lead",
-      "body": "AI for Bharat, Workshop 1.",
+      "body": "Led Workshop 1 of the AI for Bharat initiative hosted by Hack2skill, building a content summarizer with Amazon Bedrock. The linked workshop recording documents the hands-on session.",
       "links": [
         [
           "https://www.youtube.com/watch?v=6GJMoxCP5L4",
-          "Recording"
+          "Watch AI for Bharat workshop"
         ],
         [
           "https://www.linkedin.com/posts/hack2skill_aiforbharat-generativeai-amazonbedrock-activity-7397910571863601152-ESQ5",
@@ -344,7 +344,7 @@
       "event": "AI for Bharat · hands-on learning lab",
       "location": "Online · 4–7 PM IST",
       "topic": "Document summarization with Amazon Bedrock and Streamlit; foundation-model integration",
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-11-29",
       "photos": [
         {
           "src": "/img/community/ai-for-bharat-2025.webp",
@@ -353,7 +353,9 @@
           "alt": "AI for Bharat poster announcing Shashank’s Amazon Bedrock content summarizer workshop"
         }
       ],
-      "tab": "speaking"
+      "tab": "speaking",
+      "titleUrl": "https://www.youtube.com/watch?v=6GJMoxCP5L4",
+      "recordingChannel": "Hack2skill / AI for Bharat"
     },
     {
       "date": "2025-08-23",
