@@ -4,41 +4,47 @@
     "date": "2026-07-11",
     "category": "Generative AI",
     "publication": "AWS Builder Center",
-    "url": "https://builder.aws.com/content/3GL3PS4JwwNBgwph16KjLhc0qLE/weekend-productivity-challenge-instanote-from-scattered-notes-to-a-calm-ai-planned-day"
+    "url": "https://builder.aws.com/content/3GL3PS4JwwNBgwph16KjLhc0qLE/weekend-productivity-challenge-instanote-from-scattered-notes-to-a-calm-ai-planned-day",
+    "description": "A weekend productivity project connecting captured notes with an AI-assisted daily plan."
   },
   {
     "title": "Build Secure and Responsible GenAI with Guardrails for Amazon Bedrock",
     "date": "2026-01-11",
     "category": "Security",
     "publication": "AWS in Plain English",
-    "url": "https://aws.plainenglish.io/build-secure-and-responsible-genai-with-guardrails-for-amazon-bedrock-01d112a49244"
+    "url": "https://aws.plainenglish.io/build-secure-and-responsible-genai-with-guardrails-for-amazon-bedrock-01d112a49244",
+    "description": "Practical guidance on Amazon Bedrock Guardrails for safer, more responsible generative AI applications."
   },
   {
     "title": "Automated Vulnerability Detection and Remediation with AWS Security Agent",
     "date": "2025-12-03",
     "category": "Security",
     "publication": "AWS in Plain English",
-    "url": "https://aws.plainenglish.io/how-to-use-aws-security-agent-for-automated-vulnerability-detection-and-remediation-cfdaef9af5b8"
+    "url": "https://aws.plainenglish.io/how-to-use-aws-security-agent-for-automated-vulnerability-detection-and-remediation-cfdaef9af5b8",
+    "description": "A walkthrough of AWS Security Agent for vulnerability detection and remediation workflows."
   },
   {
     "title": "How I Prepared for AWS Solutions Architect – Professional",
     "date": "2025-01-27",
     "category": "AWS certification",
     "publication": "AWS Builder Center",
-    "url": "https://builder.aws.com/content/2rDdOp0uuF9vGNdvkQmp3hygzzX/how-did-i-prepare-for-aws-certified-solutions-architect-professional-course-sap-c02"
+    "url": "https://builder.aws.com/content/2rDdOp0uuF9vGNdvkQmp3hygzzX/how-did-i-prepare-for-aws-certified-solutions-architect-professional-course-sap-c02",
+    "description": "Study planning, resources and preparation notes for the AWS Solutions Architect Professional exam."
   },
   {
     "title": "How to Improve the Security Posture of Your AWS Cloud",
     "date": "2023-05-07",
     "category": "Security",
     "publication": "LinkedIn",
-    "url": "https://www.linkedin.com/pulse/how-improve-security-posture-your-aws-cloud-shashank-chinchli"
+    "url": "https://www.linkedin.com/pulse/how-improve-security-posture-your-aws-cloud-shashank-chinchli",
+    "description": "Cloud-security practices and lessons from the AWS User Group Mumbai security learning series."
   },
   {
     "title": "Build Your Own Face Recognition Service Using Amazon Rekognition",
     "date": "2025-03",
     "category": "Architecture",
     "publication": "AWS Machine Learning Blog · March 2025 update co-author",
-    "url": "https://aws.amazon.com/blogs/machine-learning/build-your-own-face-recognition-service-using-amazon-rekognition/"
+    "url": "https://aws.amazon.com/blogs/machine-learning/build-your-own-face-recognition-service-using-amazon-rekognition/",
+    "description": "A serverless face-indexing and matching workflow with S3, Lambda, Rekognition and DynamoDB. Co-author of the March 2025 update."
   }
 ]

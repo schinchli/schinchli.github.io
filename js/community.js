@@ -52,6 +52,11 @@ function openHash() {
   const target = document.getElementById(location.hash.slice(1));
   if (!location.hash) { activatePanel('speaking-history'); return; }
   if (!target) return;
+  if (target.id === 'metrics') {
+    target.open = true;
+    target.scrollIntoView({block: 'start'});
+    return;
+  }
   const panel = target.closest('.archive-panel');
   if (!panel) return;
   activatePanel(panel.id);

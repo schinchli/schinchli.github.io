@@ -4,6 +4,7 @@ from datetime import datetime
 from html import escape as esc
 import json, re, sys, subprocess
 from source_links import link_sources
+from public_metrics import metric_cards, annual_metrics
 
 ROOT = Path(__file__).resolve().parents[1]
 if len(sys.argv) == 1:
@@ -101,8 +102,8 @@ def render_panel(key, label, panel_id, intro):
 speaking = [r for r in records if r['tab'] == 'speaking']
 photo_count = sum(len(r.get('photos',[])) for r in speaking)
 mention_count = sum(len(r.get('mentions',[])) for r in speaking)
-stats = [(len(speaking), 'speaking & workshop records'), (len({r['host'] for r in speaking}), 'host groups & event series'), (photo_count, 'photos & posters'), (mention_count, 'linked mentions & recaps')]
-impact = '<div class="impact-grid">' + ''.join(f'<div><strong>{n}</strong><span>{label}</span></div>' for n,label in stats) + '</div>'
+route = '/aws-community/' if scope == 'aws' else '/community/'
+impact = metric_cards(records, route)
 directory = '<details class="community-directory" id="community-sources"><summary>Explore the community event archives</summary><div class="community-source-grid">' + ''.join(f'<a href="{esc(c["archive"],quote=True)}"><strong>{esc(c["name"])}</strong><span>{esc(c["note"])}</span></a>' for c in data.get('communities',[])) + '</div></details>'
 tabs = [('speaking','Speaking & workshops','speaking-history'),('leadership','Indore co-lead','indore-leadership'),('code','Code contributions','code'),('resources','Articles & learning','learning-resources')]
 tablist = '<nav class="contribution-tabs" role="tablist" aria-label="Contribution categories">' + ''.join(f'<a href="#{pid}" role="tab" id="tab-{key}" aria-controls="{pid}" aria-selected="{str(key=="speaking").lower()}" tabindex="{0 if key=="speaking" else -1}">{esc(label)}<span>{sum(r["tab"]==key for r in records)}</span></a>' for key,label,pid in tabs) + '</nav>'
@@ -114,19 +115,19 @@ feature = f'''<div class="indore-lead-intro"><p>I co-lead AWS User Group Indore 
 lead_panel = render_panel('leadership','AWS UG Indore co-leader & co-organizer','indore-leadership','The 2026 relaunch and documented event schedule, arranged by year. Presenter credits are listed separately from my organizing role. Upcoming sessions retain their scheduled status; the bootcamp program also appears in learning resources.')
 lead_panel = lead_panel.replace('<div class="archive-controls">',feature+'<div class="archive-controls">',1)
 panels += lead_panel
-panels += render_panel('code','AWS code contributions','code','AWS and Strands SDK fixes, samples and documentation proposals. Status labels distinguish merged work from open or closed proposals. The 13 Strands pull requests include 5 merged and 8 open, recorded on 28 November 2026.')
+panels += render_panel('code','AWS code contributions','code','AWS and Strands SDK fixes, samples and documentation proposals. Status labels distinguish merged work from open or closed proposals. The 13 Strands pull requests include 5 merged and 8 open, verified on 29 November 2026.')
 panels += render_panel('resources','Articles, tutorials & learning initiatives','learning-resources','Published architecture articles, independent video tutorials and community learning programs. Speaking engagements and code proposals have their own tabs. <a href="/blog/">Browse the blog</a> or <a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">watch the Indore SAA-C03 playlist</a>.')
 scope_links = '<nav class="archive-scope" aria-label="Community archive scope">' + ''.join(f'<a href="{url}" '+('aria-current="page"' if key == scope else '')+f'>{label}</a>' for key,url,label in [('aws','/aws-community/','AWS contributions'),('all','/community/','All DevRel activities')]) + '</nav>'
 section = f'''<section class="block alt" aria-labelledby="h-record"><div class="container">
-{scope_links}<div class="impact-heading"><p class="section-label">ON STAGE · WITH THE COMMUNITY</p><h2 id="h-record">Knowledge shared.<br>Conversations started.</h2><p>Sessions across AWS User Groups, community events and developer conferences.</p></div>{impact}<p class="impact-note">Counts reflect documented records, not unique events or audience totals. Individual bootcamp weeks and broader programs may appear separately. Feedback is summarized from linked public sources.</p>{tablist}<noscript><style>.archive-panel[hidden]{{display:block!important}}.contribution-tabs a{{display:inline-flex!important}}</style><p>JavaScript is disabled; all four archives are shown below.</p></noscript>{panels}{directory}<a id="leadership" href="#indore-leadership">Explore Indore leadership</a><p class="byline mt-4">Archive refreshed {data['updated']}. Dates and session times retain their source precision; times appear only where documented. Photographs, mentions and comments link to their original sources. Code status dates are preserved in the code tab.</p></div></section>'''
+{scope_links}<div class="impact-heading"><p class="section-label">ENGINEERING · TEACHING · COMMUNITY</p><h2 id="h-record">Public work.<br>Year by year.</h2><p>Architecture shared through code, technical writing, workshops and community programs.</p></div>{impact}{annual_metrics(records)}{tablist}<noscript><style>.archive-panel[hidden]{{display:block!important}}.contribution-tabs a{{display:inline-flex!important}}</style><p>JavaScript is disabled; all four archives are shown below.</p></noscript>{panels}{directory}<a id="leadership" href="#indore-leadership">Explore Indore leadership</a><p class="byline mt-4">Archive refreshed {data['updated']}. Dates and session times retain their source precision; times appear only where documented. Photographs, mentions and comments link to their original sources. Code status dates are preserved in the code tab.</p></div></section>'''
 route = '/aws-community/' if scope == 'aws' else '/community/'
 page = ROOT / route.strip('/') / 'index.html'
 s = (ROOT / 'aws-community/index.html').read_text()
 start = s.index('<section class="block alt" aria-labelledby="h-record">')
 end = s.index('<section id="speaker"', start)
 s = s[:start] + section + s[end:]
-s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129f', s)
-s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129f', s)
+s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129g', s)
+s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129g', s)
 s = s.replace('AWS contributions.<br>Year by year.', 'Speaking &amp; workshops.<br>Year by year.')
 s = s.replace('A dated record of my AWS community leadership, teaching, speaking, published architecture, and open-source work.', 'Talks, workshops and community hosting, with session topics, photos and public mentions. Explore code contributions and learning resources in their own tabs.')
 s = s.replace('Records through 28 November 2026', 'Speaking archive reviewed 29 November 2026')
@@ -157,4 +158,10 @@ def schema_scope(match):
 s = re.sub(r'<script type="application/ld\+json">(.*?)</script>',schema_scope,s,count=1,flags=re.S)
 page.parent.mkdir(exist_ok=True)
 page.write_text(link_sources(s))
+if scope == 'all':
+    for filename in ('index.html','portfolio/index.html'):
+        home = ROOT / filename
+        text = home.read_text()
+        text = re.sub(r'<div class="proof-metrics">.*?</div>', lambda _: metric_cards(records, css='proof-metrics'), text, count=1, flags=re.S)
+        home.write_text(link_sources(text))
 print(f'Rendered {scope}: {len(records)} records across 4 tabs; {len(speaking)} speaking records, {photo_count} photos, {mention_count} public mentions.')
