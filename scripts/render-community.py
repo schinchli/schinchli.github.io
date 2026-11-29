@@ -25,42 +25,58 @@ def entry(record):
     if not re.fullmatch(r'<span class="status (merged|open)">(Merged|Open)</span> · Contributor', role):
         role = esc(role)
     links = ''.join(f'<a href="{esc(url, quote=True)}">{esc(label)}</a>' for url, label in record['links'])
-    fields = [("Event", record.get('event')), ("Host", record['host'] if record.get('event') else None), ("Where", record.get('location')), ("Topic", record.get('topic'))]
+    fields = [("Event", record.get('event')), ("Host", record['host'] if record.get('event') else None), ("Where", record.get('location')), ("Topic", record.get('topic')), ("Recording channel", record.get('recordingChannel'))]
     collaboration = record.get('collaboration')
     if collaboration:
         fields.append((collaboration['label'], ', '.join(collaboration['names'])))
     facts = '<dl class="event-facts">' + ''.join(f'<div><dt>{esc(label)}</dt><dd>{esc(value)}</dd></div>' for label, value in fields if value) + '</dl>' if record.get('event') else ''
     photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["src"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in record.get('photos', [])) + '</div>' if record.get('photos') else ''
-    return f'''<article class="timeline-entry"><div class="timeline-date"><time datetime="{record['date']}">{date_label(record['date'])}</time><span class="timeline-category">{esc(record['category'])}</span></div><div><h4>{esc(record['title'])}</h4><p class="timeline-role">{role}</p><p>{esc(record['body'])}</p>{facts}<div class="links">{links}</div>{photos}{record.get('photo','')}</div></article>'''
+    mentions = '<details class="session-evidence"><summary>Mentions &amp; community feedback</summary><ul>' + ''.join(f'<li><span class="evidence-kind">{esc(m["kind"])}</span><a href="{esc(m["url"],quote=True)}">{esc(m["author"])}</a><p>{esc(m["body"])}</p></li>' for m in record.get('mentions',[])) + '</ul></details>' if record.get('mentions') else ''
+    return f'''<article class="timeline-entry"><div class="timeline-date"><time datetime="{record['date']}">{date_label(record['date'])}</time><span class="timeline-category">{esc(record['category'])}</span></div><div><h4>{esc(record['title'])}</h4><p class="timeline-role">{role}</p><p>{esc(record['body'])}</p>{facts}<div class="links">{links}</div>{photos}{mentions}{record.get('photo','')}</div></article>'''
 
-archive = ''
-for year in years:
-    rows = [r for r in records if r['date'].startswith(year)]
-    groups = ''
-    for host in hosts:
-        entries = sorted((r for r in rows if r['host'] == host), key=lambda r: r['date'], reverse=True)
-        if not entries:
-            continue
-        groups += f'<section class="host-group" data-host="{esc(host,quote=True)}" aria-label="{esc(host,quote=True)} contributions in {year}"><h3>{esc(host)}</h3>{"".join(entry(r) for r in entries)}</section>'
-    archive += f'<details class="year-archive" id="year-{year}" {"open" if year == years[0] else ""}><summary><span>{year}</span><span class="year-count">{len(rows)} {"contribution" if len(rows)==1 else "contributions"}</span></summary>{groups}</details>'
+def render_panel(key, label, panel_id, intro):
+    rows = [r for r in records if r['tab'] == key]
+    panel_hosts = [h for h in hosts if any(r['host'] == h for r in rows)]
+    panel_years = sorted({r['date'][:4] for r in rows}, reverse=True)
+    archive = ''
+    for year in panel_years:
+        year_rows = [r for r in rows if r['date'].startswith(year)]
+        groups = ''
+        for host in panel_hosts:
+            entries = sorted((r for r in year_rows if r['host'] == host), key=lambda r: r['date'], reverse=True)
+            if entries:
+                groups += f'<section class="host-group" data-host="{esc(host,quote=True)}" aria-label="{esc(host,quote=True)} {esc(label.lower())} in {year}"><h3>{esc(host)}</h3>{"".join(entry(r) for r in entries)}</section>'
+        year_id = f'year-{year}' if key == 'speaking' else f'{key}-year-{year}'
+        archive += f'<details class="year-archive" id="{year_id}" {"open" if year == panel_years[0] else ""}><summary><span>{year}</span><span class="year-count">{len(year_rows)} {"record" if len(year_rows)==1 else "records"}</span></summary>{groups}</details>'
+    options = ''.join(f'<option value="{esc(h,quote=True)}">{esc(h)}</option>' for h in panel_hosts)
+    select_id = 'host-filter' if key == 'speaking' else f'{key}-host-filter'
+    selected = key == 'speaking'
+    return f'''<section class="archive-panel" id="{panel_id}" role="tabpanel" aria-labelledby="tab-{key}" tabindex="0" {"" if selected else "hidden"}>
+<h2>{esc(label)}</h2><p class="intro">{intro}</p>
+<div class="archive-controls"><label for="{select_id}">Community or source</label><select id="{select_id}" data-host-filter><option value="">All communities &amp; sources</option>{options}</select><p class="archive-count" role="status">{len(rows)} records · {len(panel_hosts)} {"host group or source" if len(panel_hosts)==1 else "host groups and sources"}</p></div>{archive}</section>'''
 
-options = ''.join(f'<option value="{esc(host,quote=True)}">{esc(host)}</option>' for host in hosts)
-stats = [(len(records), 'documented contributions'), (sum('event' in r for r in records), 'session & program records'), (sum(r['category']=='Writing' for r in records), 'published articles'), (sum('status merged' in r['role'] or 'status open' in r['role'] for r in records), 'Strands pull requests')]
+speaking = [r for r in records if r['tab'] == 'speaking']
+photo_count = sum(len(r.get('photos',[])) for r in speaking)
+mention_count = sum(len(r.get('mentions',[])) for r in speaking)
+stats = [(len(speaking), 'speaking & workshop records'), (len({r['host'] for r in speaking}), 'host groups & event series'), (photo_count, 'photos & posters'), (mention_count, 'linked mentions & recaps')]
 impact = '<div class="impact-grid">' + ''.join(f'<div><strong>{n}</strong><span>{label}</span></div>' for n,label in stats) + '</div>'
 directory = '<details class="community-directory" id="community-sources"><summary>Explore the community event archives</summary><div class="community-source-grid">' + ''.join(f'<a href="{esc(c["archive"],quote=True)}"><strong>{esc(c["name"])}</strong><span>{esc(c["note"])}</span></a>' for c in data.get('communities',[])) + '</div></details>'
-section = f''' <section class="block alt" aria-labelledby="h-record"><div class="container">
-<div class="impact-heading"><p class="section-label">THE WORK, DOCUMENTED</p><h2>Architecture shared.<br>Community strengthened.</h2><p>Teaching, building and sharing practical cloud architecture across AWS communities.</p></div>{impact}<p class="impact-note">Counts reflect this archive, not attendance or unique-event totals. Session records include individual bootcamp weeks and the overall program. Of the 13 Strands pull requests, 5 are merged and 8 are open as of 28 November 2026.</p>{directory}<div class="bootcamp-feature"><p class="section-label">2026 · AWS USER GROUP INDORE</p><h2>SAA-C03 community bootcamp</h2><p>Eight weeks of free AWS architecture learning with Shashank Chinchli. 14 November 2026–2 January 2027.</p><div class="links"><a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">Watch the complete playlist</a><a href="https://www.youtube.com/watch?v=wkTnMNkhFQc">Week 1: foundations</a><a href="https://www.youtube.com/watch?v=F8ZDbHkEUS0">Week 2: VPC networking</a><a href="https://www.youtube.com/watch?v=BxQ3jcuj8RU">Week 3: networking &amp; EC2</a><a href="https://aws-architecting-field-guide.schinchli.chatgpt.site/">Companion field guide</a></div></div>
-<div class="section-heading"><h2 id="h-record">By year.<br>By community.</h2><p class="intro">Choose a community or source. Find session topics, host groups, locations, collaborators, photos and recordings. Dates run newest first within each community.</p></div>
-<span id="leadership"></span><span id="code"></span>
-<div class="archive-controls"><label for="host-filter">Community or source</label><select id="host-filter"><option value="">All communities &amp; sources</option>{options}</select><p id="archive-count" role="status">{len(records)} contributions · {len(hosts)} communities and sources</p></div>
-{archive}<p class="byline mt-4">Record updated {data['updated']}. Dates retain the precision supported by their sources. Event websites, organizer announcements and linked recaps document the details; photographs and posters link to their original posts. Pull-request dates reflect submission or merge dates in IST; status is recorded as of this update.</p></div></section>'''
+tabs = [('speaking','Speaking & workshops','speaking-history'),('code','Code contributions','code'),('resources','Articles & learning','learning-resources')]
+tablist = '<nav class="contribution-tabs" role="tablist" aria-label="Contribution categories">' + ''.join(f'<a href="#{pid}" role="tab" id="tab-{key}" aria-controls="{pid}" aria-selected="{str(key=="speaking").lower()}" tabindex="{0 if key=="speaking" else -1}">{esc(label)}<span>{sum(r["tab"]==key for r in records)}</span></a>' for key,label,pid in tabs) + '</nav>'
+panels = render_panel('speaking','Speaking & workshops','speaking-history','Talks, technical workshops, community hosting and teaching sessions, grouped by year and host. Open a session’s mentions to read organizer announcements, attendee recaps and public comments.')
+panels += render_panel('code','AWS code contributions','code','AWS and Strands SDK fixes, samples and documentation proposals. Status labels distinguish merged work from open or closed proposals. The 13 Strands pull requests include 5 merged and 8 open, recorded on 28 November 2026.')
+panels += render_panel('resources','Articles, tutorials & learning initiatives','learning-resources','Published architecture articles, independent video tutorials and community learning programs. Speaking engagements and code proposals have their own tabs. <a href="/blog/">Browse the blog</a> or <a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">watch the Indore SAA-C03 playlist</a>.')
+section = f'''<section class="block alt" aria-labelledby="h-record"><div class="container">
+<div class="impact-heading"><p class="section-label">ON STAGE · WITH THE COMMUNITY</p><h2 id="h-record">Knowledge shared.<br>Conversations started.</h2><p>Sessions across AWS User Groups, community events and developer conferences.</p></div>{impact}<p class="impact-note">Counts reflect documented records, not unique events or audience totals. Individual bootcamp weeks and broader programs may appear separately. Feedback is summarized from linked public sources.</p>{tablist}<noscript><style>.archive-panel[hidden]{{display:block!important}}.contribution-tabs a{{display:inline-flex!important}}</style><p>JavaScript is disabled; all three archives are shown below.</p></noscript>{panels}{directory}<span id="leadership"></span><p class="byline mt-4">Speaking evidence reviewed {data['updated']}. Dates retain their source precision. Photographs, mentions and comments link to their original sources. Code status dates are preserved in the code tab.</p></div></section>'''
 page = ROOT / 'aws-community/index.html'
 s = page.read_text()
-s = re.sub(r'<a href="#year-2017">2017</a>', '', s)
 start = s.index('<section class="block alt" aria-labelledby="h-record">')
 end = s.index('<section id="speaker"', start)
 s = s[:start] + section + s[end:]
-s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261128d', s)
-s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261128d', s)
+s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129a', s)
+s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129a', s)
+s = s.replace('AWS contributions.<br>Year by year.', 'Speaking &amp; workshops.<br>Year by year.')
+s = s.replace('A dated record of my AWS community leadership, teaching, speaking, published architecture, and open-source work.', 'Talks, workshops and community hosting, with session topics, photos and public mentions. Explore code contributions and learning resources in their own tabs.')
+s = s.replace('Records through 28 November 2026', 'Speaking archive reviewed 29 November 2026')
 page.write_text(s)
-print(f'Rendered {len(records)} contributions, {len(years)} years, {len(hosts)} community/source groups.')
+print(f'Rendered {len(records)} records across 3 tabs; {len(speaking)} speaking records, {photo_count} photos, {mention_count} public mentions.')

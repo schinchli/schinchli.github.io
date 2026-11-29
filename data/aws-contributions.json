@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28",
+  "updated": "2026-11-29",
   "records": [
     {
       "date": "2026-09-19",
@@ -22,7 +22,8 @@
       "event": "Building the Memory Layer for AI Agents",
       "location": "Yugabyte, IndiQube Orion, HSR Layout, Bengaluru",
       "topic": "Amazon Bedrock segment within a workshop on persistent agent memory and distributed SQL",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-07-11",
@@ -52,7 +53,8 @@
           "Prabhu G."
         ]
       },
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-06",
@@ -80,7 +82,8 @@
           "Anuj Lalchandani"
         ]
       },
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-05-28",
@@ -103,7 +106,8 @@
       "event": "AWS Summit Mumbai 2026 · PRT102-S",
       "location": "Mumbai, India",
       "topic": "GitLab Duo Agent Platform integration with Amazon Bedrock",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-05-17",
@@ -128,7 +132,8 @@
           "Satyam Sharma"
         ]
       },
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-05-16",
@@ -161,7 +166,8 @@
           "Suyog Mittal"
         ]
       },
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-04-23",
@@ -184,7 +190,8 @@
       "event": "AWS Summit Bengaluru 2026 · DEV114",
       "location": "Bengaluru, India",
       "topic": "AI architect agent, AWS cost analysis and architecture best practices",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-04-22",
@@ -214,7 +221,8 @@
           "source": "https://www.linkedin.com/posts/shashankk_aws-gitlab-amazonbedrock-activity-7453233109866565632-FmcN",
           "alt": "GitLab team at the AWS Summit Bengaluru 2026 booth"
         }
-      ]
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2026-04-04",
@@ -237,7 +245,8 @@
       "event": "AWS Student Community Day CHARUSAT 2026",
       "location": "CHARUSAT, Gujarat, India",
       "topic": "Building practical AI agents with Amazon services",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2025-12-17",
@@ -280,7 +289,8 @@
           "source": "https://www.linkedin.com/posts/dr-sanket-suthar_aws-awsacademy-awscertified-activity-7408790228334993408-FYAG",
           "alt": "CHARUSAT Endowment Chair program · December 2025"
         }
-      ]
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2025-12-13",
@@ -303,7 +313,16 @@
       "event": "AWS UG Women in Tech Nepal × Web Weekend Kathmandu",
       "location": "SecurityPal Office, Baluwatar, Kathmandu, Nepal",
       "topic": "RAG chatbots, Knowledge Bases, Agents for Amazon Bedrock and secure application integration",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "mentions": [
+        {
+          "kind": "Attendee recap",
+          "author": "Dipa Adhikari",
+          "body": "Describes learning Bedrock chatbot patterns and thanks Shashank and the community organizers for the workshop.",
+          "url": "https://np.linkedin.com/in/dipa-adhikari-a87a93303"
+        }
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2025-11-25",
@@ -333,7 +352,8 @@
           "source": "https://www.linkedin.com/posts/hack2skill_aiforbharat-generativeai-amazonbedrock-activity-7397910571863601152-ESQ5",
           "alt": "AI for Bharat poster announcing Shashank’s Amazon Bedrock content summarizer workshop"
         }
-      ]
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2025-08-23",
@@ -379,7 +399,16 @@
           "source": "https://www.instagram.com/p/DO47QHKiVpN/",
           "alt": "Participants building Amazon Bedrock agents at the Pune workshop"
         }
-      ]
+      ],
+      "mentions": [
+        {
+          "kind": "Organizer recap",
+          "author": "AWS User Group Pune",
+          "body": "Credits Shashank and Deepayan Pandharkar with leading the hands-on Bedrock agents workshop.",
+          "url": "https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A7375814483681742848/"
+        }
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2025-01-22",
@@ -398,7 +427,8 @@
       "event": "BeSA Cloud Academy",
       "location": "Online",
       "topic": "Bedrock foundations, Knowledge Bases, guardrails and security",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2024-05-11",
@@ -421,7 +451,24 @@
       "event": "AWS User Group Mumbai monthly meetup",
       "location": "ITM IDM, Mumbai, India",
       "topic": "Amazon Q and practical generative AI innovation",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "mentions": [
+        {
+          "kind": "Organizer announcement",
+          "author": "AWS User Group Mumbai",
+          "body": "Names Shashank as the Amazon Q speaker and confirms the 11 May 2024 meetup at ITM IDM.",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7191624892063092736/"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/img/community/mumbai-amazon-q-2024.webp",
+          "caption": "Amazon Q meetup speaker announcement · AWS User Group Mumbai",
+          "source": "https://www.linkedin.com/feed/update/urn:li:activity:7191624892063092736/",
+          "alt": "AWS User Group Mumbai poster for Shashank’s Let’s Innovate with Amazon Q session"
+        }
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2024-04-06",
@@ -461,7 +508,22 @@
           "source": "https://www.linkedin.com/posts/awsugmum_aws-cloud-cloudcomputing-activity-7171126915976687616-o1pi",
           "alt": "AWS Community Day Mumbai 2024 speaker poster for Shashank Chinchli"
         }
-      ]
+      ],
+      "mentions": [
+        {
+          "kind": "Organizer speaker spotlight",
+          "author": "AWS User Group Mumbai",
+          "body": "Announces the cloud security and GenAI session for AWS Community Day Mumbai 2024.",
+          "url": "https://www.linkedin.com/posts/awsugmum_aws-cloud-cloudcomputing-activity-7171126915976687616-o1pi"
+        },
+        {
+          "kind": "Attendee recap",
+          "author": "Nishith Savla",
+          "body": "Describes the joint session’s use of GenAI agents for cloud security analysis, visualizations and recommendations.",
+          "url": "https://in.linkedin.com/in/nishith-savla"
+        }
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2023-03-18",
@@ -501,7 +563,16 @@
           "source": "https://www.linkedin.com/posts/shashankk_aws-awscommunity-awsugindia-activity-7043457420794179584-OPFC",
           "alt": "Photo collage from Shashank’s AWS Community Day Hyderabad 2023 recap"
         }
-      ]
+      ],
+      "mentions": [
+        {
+          "kind": "Public comment",
+          "author": "Ridhima Kapoor",
+          "body": "Thanks Shashank for helping AWS community members learn about security.",
+          "url": "https://www.linkedin.com/posts/shashankk_aws-awscommunity-awsugindia-activity-7043457420794179584-OPFC"
+        }
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2023-03-11",
@@ -523,8 +594,26 @@
       "host": "AWS User Group Mumbai",
       "event": "AWS UG Mumbai · Raise Your Security Posture, Session 1",
       "location": "Online",
-      "topic": "AWS cloud security foundations",
-      "reviewed": "2026-11-28"
+      "topic": "Cloud security incidents, NIST and MITRE frameworks, shared responsibility and AWS Well-Architected",
+      "reviewed": "2026-11-28",
+      "mentions": [
+        {
+          "kind": "Organizer announcement",
+          "author": "Sanchit Jain",
+          "body": "Identifies Shashank as the Session 1 presenter and shares a photograph from the studio.",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7040193603586994176/"
+        }
+      ],
+      "photos": [
+        {
+          "src": "/img/community/mumbai-security-studio-2023.webp",
+          "caption": "Raise Your Security Posture · studio photo shared by Sanchit Jain",
+          "source": "https://www.linkedin.com/feed/update/urn:li:activity:7040193603586994176/",
+          "alt": "Studio photograph shared for Shashank’s Overview of Security on the Cloud session"
+        }
+      ],
+      "recordingChannel": "AWS User Group India",
+      "tab": "speaking"
     },
     {
       "date": "2026-11-28",
@@ -557,7 +646,8 @@
           "AWS Student Builder Group CHARUSAT"
         ]
       },
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-11-14",
@@ -594,7 +684,8 @@
           "AWS Student Builder Group CHARUSAT"
         ]
       },
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "resources"
     },
     {
       "date": "2026-10-31",
@@ -609,7 +700,8 @@
         ]
       ],
       "photo": "",
-      "host": "Technical publications"
+      "host": "Technical publications",
+      "tab": "resources"
     },
     {
       "date": "2026-07-11",
@@ -624,7 +716,8 @@
         ]
       ],
       "photo": "",
-      "host": "Technical publications"
+      "host": "Technical publications",
+      "tab": "resources"
     },
     {
       "date": "2026-01-11",
@@ -639,7 +732,8 @@
         ]
       ],
       "photo": "",
-      "host": "Technical publications"
+      "host": "Technical publications",
+      "tab": "resources"
     },
     {
       "date": "2025-12-03",
@@ -654,7 +748,8 @@
         ]
       ],
       "photo": "",
-      "host": "Technical publications"
+      "host": "Technical publications",
+      "tab": "resources"
     },
     {
       "date": "2025-01-27",
@@ -669,7 +764,8 @@
         ]
       ],
       "photo": "",
-      "host": "Technical publications"
+      "host": "Technical publications",
+      "tab": "resources"
     },
     {
       "date": "2023-05-07",
@@ -684,7 +780,8 @@
         ]
       ],
       "photo": "",
-      "host": "Technical publications"
+      "host": "Technical publications",
+      "tab": "resources"
     },
     {
       "date": "2025-03",
@@ -699,7 +796,8 @@
         ]
       ],
       "photo": "",
-      "host": "Technical publications"
+      "host": "Technical publications",
+      "tab": "resources"
     },
     {
       "date": "2025-12-29",
@@ -714,7 +812,8 @@
         ]
       ],
       "photo": "",
-      "host": "Mr Cloud Architect"
+      "host": "Mr Cloud Architect",
+      "tab": "resources"
     },
     {
       "date": "2025-11-29",
@@ -729,7 +828,8 @@
         ]
       ],
       "photo": "",
-      "host": "Mr Cloud Architect"
+      "host": "Mr Cloud Architect",
+      "tab": "resources"
     },
     {
       "date": "2025-11-05",
@@ -744,7 +844,8 @@
         ]
       ],
       "photo": "",
-      "host": "Mr Cloud Architect"
+      "host": "Mr Cloud Architect",
+      "tab": "resources"
     },
     {
       "date": "2025-04-28",
@@ -759,7 +860,8 @@
         ]
       ],
       "photo": "",
-      "host": "Mr Cloud Architect"
+      "host": "Mr Cloud Architect",
+      "tab": "resources"
     },
     {
       "date": "2025-03-23",
@@ -774,7 +876,8 @@
         ]
       ],
       "photo": "",
-      "host": "Mr Cloud Architect"
+      "host": "Mr Cloud Architect",
+      "tab": "resources"
     },
     {
       "date": "2026-11-07",
@@ -789,7 +892,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-10-12",
@@ -804,7 +908,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-10-12",
@@ -819,7 +924,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-10-03",
@@ -834,7 +940,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-11-21",
@@ -849,7 +956,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-10-08",
@@ -864,7 +972,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-10-01",
@@ -879,7 +988,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-09-30",
@@ -894,7 +1004,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-10-15",
@@ -909,7 +1020,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-10-13",
@@ -924,7 +1036,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-09-29",
@@ -939,7 +1052,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-09-29",
@@ -954,7 +1068,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-09-29",
@@ -969,7 +1084,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2026-08-31",
@@ -988,7 +1104,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2025-05-11",
@@ -1003,7 +1120,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS & Strands open source"
+      "host": "AWS & Strands open source",
+      "tab": "code"
     },
     {
       "date": "2025",
@@ -1022,7 +1140,8 @@
         ]
       ],
       "photo": "",
-      "host": "AWS Summits & workshops"
+      "host": "AWS Summits & workshops",
+      "tab": "speaking"
     },
     {
       "date": "2024-03-04",
@@ -1041,7 +1160,8 @@
       "event": "AWS Cloud Club CHARUSAT Infrastructure Camp",
       "location": "CHARUSAT, Gujarat, India",
       "topic": "Cloud infrastructure and architecture foundations",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2023-11-04",
@@ -1071,7 +1191,8 @@
           "source": "https://www.linkedin.com/posts/awsugbdq_awscommunityday-vadodara2023-awsvadodara-activity-7126536621780348928-EIXi",
           "alt": "Organizer recap poster of Shashank presenting Amazon Security Lake at Vadodara 2023"
         }
-      ]
+      ],
+      "tab": "speaking"
     },
     {
       "date": "2023",
@@ -1094,7 +1215,8 @@
       "event": "AWS Community Day Nashik 2023",
       "location": "Nashik, India",
       "topic": "Modern application lifecycles and DevOps on AWS",
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
     },
     {
       "date": "2026-11-21",
@@ -1123,7 +1245,53 @@
           "AWS Student Builder Group CHARUSAT"
         ]
       },
-      "reviewed": "2026-11-28"
+      "reviewed": "2026-11-28",
+      "tab": "speaking"
+    },
+    {
+      "date": "2026-11-21",
+      "title": "Graph-Grounded Agents with Google Antigravity, MCP and GitLab Orbit",
+      "category": "Speaking",
+      "role": "Speaker",
+      "body": "DevFest Bengaluru 2026 session on graph-based intelligence and agentic developer workflows. The organizer announcement and attendee recaps document the talk.",
+      "host": "GDG Cloud Bengaluru",
+      "event": "DevFest Bengaluru 2026 · AI track",
+      "location": "Google Ananta, Bengaluru, India",
+      "topic": "Graph-grounded agents, structured knowledge, MCP and GitLab Orbit",
+      "links": [
+        [
+          "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
+          "Organizer speaker announcement"
+        ],
+        [
+          "https://in.linkedin.com/in/alisha-verma-av02",
+          "Attendee recap"
+        ]
+      ],
+      "photos": [
+        {
+          "src": "/img/community/devfest-bengaluru-2026.webp",
+          "caption": "DevFest Bengaluru 2026 · GDG Cloud Bengaluru speaker announcement",
+          "source": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
+          "alt": "DevFest Bengaluru speaker poster for Shashank Chinchli’s Graph-Grounded Agents session"
+        }
+      ],
+      "mentions": [
+        {
+          "kind": "Attendee recap",
+          "author": "Alisha Verma",
+          "body": "Lists Graph-Grounded Agents among the AI-track sessions attended at Google Ananta.",
+          "url": "https://in.linkedin.com/in/alisha-verma-av02"
+        },
+        {
+          "kind": "Track host recap & public reply",
+          "author": "Rachana Kulkarni",
+          "body": "Highlights graph-grounded agents, Antigravity and connected developer tools in the closing AI-track session. Shashank’s public reply confirms the discussion.",
+          "url": "https://www.linkedin.com/feed/update/urn:li:ugcPost:7530674455333949440/"
+        }
+      ],
+      "reviewed": "2026-11-29",
+      "tab": "speaking"
     }
   ],
   "communities": [
@@ -1171,6 +1339,11 @@
       "name": "CHARUSAT student community",
       "archive": "https://cspit.charusat.ac.in/club/AWS",
       "note": "Student community programs, teaching and mentoring"
+    },
+    {
+      "name": "GDG Cloud Bengaluru",
+      "archive": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
+      "note": "DevFest Bengaluru 2026 · Graph-Grounded Agents speaker announcement"
     }
   ]
 }

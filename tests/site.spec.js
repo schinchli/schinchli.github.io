@@ -49,12 +49,16 @@ test('AWS showcase is reachable and separates merged contributions', async ({ pa
   await page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'AWS contributions', exact: true }).click();
   await expect(page).toHaveURL(/\/aws-community\/$/);
   await expect(page.locator('h1')).toContainText('Year by year');
+  await page.getByRole('tab', { name: /Code contributions/ }).click();
+  await expect(page.locator('#code')).toBeVisible();
+  await expect(page.locator('#speaking-history')).toBeHidden();
   await expect(page.locator('#year-2026')).toContainText('SAA-C03');
   await expect(page.locator('.status.merged')).toHaveCount(5);
   await expect(page.locator('.status.open')).toHaveCount(8);
-  await page.getByLabel('Community or source').selectOption('AWS User Group Indore');
-  await expect(page.locator('.host-group:visible .timeline-entry')).toHaveCount(4);
-  await expect(page.getByRole('status')).toContainText('AWS User Group Indore');
+  await page.getByRole('tab', { name: /Speaking & workshops/ }).click();
+  await page.locator('#host-filter').selectOption('AWS User Group Indore');
+  await expect(page.locator('.host-group:visible .timeline-entry')).toHaveCount(3);
+  await expect(page.locator('#speaking-history').getByRole('status')).toContainText('AWS User Group Indore');
 });
 
 test('blog search, topics and original articles work', async ({ page }) => {
