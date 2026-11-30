@@ -79,12 +79,26 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/c248e0736576.svg",
-        "source": "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
-        "alt": "Session overview: Show Me Your Architecture track",
-        "caption": "Session overview · Shashank Chinchli portfolio",
-        "kind": "summary"
-      }
+        "src": "/img/community/aws-community-day-bengaluru-2026.webp",
+        "caption": "Photo: Show Me Your Architecture · AWS Community Day Bengaluru 2026",
+        "source": "https://acd.awsugblr.in/",
+        "alt": "Shashank Chinchli co-hosting the Show Me Your Architecture track at AWS Community Day Bengaluru 2026",
+        "kind": "event-photo"
+      },
+      "photos": [
+        {
+          "src": "/img/community/aws-community-day-bengaluru-2026.webp",
+          "caption": "Photo: Show Me Your Architecture · AWS Community Day Bengaluru 2026",
+          "source": "https://acd.awsugblr.in/",
+          "alt": "Shashank Chinchli co-hosting the Show Me Your Architecture track at AWS Community Day Bengaluru 2026"
+        },
+        {
+          "src": "/img/events/c248e0736576.svg",
+          "caption": "Session overview · Shashank Chinchli portfolio",
+          "source": "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
+          "alt": "Session overview: Show Me Your Architecture track"
+        }
+      ]
     },
     {
       "date": "2026-06",
@@ -162,12 +176,26 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/0946157b4d52.svg",
-        "source": "https://registration.awsevents.com/flow/awsevents/summitbom26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
-        "alt": "Session overview: GitLab Duo Agent Platform on Amazon Bedrock",
-        "caption": "Session overview · Shashank Chinchli portfolio",
-        "kind": "summary"
-      }
+        "src": "/img/community/aws-summit-mumbai-bedrock-2026.webp",
+        "caption": "Photo: GitLab Duo Agent Platform on Amazon Bedrock · AWS Summit Mumbai 2026",
+        "source": "https://aws.amazon.com/events/summits/mumbai/",
+        "alt": "Shashank Chinchli presenting GitLab Duo Agent Platform on Amazon Bedrock at AWS Summit Mumbai 2026",
+        "kind": "event-photo"
+      },
+      "photos": [
+        {
+          "src": "/img/community/aws-summit-mumbai-bedrock-2026.webp",
+          "caption": "Photo: GitLab Duo Agent Platform on Amazon Bedrock · AWS Summit Mumbai 2026",
+          "source": "https://aws.amazon.com/events/summits/mumbai/",
+          "alt": "Shashank Chinchli presenting GitLab Duo Agent Platform on Amazon Bedrock at AWS Summit Mumbai 2026"
+        },
+        {
+          "src": "/img/events/0946157b4d52.svg",
+          "caption": "Session overview · Shashank Chinchli portfolio",
+          "source": "https://registration.awsevents.com/flow/awsevents/summitbom26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+          "alt": "Session overview: GitLab Duo Agent Platform on Amazon Bedrock"
+        }
+      ]
     },
     {
       "date": "2026-05-17",
@@ -252,12 +280,26 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/0a0432288154.svg",
+        "src": "/img/community/awsug-indore-bedrock-agents-2026.webp",
+        "caption": "Photo: From Amazon Bedrock to Agents · AWS User Group Indore relaunch 2026",
         "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
-        "alt": "Session overview: From Amazon Bedrock to Agents: Building Real GenAI Systems on AWS",
-        "caption": "Session overview · Shashank Chinchli portfolio",
-        "kind": "summary"
-      }
+        "alt": "Shashank Chinchli presenting From Amazon Bedrock to Agents at the AWS User Group Indore relaunch",
+        "kind": "event-photo"
+      },
+      "photos": [
+        {
+          "src": "/img/community/awsug-indore-bedrock-agents-2026.webp",
+          "caption": "Photo: From Amazon Bedrock to Agents · AWS User Group Indore relaunch 2026",
+          "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+          "alt": "Shashank Chinchli presenting From Amazon Bedrock to Agents at the AWS User Group Indore relaunch"
+        },
+        {
+          "src": "/img/events/0a0432288154.svg",
+          "caption": "Session overview · Shashank Chinchli portfolio",
+          "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
+          "alt": "Session overview: From Amazon Bedrock to Agents: Building Real GenAI Systems on AWS"
+        }
+      ]
     },
     {
       "date": "2026-04-23",
@@ -291,12 +333,26 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/b7e98343f130.svg",
+        "src": "/img/community/aws-summit-bengaluru-ai-architect-2026.webp",
+        "caption": "Photo: AI Architect: Cost & Best Practices · AWS Summit Bengaluru 2026",
         "source": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
-        "alt": "Session overview: How I Built an AI Agent as My AWS Architect: Cost & Best Practices",
-        "caption": "Session overview · Shashank Chinchli portfolio",
-        "kind": "summary"
-      }
+        "alt": "Shashank Chinchli presenting How I Built an AI Agent as My AWS Architect at AWS Summit Bengaluru 2026",
+        "kind": "event-photo"
+      },
+      "photos": [
+        {
+          "src": "/img/community/aws-summit-bengaluru-ai-architect-2026.webp",
+          "caption": "Photo: AI Architect: Cost & Best Practices · AWS Summit Bengaluru 2026",
+          "source": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+          "alt": "Shashank Chinchli presenting How I Built an AI Agent as My AWS Architect at AWS Summit Bengaluru 2026"
+        },
+        {
+          "src": "/img/events/b7e98343f130.svg",
+          "caption": "Session overview · Shashank Chinchli portfolio",
+          "source": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+          "alt": "Session overview: How I Built an AI Agent as My AWS Architect: Cost & Best Practices"
+        }
+      ]
     },
     {
       "date": "2026-04-22",
@@ -321,6 +377,12 @@
       "reviewed": "2026-11-28",
       "photos": [
         {
+          "src": "/img/community/aws-summit-bengaluru-gitlab-bedrock-2026.webp",
+          "caption": "Photo: GitLab Duo Agent Platform with Amazon Bedrock · AWS Summit Bengaluru 2026",
+          "source": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+          "alt": "Shashank Chinchli presenting GitLab Duo Agent Platform powered by Amazon Bedrock at AWS Summit Bengaluru 2026"
+        },
+        {
           "src": "/img/community/summit-bengaluru-2026.webp",
           "caption": "GitLab booth team · AWS Summit Bengaluru 2026",
           "source": "https://www.linkedin.com/posts/shashankk_aws-gitlab-amazonbedrock-activity-7453233109866565632-FmcN",
@@ -337,10 +399,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/community/summit-bengaluru-2026.webp",
-        "caption": "GitLab booth team · AWS Summit Bengaluru 2026",
-        "source": "https://www.linkedin.com/posts/shashankk_aws-gitlab-amazonbedrock-activity-7453233109866565632-FmcN",
-        "alt": "GitLab team at the AWS Summit Bengaluru 2026 booth",
+        "src": "/img/community/aws-summit-bengaluru-gitlab-bedrock-2026.webp",
+        "caption": "Photo: GitLab Duo Agent Platform with Amazon Bedrock · AWS Summit Bengaluru 2026",
+        "source": "https://registration.awsevents.com/flow/awsevents/summitblr26/publiceventcatalog/page/publicsessioncatalog?search=Chinchli",
+        "alt": "Shashank Chinchli presenting GitLab Duo Agent Platform powered by Amazon Bedrock at AWS Summit Bengaluru 2026",
         "kind": "event-photo"
       }
     },
@@ -731,6 +793,12 @@
       "reviewed": "2026-11-28",
       "photos": [
         {
+          "src": "/img/community/aws-community-day-mumbai-genai-security-2024.webp",
+          "caption": "Photo: Cloud Security with GenAI · AWS Community Day Mumbai 2024",
+          "source": "https://www.youtube.com/watch?v=4xi_btH4LBw",
+          "alt": "Shashank Chinchli and Ravindra Ved presenting Enhancing your Cloud Security Posture with GenAI at AWS Community Day Mumbai 2024"
+        },
+        {
           "src": "/img/community/mumbai-2024.webp",
           "caption": "Speaker announcement · AWS User Group Mumbai",
           "source": "https://www.linkedin.com/posts/awsugmum_aws-cloud-cloudcomputing-activity-7171126915976687616-o1pi",
@@ -761,10 +829,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/community/mumbai-2024.webp",
-        "caption": "Speaker announcement · AWS User Group Mumbai",
-        "source": "https://www.linkedin.com/posts/awsugmum_aws-cloud-cloudcomputing-activity-7171126915976687616-o1pi",
-        "alt": "AWS Community Day Mumbai 2024 speaker poster for Shashank Chinchli",
+        "src": "/img/community/aws-community-day-mumbai-genai-security-2024.webp",
+        "caption": "Photo: Cloud Security with GenAI · AWS Community Day Mumbai 2024",
+        "source": "https://www.youtube.com/watch?v=4xi_btH4LBw",
+        "alt": "Shashank Chinchli and Ravindra Ved presenting Enhancing your Cloud Security Posture with GenAI at AWS Community Day Mumbai 2024",
         "kind": "event-photo"
       }
     },
@@ -1632,6 +1700,12 @@
       "reviewed": "2026-11-28",
       "photos": [
         {
+          "src": "/img/community/aws-community-day-vadodara-security-lake-2023.webp",
+          "caption": "Photo: Amazon Security Lake · AWS Community Day Vadodara 2023",
+          "source": "https://www.linkedin.com/posts/awsugbdq_awscommunityday-vadodara2023-awsvadodara-activity-7126536621780348928-EIXi",
+          "alt": "Shashank Chinchli presenting Amazon Security Lake at AWS Community Day Vadodara 2023"
+        },
+        {
           "src": "/img/community/vadodara-2023.webp",
           "caption": "Session recap · AWS User Group Vadodara",
           "source": "https://www.linkedin.com/posts/awsugbdq_awscommunityday-vadodara2023-awsvadodara-activity-7126536621780348928-EIXi",
@@ -1648,10 +1722,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/community/vadodara-2023.webp",
-        "caption": "Session recap · AWS User Group Vadodara",
+        "src": "/img/community/aws-community-day-vadodara-security-lake-2023.webp",
+        "caption": "Photo: Amazon Security Lake · AWS Community Day Vadodara 2023",
         "source": "https://www.linkedin.com/posts/awsugbdq_awscommunityday-vadodara2023-awsvadodara-activity-7126536621780348928-EIXi",
-        "alt": "Organizer recap poster of Shashank presenting Amazon Security Lake at Vadodara 2023",
+        "alt": "Shashank Chinchli presenting Amazon Security Lake at AWS Community Day Vadodara 2023",
         "kind": "event-photo"
       }
     },
@@ -1778,6 +1852,12 @@
       ],
       "photos": [
         {
+          "src": "/img/community/devfest-bengaluru-speaker-2026.webp",
+          "caption": "Photo: Graph-Grounded Agents · DevFest Bengaluru 2026",
+          "source": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
+          "alt": "Shashank Chinchli presenting Graph-Grounded Agents at DevFest Bengaluru 2026"
+        },
+        {
           "src": "/img/community/devfest-bengaluru-2026.webp",
           "caption": "DevFest Bengaluru 2026 · GDG Cloud Bengaluru speaker announcement",
           "source": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
@@ -1810,10 +1890,10 @@
         "gitlab"
       ],
       "thumbnail": {
-        "src": "/img/community/devfest-bengaluru-2026.webp",
-        "caption": "DevFest Bengaluru 2026 · GDG Cloud Bengaluru speaker announcement",
+        "src": "/img/community/devfest-bengaluru-speaker-2026.webp",
+        "caption": "Photo: Graph-Grounded Agents · DevFest Bengaluru 2026",
         "source": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
-        "alt": "DevFest Bengaluru speaker poster for Shashank Chinchli’s Graph-Grounded Agents session",
+        "alt": "Shashank Chinchli presenting Graph-Grounded Agents at DevFest Bengaluru 2026",
         "kind": "event-photo"
       }
     },

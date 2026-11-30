@@ -130,7 +130,7 @@ s = re.sub(r'/css/community.css\?v=[^\"]+', '/css/community.css?v=20261129g', s)
 s = re.sub(r'/js/community.js\?v=[^\"]+', '/js/community.js?v=20261129g', s)
 s = s.replace('AWS contributions.<br>Year by year.', 'Speaking &amp; workshops.<br>Year by year.')
 s = s.replace('A dated record of my AWS community leadership, teaching, speaking, published architecture, and open-source work.', 'Talks, workshops and community hosting, with session topics, photos and public mentions. Explore code contributions and learning resources in their own tabs.')
-s = s.replace('Records through 28 November 2026', 'Speaking archive reviewed 29 November 2026')
+s = re.sub(r'(?:Records through|Speaking archive reviewed) \d+ \w+ \d{4}', f"Speaking archive reviewed {datetime.strptime(data['updated'], '%Y-%m-%d').strftime('%-d %B %Y')}", s, count=1)
 title = 'AWS Community Contributions | Shashank Chinchli' if scope == 'aws' else 'DevRel & Community Contributions | Shashank Chinchli'
 description = 'AWS talks, workshops, user-group leadership, articles and code contributions by Shashank Chinchli, with dates, event thumbnails and recordings.' if scope == 'aws' else 'Explore Shashank Chinchli’s developer relations activities: technical speaking, workshops, community leadership, writing and open-source contributions.'
 label = 'AWS contributions' if scope == 'aws' else 'DevRel & community'
