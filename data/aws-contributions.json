@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "records": [
     {
       "date": "2026-09-19",
@@ -2325,6 +2325,62 @@
         "caption": "AWS User Group Indore · Week 1 artwork",
         "kind": "event-artwork"
       }
+    },
+    {
+      "date": "2024-12",
+      "host": "East Point College of Engineering and Technology · Aspire For Her · AWS",
+      "title": "AI Enablement Program: Amazon Bedrock and Amazon Q",
+      "event": "Two-day AI Enablement Program and SheKnowsAI hackathon",
+      "location": "East Point College of Engineering and Technology, Bengaluru",
+      "category": "AI education",
+      "role": "AWS Solution Architect · AI instructor and hackathon mentor",
+      "topic": "Generative AI, Amazon Bedrock, Amazon Q and applied AI",
+      "intro": "Taught hands-on sessions on Amazon Bedrock and Amazon Q as part of a two-day AI enablement program for women in technology at East Point College.",
+      "body": "The program brought together 300 women participants. Day 1 included an introduction to Generative AI, followed by sessions on PartyRock, Amazon Bedrock and Amazon Q led by Shashank. Day 2 featured a JAM hackathon with 100+ shortlisted participants. Separately, East Point’s SheKnowsAI Hackathon brought AWS and Aspire For Her together for an intercollegiate event; the college newsletter lists Shashank among the AWS delegates and mentors. Participant counts are reported in Shashank’s event recap; the college newsletter corroborates the hackathon and delegate role.",
+      "links": [
+        [
+          "https://www.linkedin.com/posts/shashankk_ai-womenintech-techempowerment-activity-7272654048174972928-Qrj6",
+          "Event recap and participant figures"
+        ],
+        [
+          "https://epcet.edu.in/wp-content/uploads/2025/05/Bits-Bytes_Vol-5_Issue-2_Newsletter-1.pdf",
+          "East Point newsletter · SheKnowsAI Hackathon"
+        ]
+      ],
+      "tab": "speaking",
+      "ecosystems": [
+        "aws"
+      ],
+      "concepts": [
+        "Generative AI foundations",
+        "Amazon Bedrock for building generative AI applications",
+        "Amazon Q for assisted productivity",
+        "Applied AI experimentation through a JAM hackathon"
+      ],
+      "demonstrations": [
+        "Hands-on PartyRock, Amazon Bedrock and Amazon Q sessions"
+      ],
+      "collaboration": {
+        "label": "Program partners",
+        "names": [
+          "East Point College of Engineering and Technology",
+          "Aspire For Her",
+          "Amazon Web Services"
+        ]
+      },
+      "summary": "A two-day AI enablement program for 300 women participants, followed by a JAM hackathon with 100+ shortlisted participants. Shashank taught Amazon Bedrock and Amazon Q sessions.",
+      "contentEvidence": "Session topics and participant totals from Shashank’s public event recap; East Point newsletter independently lists him among AWS delegates for the SheKnowsAI Hackathon.",
+      "readerLink": {
+        "url": "https://www.linkedin.com/posts/shashankk_ai-womenintech-techempowerment-activity-7272654048174972928-Qrj6",
+        "label": "Read the program recap"
+      },
+      "thumbnail": {
+        "src": "/img/events/east-point-ai-enablement.svg",
+        "source": "https://www.linkedin.com/posts/shashankk_ai-womenintech-techempowerment-activity-7272654048174972928-Qrj6",
+        "alt": "Graphic overview of AI enablement topics taught at East Point College",
+        "caption": "AI enablement program overview",
+        "kind": "generated"
+      }
     }
   ],
   "communities": [
@@ -2377,6 +2433,11 @@
       "name": "GDG Cloud Bengaluru",
       "archive": "https://www.linkedin.com/posts/devfestbengaluru-gdgcblr-share-7528094633529069568-qO4k/",
       "note": "DevFest Bengaluru 2026 · Graph-Grounded Agents speaker announcement"
+    },
+    {
+      "name": "East Point College of Engineering and Technology",
+      "archive": "https://epcet.edu.in/wp-content/uploads/2025/05/Bits-Bytes_Vol-5_Issue-2_Newsletter-1.pdf",
+      "note": "SheKnowsAI Hackathon and AI enablement program"
     }
   ],
   "indoreLeadership": {
