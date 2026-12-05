@@ -1,6 +1,6 @@
 ---
-title: About Shashank Chinchli
-description: Meet Shashank Chinchli, a Bengaluru-based Senior Solutions Architect at GitLab, formerly AWS and KPMG, working across cloud architecture, DevSecOps and AI.
+title: About Shashank Chinchli, Senior Solutions Architect
+description: Shashank Chinchli is a Bengaluru-based Senior Solutions Architect (ex-AWS, now GitLab) working on AWS cloud architecture, generative AI, security and DevSecOps.
 date: 2026-11-29
 slug: about
 ---
@@ -34,7 +34,7 @@ My AWS learning includes certifications and the Golden Jacket recognition. [Cred
 
 ## Connect
 
-For architecture discussions, solutions-engineering conversations, technical workshops or community collaborations, [connect on LinkedIn](https://www.linkedin.com/in/shashankk/). You can also [view my résumé](/resume.pdf).
+For architecture discussions, solutions-engineering conversations, technical workshops or community collaborations, [connect on LinkedIn](https://www.linkedin.com/in/shashankk/).
 
 Views expressed on this website are my own.
 

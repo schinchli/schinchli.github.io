@@ -1027,10 +1027,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/week-3.png",
+        "src": "/img/events/saa-c03-week-3.webp",
         "source": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
-        "alt": "AWS UG Indore SAA-C03 Week 3 event artwork",
-        "caption": "AWS User Group Indore · Week 3 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 3: Compute and purchasing options",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 3",
         "kind": "event-artwork"
       }
     },
@@ -1073,7 +1073,14 @@
       "tab": "resources",
       "ecosystems": [
         "aws"
-      ]
+      ],
+      "thumbnail": {
+        "src": "/img/events/saa-c03-bootcamp-banner.webp",
+        "source": "https://www.awsugindore.in/events/solutions-architect-associate-8-week-bootcamp",
+        "alt": "AWS User Group Indore banner for the free eight-week SAA-C03 Solutions Architect Associate exam prep bootcamp, 14 Nov 2026 to 2 Jan 2027",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner",
+        "kind": "event-artwork"
+      }
     },
     {
       "date": "2026-10-31",
@@ -1823,10 +1830,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/week-2.jpg",
+        "src": "/img/events/saa-c03-week-2.webp",
         "source": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
-        "alt": "AWS UG Indore SAA-C03 Week 2 event artwork",
-        "caption": "AWS User Group Indore · Week 2 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 2: VPC networking",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 2",
         "kind": "event-artwork"
       }
     },
@@ -2033,10 +2040,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/week-1.jpg",
+        "src": "/img/events/saa-c03-week-1.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317412137/",
-        "alt": "AWS UG Indore SAA-C03 Week 1 event artwork",
-        "caption": "AWS User Group Indore · Week 1 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 1: Foundations and account security",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 1",
         "kind": "event-artwork"
       }
     },
@@ -2078,10 +2085,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/week-2.jpg",
+        "src": "/img/events/saa-c03-week-2.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317438369/",
-        "alt": "AWS UG Indore SAA-C03 Week 2 event artwork",
-        "caption": "AWS User Group Indore · Week 2 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 2: VPC networking",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 2",
         "kind": "event-artwork"
       }
     },
@@ -2123,10 +2130,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/week-3.png",
+        "src": "/img/events/saa-c03-week-3.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612532/",
-        "alt": "AWS UG Indore SAA-C03 Week 3 event artwork",
-        "caption": "AWS User Group Indore · Week 3 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 3: Compute and purchasing options",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 3",
         "kind": "event-artwork"
       }
     },
@@ -2164,10 +2171,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/upcoming-week-4.svg",
+        "src": "/img/events/saa-c03-week-4.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612590/",
-        "alt": "AWS UG Indore SAA-C03 Week 4 event artwork",
-        "caption": "AWS User Group Indore · Week 4 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 4: Storage for your workload",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 4",
         "kind": "event-artwork"
       }
     },
@@ -2205,10 +2212,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/upcoming-week-5.svg",
+        "src": "/img/events/saa-c03-week-5.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612601/",
-        "alt": "AWS UG Indore SAA-C03 Week 5 event artwork",
-        "caption": "AWS User Group Indore · Week 5 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 5: Databases and high availability",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 5",
         "kind": "event-artwork"
       }
     },
@@ -2246,10 +2253,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/upcoming-week-6.svg",
+        "src": "/img/events/saa-c03-week-6.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612604/",
-        "alt": "AWS UG Indore SAA-C03 Week 6 event artwork",
-        "caption": "AWS User Group Indore · Week 6 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 6: Scaling and monitoring",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 6",
         "kind": "event-artwork"
       }
     },
@@ -2287,10 +2294,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/upcoming-week-7.svg",
+        "src": "/img/events/saa-c03-week-7.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612610/",
-        "alt": "AWS UG Indore SAA-C03 Week 7 event artwork",
-        "caption": "AWS User Group Indore · Week 7 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 7: Automation, containers, hybrid",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 7",
         "kind": "event-artwork"
       }
     },
@@ -2328,10 +2335,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/upcoming-week-8.svg",
+        "src": "/img/events/saa-c03-week-8.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612710/",
-        "alt": "AWS UG Indore SAA-C03 Week 8 event artwork",
-        "caption": "AWS User Group Indore · Week 8 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 8: Serverless, edge, exam tactics",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 8",
         "kind": "event-artwork"
       }
     },
@@ -2399,10 +2406,10 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/week-1.jpg",
+        "src": "/img/events/saa-c03-week-1.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317412137/",
-        "alt": "AWS UG Indore SAA-C03 Week 1 event artwork",
-        "caption": "AWS User Group Indore · Week 1 artwork",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 1: Foundations and account security",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 1",
         "kind": "event-artwork"
       }
     },

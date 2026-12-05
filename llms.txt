@@ -1,5 +1,5 @@
 # Shashank Chinchli
-> Senior Solutions Architect at GitLab, formerly AWS and KPMG. Enterprise cloud architecture, DevSecOps, cloud security and secure agentic AI. Based in Bengaluru, India; works with teams across India and ASEAN.
+> Senior Solutions Architect in Bengaluru with 14+ years in AWS cloud architecture, generative AI and DevSecOps. Currently at GitLab; formerly Solutions Architect II at AWS, and KPMG. Enterprise cloud architecture, DevSecOps, cloud security and secure agentic AI. Based in Bengaluru, India; works with teams across India and ASEAN.
 
 - [Expertise](https://schinchli.github.io/#expertise): cloud platforms, enterprise DevSecOps and secure AI
 - [Experience](https://schinchli.github.io/#experience): GitLab, Amazon Web Services and KPMG India
@@ -9,7 +9,6 @@
 - [Open source and projects](https://schinchli.github.io/#open-source): AWS SOW Validator, Strands Calendar Agent, Strands Agents and GitLab contributions
 - [Community leadership](https://schinchli.github.io/#community): AWS User Group Indore Co-lead and the free SAA-C03 bootcamp
 - [Detailed experience and speaking](https://schinchli.github.io/portfolio/)
-- [Resume (PDF)](https://schinchli.github.io/resume.pdf)
 - [Verified credentials and validity](https://www.credly.com/users/shashank-chinchli)
 - [LinkedIn](https://www.linkedin.com/in/shashankk/)
 - [YouTube: Mr Cloud Architect](https://www.youtube.com/@mr.cloudarchitect)

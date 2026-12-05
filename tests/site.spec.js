@@ -109,10 +109,18 @@ test('blog search, topics and original articles work', async ({ page }) => {
 });
 
 test('static files and internal links resolve', async ({ page, request }) => {
-  for (const p of ['/resume.pdf', '/sitemap.xml', '/robots.txt', '/llms.txt', '/favicon.svg', '/img/og.jpg']) {
+  for (const p of ['/sitemap.xml', '/robots.txt', '/llms.txt', '/favicon.svg', '/img/og.jpg']) {
     expect((await request.get(p)).status(), p).toBe(200);
   }
   await page.goto('/');
   const ids = await page.$$eval('a[href^="#"]', a => a.map(x => x.getAttribute('href')).filter(h => h.length > 1));
   for (const h of new Set(ids)) expect(await page.locator(h).count(), h).toBeGreaterThan(0);
+});
+
+test('hero shows the Golden Jacket persona, AWS badges and no résumé', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('.gj-badge')).toHaveText('AWS Golden Jacket holder');
+  await expect(page.locator('.cert-wall img')).toHaveCount(13);
+  await expect(page.locator('a[href*="resume"]')).toHaveCount(0);
+  await expect(page.locator('footer')).toContainText('Views are my own and not of my employer');
 });

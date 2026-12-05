@@ -3,8 +3,8 @@ title: Study AWS architecture with the Indore community
 description: Follow the AWS UG Indore SAA-C03 bootcamp through account security, VPC networking, hybrid connectivity and EC2, with recordings and a companion guide.
 date: 2026-11-28
 category: Community learning
-image: /img/events/week-1.jpg
-imageAlt: Week 1 recording of the AWS User Group Indore SAA-C03 bootcamp
+image: /img/events/saa-c03-bootcamp-banner.jpg
+imageAlt: AWS User Group Indore banner for the free eight-week SAA-C03 Solutions Architect Associate exam prep bootcamp
 ---
 
 Learning an AWS service is useful. Explaining why you would choose it for a workload is the next step.

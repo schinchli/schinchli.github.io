@@ -305,6 +305,27 @@ body_sections = ''.join([
             community_cards, more=('https://www.awsugindore.in/', 'Visit AWS User Group Indore'), limit=6),
 ])
 
+# ---------- AWS certification badges (Credly, decorative hero layer) ----------
+AWS_CERTS = [
+    ('AWS Certified Solutions Architect – Professional', '2d84e428-9078-49b6-a804-13c15383d0de'),
+    ('AWS Certified DevOps Engineer – Professional', 'bd31ef42-d460-493e-8503-39592aaf0458'),
+    ('AWS Certified Advanced Networking – Specialty', '4d08274f-64c1-495e-986b-3143f51b1371'),
+    ('AWS Certified Security – Specialty', '53acdae5-d69f-4dda-b650-d02ed7a50dd7'),
+    ('AWS Certified Machine Learning – Specialty', '778bde6c-ad1c-4312-ac33-2fa40d50a147'),
+    ('AWS Certified Database – Specialty', '885d38e4-55c0-4c35-b4ed-694e2b26be6c'),
+    ('AWS Certified Solutions Architect – Associate', '0e284c3f-5164-4b21-8660-0d84737941bc'),
+    ('AWS Certified Developer – Associate', 'b9feab85-1a43-4f6c-99a5-631b88d5461b'),
+    ('AWS Certified Data Engineer – Associate', 'e5c85d7f-4e50-431e-b5af-fa9d9b0596e7'),
+    ('AWS Certified SysOps Administrator – Associate', 'f0d3fbb9-bfa7-4017-9989-7bde8eaf42b1'),
+    ('AWS Certified Machine Learning Engineer – Associate', '1a634b4e-3d6b-4a74-b118-c0dcb429e8d2'),
+    ('AWS Certified AI Practitioner', '4d4693bb-530e-4bca-9327-de07f3aa2348'),
+    ('AWS Certified Cloud Practitioner', '00634f82-b07f-4bbd-a6bb-53de397fc3a6'),
+]
+image_hosts.add('https://images.credly.com')
+cert_wall = '<div class="cert-wall" aria-hidden="true">' + ''.join(
+    f'<img src="https://images.credly.com/size/340x340/images/{u}/image.png" width="96" height="96" alt="" '
+    f'loading="lazy" decoding="async" fetchpriority="low">' for _, u in AWS_CERTS) + '</div>'
+
 # ---------- structured data ----------
 homepage_old = (ROOT / 'index.html').read_text()
 graph = json.loads(re.search(r'<script type="application/ld\+json">([\s\S]*?)</script>', homepage_old).group(1))['@graph']
@@ -312,6 +333,34 @@ person = next(x for x in graph if x['@type'] == 'Person')
 same = [s['url'] for s in home['social']] + ['https://contributors.gitlab.com/users/hey.shashank']
 person['sameAs'] = list(dict.fromkeys(same))
 person['award'] = ['AWS Golden Jacket', 'AWS Community Builder (AI)']
+person['jobTitle'] = 'Senior Solutions Architect'
+person['award'] = ['AWS Golden Jacket (all AWS certifications, 13x AWS Certified)', 'AWS Community Builder (AI)']
+person['hasCredential'] = [{'@type': 'EducationalOccupationalCredential', 'name': n, 'credentialCategory': 'certification',
+                            'recognizedBy': {'@type': 'Organization', 'name': 'Amazon Web Services'}} for n, _ in AWS_CERTS]
+person['alternateName'] = 'Shashank Chinchli, Senior Solutions Architect'
+person['description'] = ('Senior Solutions Architect in Bengaluru, India, with 14+ years in AWS cloud architecture, '
+                         'generative and agentic AI, cloud security and DevSecOps. Currently at GitLab; formerly '
+                         'Solutions Architect II and Technical Trainer at Amazon Web Services, and KPMG India. AWS Golden Jacket holder, 13x AWS Certified.')
+person['hasOccupation'] = [
+    {'@type': 'Occupation', 'name': 'Senior Solutions Architect',
+     'alternateName': ['Solutions Architect', 'Cloud Solutions Architect', 'AWS Solutions Architect'],
+     'occupationLocation': {'@type': 'City', 'name': 'Bengaluru, India'},
+     'skills': ['AWS solutions architecture', 'AWS Well-Architected reviews', 'Cloud migration', 'Amazon Bedrock',
+                'Generative AI architecture', 'Cloud security', 'DevSecOps', 'Kubernetes', 'Serverless',
+                'Infrastructure as Code', 'Technical pre-sales', 'Customer workshops']},
+    {'@type': 'Occupation', 'name': 'Technical Trainer'},
+    {'@type': 'Occupation', 'name': 'Technical Speaker'},
+    {'@type': 'Occupation', 'name': 'Career Mentor'},
+]
+person['worksFor'] = {'@type': 'Organization', 'name': 'GitLab', 'url': 'https://about.gitlab.com/'}
+person['alumniOf'] = [
+    {'@type': 'Organization', 'name': 'Amazon Web Services', 'url': 'https://aws.amazon.com/'},
+    {'@type': 'Organization', 'name': 'KPMG India'},
+    {'@type': 'CollegeOrUniversity', 'name': 'Gujarat University'},
+]
+_lead = ['Senior Solutions Architect', 'AWS solutions architecture', 'Amazon Web Services (AWS)', 'AWS cloud migration',
+         'Serverless architecture', 'AWS security', 'Generative AI on AWS']
+person['knowsAbout'] = list(dict.fromkeys(_lead + person.get('knowsAbout', [])))
 services = [x for x in graph if x['@type'] == 'Service']
 
 
@@ -336,8 +385,8 @@ video_items = [{'@type': 'ListItem', 'position': i + 1, 'item': {
 ld = {'@context': 'https://schema.org', '@graph': [
     {'@type': 'WebSite', '@id': f'{ORIGIN}/#website', 'url': f'{ORIGIN}/', 'name': 'Shashank Chinchli', 'inLanguage': 'en', 'publisher': {'@id': f'{ORIGIN}/#person'}},
     {'@type': 'ProfilePage', '@id': f'{ORIGIN}/#profile', 'url': f'{ORIGIN}/', 'dateModified': home['updated'], 'isPartOf': {'@id': f'{ORIGIN}/#website'},
-     'mainEntity': {'@id': f'{ORIGIN}/#person'}, 'name': 'Shashank Chinchli | Senior Solutions Architect, GitLab | ex-AWS',
-     'description': 'Portfolio of Shashank Chinchli: experience, articles, talks, videos, open-source and community contributions.',
+     'mainEntity': {'@id': f'{ORIGIN}/#person'}, 'name': 'Shashank Chinchli | Senior Solutions Architect, AWS Cloud & AI',
+     'description': 'Portfolio of Shashank Chinchli, Senior Solutions Architect for AWS cloud, generative AI and DevSecOps: experience, articles, talks, videos, open-source and community contributions.',
      'primaryImageOfPage': f'{ORIGIN}/img/og.jpg'},
     person, *services,
     {'@type': 'ItemList', '@id': f'{ORIGIN}/#articles', 'name': 'Articles by Shashank Chinchli', 'itemListElement': article_items},
@@ -362,9 +411,9 @@ def asset_version(path: str) -> str:
     return hashlib.sha256((ROOT / path).read_bytes()).hexdigest()[:8]
 
 
-TITLE = 'Shashank Chinchli | Senior Solutions Architect, GitLab | ex-AWS'
-DESC = ('Shashank Chinchli, Senior Solutions Architect at GitLab, Bengaluru (ex-AWS). Articles, talks, videos, '
-        'open source and community work on cloud, DevSecOps and AI.')
+TITLE = 'Shashank Chinchli | Senior Solutions Architect, AWS Cloud & AI'
+DESC = ('Shashank Chinchli, Senior Solutions Architect in Bengaluru: 14+ years in AWS cloud architecture, '
+        'generative AI and DevSecOps. Ex-AWS, AWS Golden Jacket holder.')
 assert len(DESC) <= 160, len(DESC)
 preconnect = ''.join(f'<link rel="preconnect" href="{h}" crossorigin>' for h in sorted(image_hosts))
 me_links = ''.join(f'<link rel="me" href="{e(s["url"])}">' for s in home['social'])
@@ -379,7 +428,7 @@ html = f'''<!doctype html>
 <meta http-equiv="Content-Security-Policy" content="{e(csp)}">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="author" content="Shashank Chinchli">
-<meta name="keywords" content="Shashank Chinchli, Senior Solutions Architect, GitLab, AWS, Bengaluru, Amazon Bedrock, DevSecOps, agentic AI, AWS Community Builder, AWS User Group Indore, Mr Cloud Architect, mrcloudar">
+<meta name="keywords" content="Shashank Chinchli, Senior Solutions Architect, AWS Solutions Architect, Senior Solutions Architect AWS, Cloud Solutions Architect, Solutions Architect Bengaluru, Solutions Architect India, Amazon Web Services, Amazon Bedrock, generative AI, cloud security, DevSecOps, AWS Golden Jacket, AWS Community Builder, GitLab, ex-AWS">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="color-scheme" content="dark">
 <meta name="theme-color" content="#170c19">
@@ -418,14 +467,15 @@ html = f'''<!doctype html>
 <header class="topbar"><div class="wrap topbar-in"><a class="brand" href="/"><span class="mark" aria-hidden="true">SC</span>Shashank Chinchli</a>
 <nav class="topnav" aria-label="Primary">{nav_links}<a href="/blog/">Blog</a></nav></div></header>
 <main id="main">
-<section id="about" class="hero" aria-labelledby="h-name"><div class="wrap hero-in">
+<section id="about" class="hero" aria-labelledby="h-name">{cert_wall}<div class="wrap hero-in">
 <div class="hero-copy">
-<p class="eyebrow">BENGALURU, INDIA · EX-AWS · AWS GOLDEN JACKET</p>
+<p class="eyebrow">SENIOR SOLUTIONS ARCHITECT · AWS CLOUD &amp; AI · BENGALURU, INDIA</p>
 <h1 id="h-name">Shashank Chinchli</h1>
+<p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">13x AWS Certified</a></p>
 <p class="role">Senior Solutions Architect, <strong>GitLab</strong></p>
-<p class="lede">I help enterprise teams turn cloud, security and AI requirements into architecture decisions, technical demos and delivery plans. 14+ years across cloud architecture, DevSecOps, agentic AI and enterprise go-to-market, with previous roles at AWS and KPMG India.</p>
+<p class="lede">I help enterprise teams turn AWS cloud, security and generative AI requirements into architecture decisions, technical demos and delivery plans. 14+ years across cloud architecture, DevSecOps, agentic AI and enterprise go-to-market, with previous roles at AWS and KPMG India.</p>
 <ul class="highlights" aria-label="Highlights">{highlights}</ul>
-<div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a><a class="btn ghost" href="{e(insta["url"])}">Follow on Instagram</a><a class="btn ghost" href="/resume.pdf">Résumé (PDF)</a></div>
+<div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a><a class="btn ghost" href="{e(insta["url"])}">Follow on Instagram</a></div>
 <div class="socials" aria-label="Profiles">{social_links}</div>
 </div>
 <figure class="portrait"><img src="/img/shashank-chinchli.jpg" width="512" height="512" fetchpriority="high" alt="Shashank Chinchli, Senior Solutions Architect at GitLab, based in Bengaluru"></figure>
@@ -438,7 +488,7 @@ html = f'''<!doctype html>
 <div class="chips" role="group" aria-label="Filter by topic">{chips}</div><p id="filter-status" class="filter-status" role="status" aria-live="polite"></p></div>
 </div></section>
 
-<section id="expertise" class="sec" aria-labelledby="h-expertise"><div class="wrap"><p class="eyebrow">EXPERTISE</p><h2 id="h-expertise">Solutions architecture and solutions engineering</h2><p class="sec-intro">I translate customer requirements into architecture options, explain security and delivery trade-offs, and make designs concrete through demos and workshops for teams across India and ASEAN.</p><div class="xp-grid">{expertise}</div></div></section>
+<section id="expertise" class="sec" aria-labelledby="h-expertise"><div class="wrap"><p class="eyebrow">EXPERTISE</p><h2 id="h-expertise">Senior Solutions Architect for AWS cloud, security and AI</h2><p class="sec-intro">I translate customer requirements into architecture options, explain security and delivery trade-offs, and make designs concrete through demos and workshops for teams across India and ASEAN.</p><div class="xp-grid">{expertise}</div></div></section>
 
 <section id="experience" class="sec alt" aria-labelledby="h-experience"><div class="wrap"><p class="eyebrow">EXPERIENCE</p><h2 id="h-experience">Where I have worked</h2><ol class="timeline">{timeline}</ol><p class="edu">{e(home["education"])}</p><p class="sec-more"><a href="/portfolio/#experience">Detailed experience and case studies <span aria-hidden="true">↗</span></a></p></div></section>
 
@@ -448,7 +498,7 @@ html = f'''<!doctype html>
 
 <section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><p class="eyebrow">LET’S CONNECT</p><h2 id="h-contact">Discuss an architecture, a workshop or a talk</h2><p class="sec-intro">Message me on LinkedIn for professional enquiries, or book a mentoring session for career and design guidance.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div><div class="socials">{social_links}</div></div></section>
 </main>
-<footer class="foot"><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli · Views are my own · Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/aws-community/">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
+<footer class="foot"><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli · Views are my own and not of my employer · Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/aws-community/">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
 <script src="/js/home.js?v={asset_version('js/home.js')}" defer></script>
 </body>
 </html>
