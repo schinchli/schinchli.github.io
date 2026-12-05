@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-label="GitLab Duo Agent Platform × Amazon Bedrock workshop">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1c0f22"/><stop offset=".6" stop-color="#3a1630"/><stop offset="1" stop-color="#5a2340"/></linearGradient></defs>
+<rect width="1200" height="630" fill="url(#g)"/>
+<circle cx="1040" cy="120" r="220" fill="#efb38d" opacity=".08"/><circle cx="1120" cy="560" r="160" fill="#efb38d" opacity=".06"/>
+<text x="80" y="120" fill="#efb38d" font-family="Manrope,Arial,sans-serif" font-size="30" font-weight="700" letter-spacing="4">GITLAB TECHNICAL WORKSHOPS</text>
+<text x="80" y="250" fill="#faf0eb" font-family="Manrope,Arial,sans-serif" font-size="58" font-weight="700"><tspan x="80" dy="0">GitLab Duo Agent Platform ×</tspan><tspan x="80" dy="70">Amazon Bedrock workshop</tspan></text>
+<text x="80" y="570" fill="#d8c7d4" font-family="Manrope,Arial,sans-serif" font-size="26">Shashank Chinchli · schinchli.github.io</text>
+</svg>

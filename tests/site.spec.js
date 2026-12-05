@@ -7,11 +7,44 @@ test('page loads clean with key content', async ({ page }) => {
   await page.goto('/');
   await expect(page).toHaveTitle(/Shashank Chinchli/);
   await expect(page.locator('h1')).toContainText('Shashank Chinchli');
-  await expect(page.locator('.role-line')).toContainText('GitLab');
-  await expect(page.locator('.hero-summary')).toContainText('cloud architectures');
-  await expect(page.locator('#architecture')).toContainText('Solutions engineering');
-  await expect(page.locator('.contribution-grid a')).toHaveCount(6);
+  await expect(page.locator('.role')).toContainText('GitLab');
+  await expect(page.locator('#expertise')).toContainText('Solutions engineering');
+  for (const id of ['#articles', '#talks', '#videos', '#open-source', '#community']) {
+    await expect(page.locator(`${id} .hc`).first()).toBeVisible();
+  }
   expect(errors).toEqual([]);
+});
+
+test('every contribution card shows its image on the left of the title', async ({ page }) => {
+  await page.goto('/');
+  const cards = page.locator('.hc:visible');
+  expect(await cards.count()).toBeGreaterThan(20);
+  const [img, title] = await Promise.all([cards.first().locator('img').boundingBox(), cards.first().locator('h3').boundingBox()]);
+  expect(img.x).toBeLessThan(title.x);
+  expect(await page.locator('.hc img:not([alt]), .hc img[alt=""]').count()).toBe(0);
+});
+
+test('every page link opens in a new tab and YouTube and Instagram are linked', async ({ page }) => {
+  for (const path of ['/', '/blog/']) {
+    await page.goto(path);
+    const sameTab = await page.$$eval('a[href]', a => a.filter(x => !x.getAttribute('href').startsWith('#') && !x.getAttribute('href').startsWith('mailto:') && (x.target !== '_blank' || !/noopener/.test(x.rel))).map(x => x.getAttribute('href')));
+    expect(sameTab, path).toEqual([]);
+  }
+  await page.goto('/');
+  await expect(page.locator('a[href="https://www.youtube.com/@mr.cloudarchitect"]').first()).toBeAttached();
+  await expect(page.locator('a[href="https://www.instagram.com/mrcloudar/"]').first()).toBeAttached();
+  const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').first().textContent());
+  const person = ld['@graph'].find(x => x['@type'] === 'Person');
+  expect(person.sameAs).toEqual(expect.arrayContaining(['https://www.youtube.com/@mr.cloudarchitect', 'https://www.instagram.com/mrcloudar/']));
+});
+
+test('topic chips and search filter the contributions', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Cloud security', exact: true }).click();
+  await expect(page.locator('#filter-status')).toContainText('Cloud security');
+  await page.locator('#q').fill('Indore');
+  await expect(page.locator('#filter-status')).toContainText('Indore');
+  expect(await page.locator('.hc:visible').count()).toBeGreaterThan(0);
 });
 
 test('no horizontal overflow', async ({ page }) => {
@@ -46,8 +79,8 @@ test('mentoring proof and content tabs work', async ({ page }) => {
 
 test('AWS showcase is reachable and separates merged contributions', async ({ page }) => {
   await page.goto('/');
-  await page.getByRole('navigation', { name: 'Primary' }).getByRole('link', { name: 'AWS contributions', exact: true }).click();
-  await expect(page).toHaveURL(/\/aws-community\/$/);
+  await expect(page.locator('footer a[href="/aws-community/"]')).toBeAttached();
+  await page.goto('/aws-community/');
   await expect(page.locator('h1')).toContainText('Year by year');
   await page.getByRole('tab', { name: /Code contributions/ }).click();
   await expect(page.locator('#code')).toBeVisible();
@@ -69,8 +102,9 @@ test('blog search, topics and original articles work', async ({ page }) => {
   await page.getByLabel('Topic', { exact: true }).selectOption('Security');
   await expect(page.getByRole('status')).toHaveText('3 articles');
   await page.getByLabel('Topic', { exact: true }).selectOption('');
-  await page.getByRole('link', { name: 'Study AWS architecture with the Indore community', exact: true }).click();
-  await expect(page).toHaveURL(/\/blog\/aws-architecture-indore\/$/);
+  await expect(page.getByRole('link', { name: 'Study AWS architecture with the Indore community', exact: true })).toHaveAttribute('href', '/blog/aws-architecture-indore/');
+  await expect(page.locator('.blog-entry').first().locator('.blog-media img')).toBeVisible();
+  await page.goto('/blog/aws-architecture-indore/');
   await expect(page.getByRole('heading', { level: 1 })).toContainText('Indore');
 });
 

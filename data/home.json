@@ -1,0 +1,67 @@
+{
+  "updated": "2026-12-05",
+  "social": [
+    {"name": "LinkedIn", "handle": "shashankk", "url": "https://www.linkedin.com/in/shashankk/", "icon": "linkedin"},
+    {"name": "YouTube", "handle": "@mr.cloudarchitect", "url": "https://www.youtube.com/@mr.cloudarchitect", "icon": "youtube"},
+    {"name": "Instagram", "handle": "@mrcloudar", "url": "https://www.instagram.com/mrcloudar/", "icon": "instagram"},
+    {"name": "GitHub", "handle": "schinchli", "url": "https://github.com/schinchli", "icon": "github"},
+    {"name": "GitLab", "handle": "hey.shashank", "url": "https://gitlab.com/hey.shashank", "icon": "gitlab"},
+    {"name": "AWS Builder Center", "handle": "@heyshashank", "url": "https://builder.aws.com/community/@heyshashank", "icon": "aws"},
+    {"name": "Credly", "handle": "shashank-chinchli", "url": "https://www.credly.com/users/shashank-chinchli", "icon": "badge"},
+    {"name": "Topmate", "handle": "heyshashank", "url": "https://topmate.io/heyshashank/", "icon": "mentor"}
+  ],
+  "highlights": [
+    "AWS Golden Jacket",
+    "AWS Community Builder (AI)",
+    "AWS User Group Indore Co-lead",
+    "AWS Machine Learning Blog co-author",
+    "Ex-AWS Solutions Architect II & Technical Trainer"
+  ],
+  "expertise": [
+    {"title": "Cloud & platform architecture", "body": "AWS landing zones, Well-Architected reviews, migrations, Kubernetes and serverless, designed around operational ownership and cost.", "tags": "AWS · Azure · Google Cloud · Terraform"},
+    {"title": "Enterprise DevSecOps", "body": "Secure delivery workflows that bring CI/CD, application security, compliance and GitOps into the way teams already ship.", "tags": "GitLab · Argo CD · Kubernetes"},
+    {"title": "Secure generative & agentic AI", "body": "Model integration, tool boundaries, guardrails and observability: practical architecture for moving beyond a proof of concept.", "tags": "Amazon Bedrock · AgentCore · Strands"}
+  ],
+  "experience": [
+    {"period": "Jan 2026 – present", "role": "Senior Solutions Architect", "org": "GitLab", "body": "Helps enterprise teams in India and ASEAN adopt DevSecOps: CI/CD, security scanning, compliance and GitOps. Brings agentic AI into the software lifecycle with GitLab Duo Agent Platform, including workshops with Amazon Bedrock. Spoke at AWS Summit Bengaluru and Mumbai 2026; two merge requests merged into GitLab itself."},
+    {"period": "May 2024 – Jan 2026", "role": "Solutions Architect II", "org": "Amazon Web Services", "body": "Designed cloud architectures with enterprise customers in financial services, healthcare and technology. Led Well-Architected reviews, migration assessments and AI/ML workload designs; ran Amazon Bedrock workshops and spoke at AWS Summit 2025."},
+    {"period": "Jul 2022 – May 2024", "role": "Technical Trainer", "org": "Amazon Web Services", "body": "Taught architecture, security, machine learning and DevOps as a Champion Authorized Instructor for customer and partner teams. Spoke at AWS Community Days in Hyderabad, Vadodara and Mumbai."},
+    {"period": "Feb 2021 – Jul 2022", "role": "Manager, Cloud Security Architect", "org": "KPMG India", "body": "Led cloud security architecture and posture management for global enterprise clients: zero-trust, identity and compliance-automation programs across AWS, Azure and Google Cloud."}
+  ],
+  "education": "BTech, Information Technology, Gujarat University · Lean Six Sigma Green Belt",
+  "credentials": [
+    {"title": "AWS Professional & Specialty", "body": "Generative AI Developer Pro, DevOps Engineer Pro, Security, Advanced Networking, Machine Learning, Database"},
+    {"title": "AWS Associate & Foundational", "body": "Developer, SysOps Administrator, Data Engineer, Machine Learning Engineer, AI Practitioner, Cloud Practitioner"},
+    {"title": "Recognition & community", "body": "AWS Golden Jacket holder, AWS Community Builder (AI), AWS User Group Indore Co-lead, AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"},
+    {"title": "Other credentials", "body": "Google Cloud Generative AI Leader and Cloud Digital Leader, CCSP, CCSK v4, Microsoft Certified Trainer alumni"}
+  ],
+  "projects": [
+    {"title": "AWS SOW Validator", "date": "2026", "label": "Python · Amazon Bedrock AgentCore", "url": "/aws-sow-validator/", "image": "https://opengraph.githubassets.com/1/schinchli/aws-sow-validator", "imageAlt": "GitHub preview of the schinchli/aws-sow-validator repository", "body": "A reference implementation for reviewing AWS scopes of work: Amazon Nova interprets documents, and versioned rules validate integrations, pricing and recommendations.", "topics": "ai architecture"},
+    {"title": "Strands Calendar Agent", "date": "2026", "label": "TypeScript · Strands Agents · SQLite", "url": "/calendar-agent/", "image": "https://opengraph.githubassets.com/1/schinchli/strands-calendar-agent", "imageAlt": "GitHub preview of the schinchli/strands-calendar-agent repository", "body": "A reference agent with typed tools and SQLite. Calendar rules check conflicts before writes, with human confirmation for deletion.", "topics": "ai architecture"},
+    {"title": "learnk8s: animated Kubernetes labs", "date": "2026", "label": "Kubernetes · Amazon EKS", "url": "https://schinchli.github.io/learnk8s/", "image": "https://opengraph.githubassets.com/1/schinchli/learnk8s", "imageAlt": "GitHub preview of the schinchli/learnk8s repository", "body": "Animated, narrated Kubernetes labs from core concepts to production SRE scenarios.", "topics": "devsecops architecture"}
+  ],
+  "videos": [
+    {"id": "BY4YlxhSKr8", "date": "2025-01-22", "kind": "Talk recording", "title": "A beginner's guide to Amazon Bedrock, Knowledge Bases, Guardrails and Security", "body": "BeSA Cloud Academy session: how Amazon Bedrock fits together, grounding models with Knowledge Bases and securing GenAI apps with Guardrails.", "topics": "ai security"},
+    {"id": "6GJMoxCP5L4", "date": "2025-11-25", "kind": "Talk recording", "title": "Building a content summarizer using Amazon Bedrock", "body": "AI for Bharat workshop recording: build a content summarizer with Amazon Bedrock.", "topics": "ai"},
+    {"id": "4xi_btH4LBw", "date": "2024-04-06", "kind": "Talk recording", "title": "Enhancing your cloud security posture with GenAI", "body": "AWS Community Day Mumbai 2024 session on using generative AI to strengthen cloud security posture.", "topics": "ai security"},
+    {"id": "5banQvHheMM", "date": "2023-03-11", "kind": "Talk recording", "title": "Overview of Security on the Cloud", "body": "AWS User Group Mumbai session on the foundations of cloud security.", "topics": "security"},
+    {"id": "DhQlXZlbJKA", "date": "2025-11-29", "kind": "Tutorial · 27 min", "title": "AWS AI Practitioner AIF-C01 Study Guide: Bedrock, RAG & free mindmap", "body": "Review AIF-C01 concepts: Amazon Bedrock, prompt engineering, RAG, agents and guardrails.", "topics": "ai certification"},
+    {"id": "PA_xh7b45I0", "date": "2025-12-29", "kind": "Tutorial · 6 min", "title": "AWS Cloud Practitioner: Core Services Explained in 6 Minutes", "body": "A fast tour of the core AWS services every beginner needs.", "topics": "certification architecture"},
+    {"id": "E6W517x_nTA", "date": "2025-03-23", "kind": "Tutorial · 18 min", "title": "Deploy WordPress on AWS with Terraform & Amazon Q Developer", "body": "Hands-on deployment of WordPress on EC2 and RDS with Terraform and Amazon Q Developer.", "topics": "architecture devsecops"},
+    {"id": "Kh0nO2uYcAE", "date": "2025-11-05", "kind": "Tutorial · 9 min", "title": "AWS Security Groups Explained: inbound, outbound & stateful rules", "body": "How EC2 security groups control traffic, with clear examples.", "topics": "security architecture"},
+    {"id": "juFkeosSt84", "date": "2025-04-28", "kind": "Tutorial · 8 min", "title": "AWS VPC Explained: public vs private subnets, route tables & NAT", "body": "Trace traffic through a VPC: subnets, route tables, Internet Gateways and NAT.", "topics": "architecture"},
+    {"id": "3r6N0OHg0u8", "date": "2026-08-16", "kind": "Short", "short": true, "title": "AWS Certification Roadmap 2026: Architect, DevOps, Security & AI paths", "body": "A role-based path through AWS certifications.", "topics": "certification"},
+    {"id": "sc7d9NeuS7c", "date": "2026-11-15", "kind": "Short", "short": true, "title": "AWS Organizations: who controls your 50 AWS accounts?", "body": "Multi-account governance in under a minute.", "topics": "architecture security"},
+    {"id": "QG0_OvWhl0g", "date": "2026-05-22", "kind": "Short", "short": true, "title": "How Kubernetes works in 60 seconds", "body": "Pods, services and self-healing, explained quickly.", "topics": "devsecops"}
+  ],
+  "playlists": [
+    {"title": "AWS Cloud Fundamentals", "url": "https://www.youtube.com/playlist?list=PL_rLqitFaPi2StCuZRRS-OxC7QkjFW3tN"},
+    {"title": "AWS Networking", "url": "https://www.youtube.com/playlist?list=PL_rLqitFaPi13lkfW6zHMF1b-JvF6Bw8P"},
+    {"title": "AI Practitioner & Generative AI", "url": "https://www.youtube.com/playlist?list=PL_rLqitFaPi1vvSU5iXJZLrRkNjFFQwsf"},
+    {"title": "AWS Certification Shorts", "url": "https://www.youtube.com/playlist?list=PL_rLqitFaPi02-9WbqSyVBlbTAMDdJxMw"}
+  ],
+  "gitlab": [
+    {"title": "Fix the Compliance Center sidebar link that returned a 404", "date": "2026-04-15", "status": "Merged", "repo": "gitlab-org/gitlab", "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/230198", "body": "A fix merged into GitLab itself for a broken Compliance Center navigation link."},
+    {"title": "Improve Compliance Center onboarding docs", "date": "2026-04-08", "status": "Merged", "repo": "gitlab-org/gitlab", "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/230199", "body": "Clearer onboarding documentation for the GitLab Compliance Center."}
+  ]
+}

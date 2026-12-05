@@ -13,3 +13,8 @@ function filterPosts() {
 }
 search.addEventListener('input', filterPosts);
 category.addEventListener('change', filterPosts);
+for (const img of document.querySelectorAll('img[data-fallback]')) {
+  const swap = () => { if (!img.dataset.swapped) { img.dataset.swapped = '1'; img.src = img.dataset.fallback; } };
+  img.addEventListener('error', swap);
+  if (img.complete && img.naturalWidth === 0 && img.currentSrc) swap();
+}

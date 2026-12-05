@@ -1,4 +1,4 @@
-"""Keep portfolio images and external evidence links connected to their sources."""
+"""Keep portfolio images linked to their sources and open every page link in a new tab."""
 from html import escape
 from html.parser import HTMLParser
 from pathlib import Path
@@ -20,8 +20,11 @@ def photo_sources():
                     'img/shashank-chinchli.jpg': 'https://www.linkedin.com/in/shashankk/'})
     return sources
 
-def external(url):
-    return urlparse(url).scheme in {'http','https'} and urlparse(url).hostname != 'schinchli.github.io'
+def opens_new_tab(url):
+    """Every page link opens in a new tab; in-page anchors, mail and phone links stay put."""
+    url = (url or '').strip()
+    if not url or url.startswith('#'): return False
+    return urlparse(url).scheme in {'', 'http', 'https'}
 
 def start_tag(tag, attrs):
     return '<' + tag + ''.join(' ' + k + (f'="{escape(v,quote=True)}"' if v is not None else '') for k,v in attrs.items()) + '>'
@@ -46,8 +49,11 @@ class SourceLinks(HTMLParser):
         source = self.sources.get(attrs.get('src','').lstrip('/'))
         if self.anchors:
             anchor = self.tags[self.anchors[-1]][1]
-            if source: anchor['href'] = source
-            anchor.setdefault('title','Open source in a new tab')
+            # Card images (homepage .hc-media, blog .blog-media) open the same page as the card title;
+            # the photo credit stays on the archive pages.
+            is_card = bool({'hc-media','blog-media'} & set((anchor.get('class') or '').split()))
+            if source and not is_card: anchor['href'] = source
+            if not is_card: anchor.setdefault('title','Open source in a new tab')
             anchor['target'] = '_blank'
             anchor['rel'] = ' '.join(sorted(set((anchor.get('rel') or '').split()) | {'noopener','noreferrer'}))
         elif source:
@@ -60,7 +66,7 @@ class SourceLinks(HTMLParser):
     def result(self):
         self.feed(self.html)
         for offset,(raw,attrs) in self.tags.items():
-            if external(attrs.get('href','')):
+            if opens_new_tab(attrs.get('href','')):
                 attrs['target'] = '_blank'
                 attrs['rel'] = ' '.join(sorted(set((attrs.get('rel') or '').split()) | {'noopener','noreferrer'}))
             replacement = start_tag('a',attrs)

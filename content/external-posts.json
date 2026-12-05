@@ -5,7 +5,9 @@
     "category": "Generative AI",
     "publication": "AWS Builder Center",
     "url": "https://builder.aws.com/content/3GL3PS4JwwNBgwph16KjLhc0qLE/weekend-productivity-challenge-instanote-from-scattered-notes-to-a-calm-ai-planned-day",
-    "description": "A weekend productivity project connecting captured notes with an AI-assisted daily plan."
+    "description": "A weekend productivity project connecting captured notes with an AI-assisted daily plan.",
+    "image": "https://prod-assets.cosmic.aws.dev/a/3GdLyluXRuhX4BMLj33W3HHTMp7/land.webp",
+    "imageAlt": "Hero image from the Instanote article on AWS Builder Center"
   },
   {
     "title": "Build Secure and Responsible GenAI with Guardrails for Amazon Bedrock",
@@ -29,7 +31,9 @@
     "category": "AWS certification",
     "publication": "AWS Builder Center",
     "url": "https://builder.aws.com/content/2rDdOp0uuF9vGNdvkQmp3hygzzX/how-did-i-prepare-for-aws-certified-solutions-architect-professional-course-sap-c02",
-    "description": "Study planning, resources and preparation notes for the AWS Solutions Architect Professional exam."
+    "description": "Study planning, resources and preparation notes for the AWS Solutions Architect Professional exam.",
+    "image": "https://assets.community.aws/a/2sDGrNmawuqUY2u6MoorJmUJDiS/SAPr.webp?imgSize=640x320",
+    "imageAlt": "Hero image from the SAP-C02 preparation article on AWS Builder Center"
   },
   {
     "title": "How to Improve the Security Posture of Your AWS Cloud",
@@ -45,6 +49,8 @@
     "category": "Architecture",
     "publication": "AWS Machine Learning Blog · March 2025 update co-author",
     "url": "https://aws.amazon.com/blogs/machine-learning/build-your-own-face-recognition-service-using-amazon-rekognition/",
-    "description": "A serverless face-indexing and matching workflow with S3, Lambda, Rekognition and DynamoDB. Co-author of the March 2025 update."
+    "description": "A serverless face-indexing and matching workflow with S3, Lambda, Rekognition and DynamoDB. Co-author of the March 2025 update.",
+    "image": "https://d2908q01vomqb2.cloudfront.net/f1f836cb4ea6efb2a0b1b99f41ad8b103eff4b59/2025/03/04/REVMLBLOG-89-image001-1260x590.png",
+    "imageAlt": "Architecture diagram from the AWS Machine Learning Blog post on building a face recognition service"
   }
 ]

@@ -1,7 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
-  <url><loc>https://schinchli.github.io/</loc><lastmod>2026-11-29</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
-    <image:image><image:loc>https://schinchli.github.io/img/shashank-chinchli.jpg</image:loc><image:title>Shashank Chinchli, Senior Solutions Architect at GitLab, ex-AWS</image:title></image:image></url>
+  <url><loc>https://schinchli.github.io/</loc><lastmod>2026-12-05</lastmod><changefreq>weekly</changefreq><priority>1.0</priority>
+    <image:image><image:loc>https://schinchli.github.io/img/shashank-chinchli.jpg</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/og.jpg</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/devfest-bengaluru-speaker-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/aws-community-day-bengaluru-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/aws-summit-mumbai-bedrock-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/awsug-indore-bedrock-agents-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/aws-summit-bengaluru-ai-architect-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/aws-summit-bengaluru-gitlab-bedrock-2026.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/charusat/endowment-teaching.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/ai-for-bharat-2025.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/aws-pune/workshop-speakers.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/events/video-BY4YlxhSKr8.jpg</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/mumbai-amazon-q-2024.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/aws-community-day-mumbai-genai-security-2024.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/hyderabad-2023.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/mumbai-security-studio-2023.webp</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/events/week-3.png</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/events/week-2.jpg</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/events/week-1.jpg</image:loc></image:image>
+    <image:image><image:loc>https://schinchli.github.io/img/community/indore-relaunch-group-2026.webp</image:loc></image:image></url>
   <url><loc>https://schinchli.github.io/resume.pdf</loc><lastmod>2026-10-12</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://schinchli.github.io/writing/reliable-ai-tools/</loc><lastmod>2026-10-31</lastmod></url>
   <url><loc>https://schinchli.github.io/aws-community/</loc><lastmod>2026-11-29</lastmod></url>

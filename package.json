@@ -5,8 +5,10 @@
     "marked": "^18.3.0"
   },
   "scripts": {
+    "build": "npm run build:community && npm run build:content && npm run build:home && npm run build:links",
     "build:content": "node scripts/build-content.mjs",
     "build:community": "python3 scripts/render-community.py",
+    "build:home": "python3 scripts/build-home.py",
     "build:links": "python3 scripts/source_links.py"
   }
 }

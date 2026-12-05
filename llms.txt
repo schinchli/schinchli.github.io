@@ -1,15 +1,20 @@
 # Shashank Chinchli
 > Senior Solutions Architect at GitLab, formerly AWS and KPMG. Enterprise cloud architecture, DevSecOps, cloud security and secure agentic AI. Based in Bengaluru, India; works with teams across India and ASEAN.
 
-- [Architecture practice](https://schinchli.github.io/#architecture): cloud platforms, enterprise DevSecOps and secure AI
-- [Engineering projects](https://schinchli.github.io/#projects): AWS SOW Validator and Strands Calendar Agent; educational reference implementations
-- [AWS contributions](https://schinchli.github.io/#aws-contributions): AWS Blog co-author, former trainer and architect, Community Builder (AI), AWS User Group Indore Co-lead, open-source contributor
-- [Experience](https://schinchli.github.io/portfolio/#experience)
-- [Writing and open source](https://schinchli.github.io/#writing)
-- [Speaking](https://schinchli.github.io/portfolio/#speaking)
+- [Expertise](https://schinchli.github.io/#expertise): cloud platforms, enterprise DevSecOps and secure AI
+- [Experience](https://schinchli.github.io/#experience): GitLab, Amazon Web Services and KPMG India
+- [Articles and blog posts](https://schinchli.github.io/#articles): AWS Machine Learning Blog co-author, AWS Builder Center and this site's blog
+- [Talks and workshops](https://schinchli.github.io/#talks): AWS Summits, Community Days, user groups and webcasts
+- [Videos](https://schinchli.github.io/#videos): Mr Cloud Architect tutorials and talk recordings
+- [Open source and projects](https://schinchli.github.io/#open-source): AWS SOW Validator, Strands Calendar Agent, Strands Agents and GitLab contributions
+- [Community leadership](https://schinchli.github.io/#community): AWS User Group Indore Co-lead and the free SAA-C03 bootcamp
+- [Detailed experience and speaking](https://schinchli.github.io/portfolio/)
 - [Resume (PDF)](https://schinchli.github.io/resume.pdf)
 - [Verified credentials and validity](https://www.credly.com/users/shashank-chinchli)
 - [LinkedIn](https://www.linkedin.com/in/shashankk/)
+- [YouTube: Mr Cloud Architect](https://www.youtube.com/@mr.cloudarchitect)
+- [Instagram: @mrcloudar](https://www.instagram.com/mrcloudar/)
+- [GitHub](https://github.com/schinchli)
 - [Mentoring](https://topmate.io/heyshashank/)
 
 - [Architecture note: enforce calendar rules in code](https://schinchli.github.io/writing/reliable-ai-tools/): implementation, tradeoffs and validation for AI agent tools
