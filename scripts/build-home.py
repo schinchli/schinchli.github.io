@@ -358,6 +358,10 @@ img_src = ' '.join(["'self'", 'data:', *sorted(image_hosts)])
 csp = (f"default-src 'self'; script-src 'self' {sha(INLINE_JS)}; style-src 'self' {sha(NOSCRIPT_CSS)}; font-src 'self'; "
        f"img-src {img_src}; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'")
 
+def asset_version(path: str) -> str:
+    return hashlib.sha256((ROOT / path).read_bytes()).hexdigest()[:8]
+
+
 TITLE = 'Shashank Chinchli | Senior Solutions Architect, GitLab | ex-AWS'
 DESC = ('Shashank Chinchli, Senior Solutions Architect at GitLab, Bengaluru (ex-AWS). Articles, talks, videos, '
         'open source and community work on cloud, DevSecOps and AI.')
@@ -405,7 +409,7 @@ html = f'''<!doctype html>
 <meta name="twitter:image" content="{ORIGIN}/img/og.jpg">
 <meta name="twitter:image:alt" content="Shashank Chinchli, Senior Solutions Architect at GitLab, ex-AWS">
 <script type="application/ld+json">{ld_json}</script>
-<link rel="stylesheet" href="/css/home.css?v={home['updated'].replace('-', '')}">
+<link rel="stylesheet" href="/css/home.css?v={asset_version('css/home.css')}">
 <script>{INLINE_JS}</script>
 <noscript><style>{NOSCRIPT_CSS}</style></noscript>
 </head>
@@ -445,7 +449,7 @@ html = f'''<!doctype html>
 <section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><p class="eyebrow">LET’S CONNECT</p><h2 id="h-contact">Discuss an architecture, a workshop or a talk</h2><p class="sec-intro">Message me on LinkedIn for professional enquiries, or book a mentoring session for career and design guidance.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div><div class="socials">{social_links}</div></div></section>
 </main>
 <footer class="foot"><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli · Views are my own · Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/aws-community/">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
-<script src="/js/home.js?v={home['updated'].replace('-', '')}" defer></script>
+<script src="/js/home.js?v={asset_version('js/home.js')}" defer></script>
 </body>
 </html>
 '''
