@@ -268,6 +268,7 @@ social_links = ''.join(f'<a class="soc" href="{e(s["url"])}" rel="me" aria-label
 NAV = [('about', 'About'), ('experience', 'Experience'), ('articles', 'Articles'), ('talks', 'Talks'),
        ('videos', 'Videos'), ('open-source', 'Open source'), ('community', 'Community'),
        ('credentials', 'Credentials'), ('contact', 'Contact')]
+follow_links = ''.join(f'<a href="{e(s["url"])}" rel="me" aria-label="{e(s["name"])} ({e(s["handle"])})">{e(s["name"])}</a>' for s in home['social'])
 nav_links = ''.join(f'<a href="#{i}">{l}</a>' for i, l in NAV)
 
 jump = [
@@ -479,9 +480,9 @@ html = f'''<!doctype html>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="topbar"><div class="wrap topbar-in"><a class="brand" href="/"><span class="mark" aria-hidden="true">SC</span>Shashank Chinchli</a>
-<nav class="topnav" aria-label="Primary">{nav_links}<a href="/blog/">Blog</a></nav></div></header>
+<nav class="topnav" aria-label="Primary">{nav_links}<a href="/blog/">Blog</a><a class="topnav-follow" href="#follow">Follow</a></nav></div></header>
 <main id="main">
-<section id="about" class="hero" aria-labelledby="h-name">{cert_wall}<div class="wrap hero-in">
+<section id="about" class="hero" aria-labelledby="h-name"><div class="wrap hero-in">
 <div class="hero-copy">
 <h1 id="h-name">Shashank Chinchli</h1>
 <p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">13x AWS Certified</a></p>
@@ -490,7 +491,6 @@ html = f'''<!doctype html>
 <p class="lede">I help enterprise teams turn AWS cloud, security and generative AI requirements into architecture decisions, technical demos and delivery plans. 14+ years across cloud architecture, DevSecOps, agentic AI and enterprise go-to-market, with previous roles at AWS and KPMG India.</p>
 <ul class="highlights" aria-label="Highlights">{highlights}</ul>
 <div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a><a class="btn ghost" href="{e(insta["url"])}">Follow on Instagram</a></div>
-<div class="socials" aria-label="Profiles">{social_links}</div>
 </div>
 <figure class="portrait"><img src="/img/shashank-chinchli.jpg" width="512" height="512" fetchpriority="high" alt="Shashank Chinchli, Senior Solutions Architect at GitLab, based in Bengaluru"></figure>
 </div></section>
@@ -510,9 +510,9 @@ html = f'''<!doctype html>
 
 <section id="credentials" class="sec alt" aria-labelledby="h-credentials"><div class="wrap"><h2 id="h-credentials">Certifications and recognition</h2><p class="sec-intro">AWS Golden Jacket holder, with Google Cloud and security credentials. Each badge shows its issue date and current validity on <a href="https://www.credly.com/users/shashank-chinchli">Credly</a>.</p><div class="cred-grid">{creds}</div></div></section>
 
-<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><h2 id="h-contact">Discuss an architecture, a workshop or a talk</h2><p class="sec-intro">Message me on LinkedIn for professional enquiries, or book a mentoring session for career and design guidance.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div><div class="socials">{social_links}</div></div></section>
+<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><h2 id="h-contact">Discuss an architecture, a workshop or a talk</h2><p class="sec-intro">Message me on LinkedIn for professional enquiries, or book a mentoring session for career and design guidance.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div></div></section>
 </main>
-<footer class="foot"><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli. Views are my own and not of my employer. Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/aws-community/">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
+<footer class="foot"><div class="wrap"><p id="follow" class="foot-follow"><span>Follow on socials</span>{follow_links}</p></div><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli. Views are my own and not of my employer. Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/aws-community/">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
 <script src="/js/home.js?v={asset_version('js/home.js')}" defer></script>
 </body>
 </html>

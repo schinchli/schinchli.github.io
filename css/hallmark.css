@@ -126,6 +126,14 @@ a:active { color: var(--hm-accent); }
 .vtabs [role="tab"][aria-selected="true"] { color: var(--hm-ink); border-bottom-color: var(--hm-accent); }
 .vtabs [role="tab"]:active { color: var(--hm-accent); }
 
+/* Follow: a quiet text row in the footer, one accent link in the sticky header. */
+.foot-follow { display: flex; flex-wrap: wrap; gap: 8px 20px; align-items: center; margin: 0 0 20px; padding-bottom: 20px; border-bottom: 1px solid var(--hm-line); color: var(--hm-ink-3); font-size: .9375rem; }
+.foot-follow span { color: var(--hm-ink-2); font-weight: 600; }
+.foot-follow a { color: var(--hm-ink-2); text-decoration: none; }
+.foot-follow a:hover { color: var(--hm-accent-hi); text-decoration: underline; }
+.topnav a.topnav-follow { color: var(--hm-accent); }
+@media (min-width: 1100px) { .topnav { mask-image: none; -webkit-mask-image: none; overflow: visible; } .topnav a { padding-inline: 8px; } }
+
 /* Focus is instant and visible on every surface. */
 :focus-visible { outline: 2px solid var(--hm-accent-hi); outline-offset: 3px; border-radius: 4px; transition: none; }
 .btn:focus-visible { outline-offset: 3px; }
