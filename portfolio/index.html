@@ -41,7 +41,7 @@
 
 <link rel="stylesheet" href="/vendor/bootstrap.min.css">
 <link rel="stylesheet" href="/css/site.css?v=5d64859f">
-<link rel="stylesheet" href="/css/architect.css?v=20261129g">
+<link rel="stylesheet" href="/css/architect.css?v=20261129g"><link rel="stylesheet" href="/css/hallmark.css?v=76bb2d6b">
 <script>document.documentElement.classList.add('js')</script>
 <noscript><style>.tab-content>.tab-pane{display:block!important;opacity:1!important}.rv{opacity:1!important;transform:none!important}</style></noscript>
 </head>
@@ -72,7 +72,6 @@
   <div class="container">
     <div class="row align-items-center g-5">
       <div class="col-lg-8">
-        <p class="eyebrow">CLOUD · SECURITY · SOFTWARE DELIVERY</p>
         <h1>Shashank Chinchli</h1>
         <p class="role-line">Senior Solutions Architect, <strong>GitLab</strong> <span aria-hidden="true">|</span> Ex-AWS</p>
         <p class="hero-credentials"><a href="#credentials">AWS Certified</a><span>GCP &amp; Azure certifications</span><span>CCSP</span></p>
@@ -91,7 +90,7 @@
       <div class="col-lg-4">
         <figure class="profile-frame">
           <a href="https://www.linkedin.com/in/shashankk/" target="_blank" rel="noopener noreferrer" title="View LinkedIn profile in a new tab"><img class="portrait" src="/img/shashank-chinchli.jpg" width="512" height="512" fetchpriority="high" alt="Shashank Chinchli, Senior Solutions Architect at GitLab and former AWS Solutions Architect"></a>
-          <figcaption><span class="profile-label">BENGALURU, INDIA</span>Cloud · DevSecOps · AI</figcaption>
+          <figcaption><span class="profile-label">Bengaluru, India</span>Cloud · DevSecOps · AI</figcaption>
         </figure>
       </div>
     </div>
@@ -101,7 +100,6 @@
 
 <section id="architecture" class="block" aria-labelledby="h-architecture">
   <div class="container">
-    <p class="eyebrow">01 / ARCHITECTURE PRACTICE</p>
     <div class="section-heading"><h2 id="h-architecture">Solutions architecture &amp;<br>solutions engineering.</h2><p class="intro">Based in Bengaluru, I bring customer discovery, architecture reviews, technical demos and workshops to solutions architecture and solutions engineering (SE). My work connects workload requirements, operating budgets and the team that will run the solution.</p></div>
     <div class="practice-grid">
       <article><span class="index">01</span><h3>Cloud &amp; platform architecture</h3><p>AWS landing zones, Well-Architected reviews, migrations, Kubernetes and serverless. Designed around operational ownership and cost.</p><span class="tool-line">AWS · Azure · Google Cloud · Terraform</span></article>
@@ -113,11 +111,10 @@
 
 <section id="projects" class="block alt" aria-labelledby="h-projects">
   <div class="container">
-    <p class="eyebrow">02 / SELECTED ENGINEERING</p>
     <div class="section-heading"><h2 id="h-projects">Architecture decisions,<br>backed by code.</h2><p class="intro">These educational reference projects show the problem, the implementation and the limits. Source code and design decisions are available for review.</p></div>
     <div class="project-grid">
-      <article class="project-card"><div class="project-diagram" aria-label="Document intake, model interpretation, deterministic validation, review report"><span>DOCUMENT</span><b aria-hidden="true">→</b><span>MODEL</span><b aria-hidden="true">→</b><span>RULES</span><b aria-hidden="true">→</b><span>REPORT</span></div><div class="project-body"><p class="eyebrow">PYTHON / AMAZON BEDROCK AGENTCORE</p><h3>AWS SOW Validator</h3><p>Partner reviewers need a consistent first pass on AWS scopes of work. This project uses Amazon Nova to interpret documents and Python rules to validate integrations and calculate pricing.</p><p class="decision"><strong>Design decision:</strong> separate model-assisted interpretation from deterministic checks. The model-assisted SOW score remains advisory.</p><div class="links"><a href="https://github.com/schinchli/aws-sow-validator" target="_blank" rel="noopener noreferrer">Explore the project</a><a href="https://github.com/schinchli/aws-sow-validator/tree/main/docs/decisions" target="_blank" rel="noopener noreferrer">Architecture decisions</a></div></div></article>
-      <article class="project-card"><div class="project-diagram calendar-diagram" aria-label="Conversation, typed tools, conflict checks, SQLite storage"><span>CONVERSATION</span><b aria-hidden="true">→</b><span>TOOLS</span><b aria-hidden="true">→</b><span>CONFLICT CHECK</span></div><div class="project-body"><p class="eyebrow">TYPESCRIPT / STRANDS AGENTS / SQLITE</p><h3>Strands Calendar Agent</h3><p>A calendar assistant must check availability before it writes an appointment. This TypeScript example checks for overlaps, returns available alternatives and preserves the conversation across turns.</p><p class="decision"><strong>Design decision:</strong> validate booking requests in the tool and test the calendar rules independently of the model.</p><div class="links"><a href="https://github.com/schinchli/strands-calendar-agent" target="_blank" rel="noopener noreferrer">Explore the project</a></div></div></article>
+      <article class="project-card"><div class="project-diagram" aria-label="Document intake, model interpretation, deterministic validation, review report"><span>DOCUMENT</span><b aria-hidden="true">→</b><span>MODEL</span><b aria-hidden="true">→</b><span>RULES</span><b aria-hidden="true">→</b><span>REPORT</span></div><div class="project-body"><h3>AWS SOW Validator</h3><p>Partner reviewers need a consistent first pass on AWS scopes of work. This project uses Amazon Nova to interpret documents and Python rules to validate integrations and calculate pricing.</p><p class="decision"><strong>Design decision:</strong> separate model-assisted interpretation from deterministic checks. The model-assisted SOW score remains advisory.</p><div class="links"><a href="https://github.com/schinchli/aws-sow-validator" target="_blank" rel="noopener noreferrer">Explore the project</a><a href="https://github.com/schinchli/aws-sow-validator/tree/main/docs/decisions" target="_blank" rel="noopener noreferrer">Architecture decisions</a></div></div></article>
+      <article class="project-card"><div class="project-diagram calendar-diagram" aria-label="Conversation, typed tools, conflict checks, SQLite storage"><span>Conversation</span><b aria-hidden="true">→</b><span>TOOLS</span><b aria-hidden="true">→</b><span>Conflict check</span></div><div class="project-body"><h3>Strands Calendar Agent</h3><p>A calendar assistant must check availability before it writes an appointment. This TypeScript example checks for overlaps, returns available alternatives and preserves the conversation across turns.</p><p class="decision"><strong>Design decision:</strong> validate booking requests in the tool and test the calendar rules independently of the model.</p><div class="links"><a href="https://github.com/schinchli/strands-calendar-agent" target="_blank" rel="noopener noreferrer">Explore the project</a></div></div></article>
     </div>
     <a class="more-link" href="https://github.com/schinchli/learnk8s" target="_blank" rel="noopener noreferrer">Also explore: animated Kubernetes &amp; Amazon EKS learning labs →</a>
   </div>
@@ -125,7 +122,6 @@
 
 <section id="aws-contributions" class="block aws-section" aria-labelledby="h-aws">
   <div class="container">
-    <p class="eyebrow">03 / AWS ECOSYSTEM</p>
     <div class="section-heading"><h2 id="h-aws">Built on AWS.<br>Shared with builders.</h2><p class="intro">Published AWS architecture, hands-on technical education and contributions to the builder community. Each area links to the underlying work.</p></div>
     <div class="aws-feature">
       <div><span class="aws-label">PUBLISHED ON THE AWS BLOG / CO-AUTHOR</span><h3>Published architecture.<br>Shared implementation.</h3><p>Co-authored the March 2025 update to the AWS Machine Learning Blog guide to building a face-recognition service with Amazon Rekognition, Lambda and DynamoDB. Today, I share hands-on work on Amazon Bedrock, guardrails and agent architectures.</p><a class="textlink" href="https://aws.amazon.com/blogs/machine-learning/build-your-own-face-recognition-service-using-amazon-rekognition/" target="_blank" rel="noopener noreferrer">Read the AWS architecture article</a></div>
@@ -142,11 +138,9 @@
 
 <section id="learning" class="block alt" aria-labelledby="h-learning">
   <div class="container">
-    <p class="eyebrow">LEARN WITH ME / AWS &amp; COMMUNITY</p>
     <div class="section-heading"><h2 id="h-learning">Learn a concept.<br>Build it. Share it.</h2><p class="intro">Free AWS tutorials and community learning with Shashank Chinchli. Choose a focused learning path on <a href="https://www.youtube.com/channel/UCFn3bwOG98DTZ0ppz09Dkdg" target="_blank" rel="noopener noreferrer">Mr Cloud Architect</a>, practise with a project, and join AWS User Group Indore.</p></div>
     <div class="row row-cols-1 row-cols-md-2 g-3"><div class="col"><article class="card h-100"><div class="card-body"><h3 class="card-title">AWS Cloud Fundamentals</h3><p class="card-text">Begin with core services, VPCs, subnets, and EC2 security groups, then choose a certification study path.</p><a class="more-link" href="https://www.youtube.com/playlist?list=PL_rLqitFaPi2StCuZRRS-OxC7QkjFW3tN" target="_blank" rel="noopener noreferrer">Follow the playlist →</a></div></article></div><div class="col"><article class="card h-100"><div class="card-body"><h3 class="card-title">AWS Networking</h3><p class="card-text">Understand VPC routing and public versus private subnets, then learn how security groups control traffic.</p><a class="more-link" href="https://www.youtube.com/playlist?list=PL_rLqitFaPi13lkfW6zHMF1b-JvF6Bw8P" target="_blank" rel="noopener noreferrer">Follow the playlist →</a></div></article></div><div class="col"><article class="card h-100"><div class="card-body"><h3 class="card-title">AI Practitioner &amp; Generative AI</h3><p class="card-text">Review AIF-C01 concepts: Amazon Bedrock, prompt engineering, RAG, agents, and guardrails. Includes a linked study mindmap.</p><a class="more-link" href="https://www.youtube.com/playlist?list=PL_rLqitFaPi1vvSU5iXJZLrRkNjFFQwsf" target="_blank" rel="noopener noreferrer">Follow the playlist →</a></div></article></div><div class="col"><article class="card h-100"><div class="card-body"><h3 class="card-title">AWS Certification Shorts</h3><p class="card-text">Quick exam-preparation tips, certification roadmaps, cloud skills, and dated AI announcements.</p><a class="more-link" href="https://www.youtube.com/playlist?list=PL_rLqitFaPi02-9WbqSyVBlbTAMDdJxMw" target="_blank" rel="noopener noreferrer">Follow the playlist →</a></div></article></div></div>
     <article id="indore-initiatives" class="panel mt-4" aria-labelledby="h-indore">
-      <p class="eyebrow">AWS USER GROUP INDORE / CO-LEAD &amp; MENTOR</p>
       <h3 id="h-indore">Community initiatives in Indore</h3>
       <p>I co-lead AWS User Group Indore and contribute as a speaker, mentor, and organizer. Our free SAA-C03 bootcamp combines concepts, demos, practice questions, and community discussion.</p>
       <div class="row g-4 mt-1">
@@ -161,7 +155,6 @@
 
 <section id="about" class="block" aria-labelledby="h-about">
   <div class="container">
-    <p class="eyebrow">04 / APPROACH</p>
     <div class="row g-5">
       <div class="col-lg-4"><div class="sticky-lg"><h2 id="h-about">About</h2></div></div>
       <div class="col-lg-8 prose">
@@ -189,7 +182,6 @@
 
 <section id="experience" class="block alt" aria-labelledby="h-experience">
   <div class="container">
-    <p class="eyebrow">05 / EXPERIENCE</p>
     <h2 id="h-experience">Enterprise architecture experience</h2>
     <p class="intro">Experience across GitLab, Amazon Web Services and KPMG India: architecture reviews, migrations, cloud security and AI workload design.</p>
     <div class="entries"><article class="entry row g-0 "><div class="col-md-3 pe-md-4 meta"><div>Jan 2026 - present</div></div><div class="col-md-9"><h3>Senior Solutions Architect, GitLab</h3><ul><li>Help enterprise teams in India and ASEAN adopt DevSecOps: CI/CD, security scanning, compliance and GitOps, built around how they already ship.</li><li>Bring agentic AI into the software lifecycle with GitLab Duo Agent Platform, including workshops with Amazon Bedrock.</li><li>Spoke at AWS Summit Bengaluru and AWS Summit Mumbai (2026) and ran APAC webcasts on Duo Agent Platform and GitOps.</li><li>Two merge requests merged into GitLab itself: a Compliance Center fix and docs (Apr 2026).</li></ul></div></article><article class="entry row g-0 "><div class="col-md-3 pe-md-4 meta"><div>May 2024 - Jan 2026</div></div><div class="col-md-9"><h3>Solutions Architect II, Amazon Web Services</h3><ul><li>Designed cloud architectures with enterprise customers in financial services, healthcare and technology.</li><li>Led Well-Architected reviews, migration assessments and AI/ML workload designs.</li><li>Ran Amazon Bedrock workshops and sessions for BeSA Cloud Academy (Jan 2025), AI for Bharat (Nov 2025) and AWS UG Women in Tech Nepal (Dec 2025), and spoke at AWS Summit 2025.</li><li>Earned the AWS Machine Learning Specialty, AI Practitioner, Machine Learning Engineer Associate and Advanced Networking Specialty certifications in this period.</li></ul></div></article><article class="entry row g-0 "><div class="col-md-3 pe-md-4 meta"><div>Jul 2022 - May 2024</div></div><div class="col-md-9"><h3>Technical Trainer, Amazon Web Services</h3><ul><li>Taught architecture, security, machine learning and DevOps as a Champion Authorized Instructor, for customer and partner teams.</li><li>Trained hundreds of professionals.</li><li>Spoke at AWS Community Days in Hyderabad, Vadodara and Mumbai, and ran the AWS Cloud Club CHARUSAT infrastructure camp (Mar 2024).</li></ul></div></article><article class="entry row g-0 "><div class="col-md-3 pe-md-4 meta"><div>Feb 2021 - Jul 2022</div></div><div class="col-md-9"><h3>Manager, Cloud Security Architect, KPMG India</h3><ul><li>Led cloud security architecture and posture management for global enterprise clients.</li><li>Designed zero-trust, identity and compliance-automation programs across AWS, Azure and Google Cloud.</li><li>Earned the AWS Security Specialty, Azure Solutions Architect Expert and CCSK v4 certifications during this period.</li></ul></div></article></div>
@@ -200,7 +192,6 @@
 
 <section id="insights" class="block" aria-labelledby="h-insights">
   <div class="container">
-    <p class="eyebrow">06 / DESIGN PRINCIPLES</p>
     <h2 id="h-insights">Principles behind the design</h2>
     <p class="intro">The choices I return to when designing cloud platforms, delivery workflows and AI applications.</p>
     <div class="row row-cols-1 row-cols-md-2 g-3 mt-4"><div class="col"><div class="card h-100 pov"><div class="card-body"><h3 class="card-title">Separate intent from permission</h3><p class="card-text">Decide which actions need human approval. Enforce that boundary in the application and make pending changes visible to the user.</p><a class="more-link" href="https://builder.aws.com/content/3GL3PS4JwwNBgwph16KjLhc0qLE/weekend-productivity-challenge-instanote-from-scattered-notes-to-a-calm-ai-planned-day" target="_blank" rel="noopener noreferrer">Read Instanote</a></div></div></div><div class="col"><div class="card h-100 pov"><div class="card-body"><h3 class="card-title">Define the AI security boundary</h3><p class="card-text">Define content controls, grounding and tool permissions during design. Evaluate these controls against the application’s failure modes.</p><a class="more-link" href="https://aws.plainenglish.io/build-secure-and-responsible-genai-with-guardrails-for-amazon-bedrock-01d112a49244" target="_blank" rel="noopener noreferrer">Read the guardrails guide</a></div></div></div><div class="col"><div class="card h-100 pov"><div class="card-body"><h3 class="card-title">Put security in the delivery workflow</h3><p class="card-text">Give developers security findings where they review changes. Treat AI-generated remediation as a proposed change that still needs validation.</p><a class="more-link" href="https://aws.plainenglish.io/how-to-use-aws-security-agent-for-automated-vulnerability-detection-and-remediation-cfdaef9af5b8" target="_blank" rel="noopener noreferrer">Read about AWS Security Agent</a></div></div></div><div class="col"><div class="card h-100 pov"><div class="card-body"><h3 class="card-title">Keep changes reviewable</h3><p class="card-text">Use declarative configuration and version control to make infrastructure changes traceable. Apply the same review process to human- and AI-authored changes.</p><a class="more-link" href="#speaking">See the GitOps talk</a></div></div></div></div>
@@ -209,7 +200,6 @@
 
 <section id="writing" class="block alt" aria-labelledby="h-writing">
   <div class="container">
-    <p class="eyebrow">07 / WRITING & RESOURCES</p>
     <h2 id="h-writing">Architecture writing &amp; technical resources</h2><p><a href="/blog/" target="_blank" rel="noopener noreferrer">Browse the architecture blog</a> · <a href="/about/" target="_blank" rel="noopener noreferrer">About Shashank</a></p>
     <p class="intro">Implementation guides, design notes and source code for cloud, security and agentic AI.</p>
     <ul class="nav nav-tabs" role="tablist" aria-label="Content type">
@@ -257,7 +247,6 @@
 
 <section id="speaking" class="block" aria-labelledby="h-speaking">
   <div class="container">
-    <p class="eyebrow">08 / SPEAKING</p>
     <h2 id="h-speaking">Talks, workshops and webcasts</h2><p class="intro">I am a Bengaluru-based Solutions Architect and technical speaker. I speak on AWS, generative AI, cloud security and DevSecOps, and host community sessions and architecture discussions. <a href="/aws-community/#speaker" target="_blank" rel="noopener noreferrer">Explore my speaking, emcee and workshop profile →</a></p>
     <p class="intro">AWS Summits, community days, user groups and webcasts, newest first. Each entry links to the event's own page, plus a recording or post where there is one.</p>
     <p class="intro">CHARUSAT contributions: <a href="#charusat-endowment">Endowment Chair workshops &amp; mentoring, Dec 2025</a> · <a href="#charusat-2026">AWS Student Community Day, Apr 2026</a>.</p>
@@ -291,7 +280,6 @@
 
 <section id="mentoring" class="block spot" aria-labelledby="h-mentoring">
   <div class="container">
-    <p class="eyebrow">09 / MENTORING</p>
     <div class="row g-5">
       <div class="col-lg-5">
         <div class="sticky-lg">
@@ -309,7 +297,6 @@
 
 <section id="expertise" class="block" aria-labelledby="h-expertise">
   <div class="container">
-    <p class="eyebrow">10 / EXPERTISE</p>
     <h2 id="h-expertise">Expertise and credentials</h2>
     <p class="intro">The technologies I use and the credentials I have earned. Credential pages show issuance and current validity.</p>
 

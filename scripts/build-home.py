@@ -156,7 +156,7 @@ def card(*, title, url, image, alt, meta, body, cta, topic, badge='', fallback_k
 # Articles
 article_cards = ''.join(card(
     title=a['title'], url=a['url'], image=a.get('image'), alt=a.get('imageAlt', ''),
-    meta=f'<time datetime="{e(a["date"])}">{nice_date(a["date"])}</time> · {e(a["publication"])}',
+    meta=f'<time datetime="{e(a["date"])}">{nice_date(a["date"])}</time><span>{e(a["publication"])}</span>',
     body=a.get('description', ''), cta='Read the article', badge=a.get('category', ''),
     topic=topics(a['title'], a.get('description', ''), a.get('category', '')), fallback_kicker=a['publication'])
     for a in articles)
@@ -168,11 +168,11 @@ talks.sort(key=lambda r: r['date'], reverse=True)
 
 def record_card(r, cta=None, badge=None):
     thumb = r.get('thumbnail') or {}
-    where = ' · '.join(x for x in [r.get('host', ''), r.get('location', '')] if x)
+    where = ', '.join(x for x in [r.get('host', ''), r.get('location', '')] if x)
     upcoming = r['date'] > TODAY
     return card(
         title=r['title'], url=r['readerLink']['url'], image=thumb.get('src'), alt=thumb.get('alt', ''),
-        meta=f'<time datetime="{e(r["date"])}">{nice_date(r["date"])}</time> · {e(where)}',
+        meta=f'<time datetime="{e(r["date"])}">{nice_date(r["date"])}</time><span>{e(where)}</span>',
         body=r.get('intro') or r.get('body', ''), cta=cta or r['readerLink'].get('label', 'Explore'),
         badge=badge or ('Upcoming' if upcoming else r.get('role', '')),
         topic=topics(r['title'], r.get('topic', ''), r.get('body', ''), r.get('host', '')),
@@ -185,15 +185,28 @@ talk_cards = ''.join(record_card(r) for r in talks)
 leaders = sorted([r for r in records if r['tab'] == 'leadership'], key=lambda r: r['date'], reverse=True)
 community_cards = ''.join(record_card(r) for r in leaders)
 
-# Videos
-video_cards = ''
+# Videos: long-form first, Shorts in their own tab
+long_cards = short_cards = ''
 for v in sorted(home['videos'], key=lambda v: v['date'], reverse=True):
     url = f'https://www.youtube.com/shorts/{v["id"]}' if v.get('short') else f'https://www.youtube.com/watch?v={v["id"]}'
-    video_cards += card(title=v['title'], url=url, image=f'https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg',
-                        alt=f'YouTube thumbnail: {v["title"]}',
-                        meta=f'<time datetime="{e(v["date"])}">{nice_date(v["date"])}</time> · Mr Cloud Architect on YouTube',
-                        body=v['body'], cta='Watch on YouTube', badge=v['kind'],
-                        topic=topics(v['title'], v['body'], extra=v.get('topics', '')), fallback_kicker='YouTube')
+    c = card(title=v['title'], url=url, image=f'https://i.ytimg.com/vi/{v["id"]}/hqdefault.jpg',
+             alt=f'YouTube thumbnail: {v["title"]}',
+             meta=f'<time datetime="{e(v["date"])}">{nice_date(v["date"])}</time><span>Mr Cloud Architect on YouTube</span>',
+             body=v['body'], cta='Watch on YouTube', badge=v['kind'],
+             topic=topics(v['title'], v['body'], extra=v.get('topics', '')), fallback_kicker='YouTube')
+    if v.get('short'): short_cards += c
+    else: long_cards += c
+
+def vpanel(pid, label, cards, shown):
+    return (f'<div class="vpanel" id="vp-{pid}" role="tabpanel" aria-labelledby="vt-{pid}"{"" if shown else " hidden"}>'
+            f'<h3 class="vpanel-h">{label}</h3><div class="hc-grid" data-limit="6">{cards}</div>'
+            f'<button type="button" class="show-more" hidden>Show all</button>'
+            f'<p class="empty" hidden>Nothing here matches that filter.</p></div>')
+video_cards = ''
+video_panels = (f'<div class="vtabs" role="tablist" aria-label="Video type">'
+                f'<button type="button" role="tab" id="vt-long" aria-controls="vp-long" aria-selected="true">Long videos</button>'
+                f'<button type="button" role="tab" id="vt-shorts" aria-controls="vp-shorts" aria-selected="false" tabindex="-1">Shorts</button></div>'
+                + vpanel('long', 'Long videos', long_cards, True) + vpanel('shorts', 'Shorts', short_cards, False))
 
 # Projects
 project_cards = ''.join(card(title=p['title'], url=p['url'], image=p['image'], alt=p['imageAlt'],
@@ -208,7 +221,7 @@ code = sorted(code, key=lambda r: r['date'], reverse=True)
 code = sorted(code, key=lambda r: 'Merged' not in r['role'])
 for g in home['gitlab']:
     code_cards += card(title=g['title'], url=g['url'], image=None, alt='',
-                       meta=f'<time datetime="{g["date"]}">{nice_date(g["date"])}</time> · {e(g["repo"])}', body=g['body'],
+                       meta=f'<time datetime="{g["date"]}">{nice_date(g["date"])}</time><span>{e(g["repo"])}</span>', body=g['body'],
                        cta='View the merge request', badge=g['status'], topic='devsecops', fallback_kicker='GitLab merge request')
 for r in code:
     link = r['links'][0][0]
@@ -221,7 +234,7 @@ for r in code:
         status = 'Issue'
     repo = f'{m.group(1)}/{m.group(2)}' if m else r.get('host', '')
     code_cards += card(title=r['title'], url=link, image=image, alt=f'GitHub preview of {repo} #{m.group(4) if m else ""}',
-                       meta=f'<time datetime="{e(r["date"])}">{nice_date(r["date"])}</time> · {e(repo)}',
+                       meta=f'<time datetime="{e(r["date"])}">{nice_date(r["date"])}</time><span>{e(repo)}</span>',
                        body=r.get('intro') or re.sub(r'<[^>]+>', '', r.get('body', '')), cta='View on GitHub', badge=status,
                        topic=topics(r['title'], r.get('body', ''), extra='devsecops'), fallback_kicker='Open source')
 
@@ -278,13 +291,13 @@ insta = next(s for s in home['social'] if s['icon'] == 'instagram')
 yt = next(s for s in home['social'] if s['icon'] == 'youtube')
 
 
-def section(sid, eyebrow, title, intro, cards, more=None, limit=6, alt=False, extra=''):
+def section(sid, eyebrow, title, intro, cards, more=None, limit=6, alt=False, extra='', panels=''):
     more_html = f'<p class="sec-more"><a href="{e(more[0])}">{e(more[1])} <span aria-hidden="true">↗</span></a></p>' if more else ''
     return (f'<section id="{sid}" class="sec{" alt" if alt else ""}" aria-labelledby="h-{sid}"><div class="wrap">'
-            f'<p class="eyebrow">{eyebrow}</p><h2 id="h-{sid}">{title}</h2><p class="sec-intro">{intro}</p>{extra}'
-            f'<div class="hc-grid" data-limit="{limit}">{cards}</div>'
+            f'<h2 id="h-{sid}">{title}</h2><p class="sec-intro">{intro}</p>{extra}'
+            + (panels or (f'<div class="hc-grid" data-limit="{limit}">{cards}</div>'
             f'<button type="button" class="show-more" hidden>Show all</button>'
-            f'<p class="empty" hidden>Nothing here matches that filter.</p>{more_html}</div></section>')
+            f'<p class="empty" hidden>Nothing here matches that filter.</p>')) + f'{more_html}</div></section>')
 
 
 body_sections = ''.join([
@@ -296,7 +309,7 @@ body_sections = ''.join([
             talk_cards, more=('/community/#speaker', 'Full speaking archive with sources'), limit=6, alt=True),
     section('videos', 'LEARN WITH ME', 'Videos and tutorials',
             f'Free AWS tutorials and talk recordings on <a href="{e(yt["url"])}">Mr Cloud Architect ({e(yt["handle"])})</a>, plus reels and carousels on <a href="{e(insta["url"])}">Instagram ({e(insta["handle"])})</a>.',
-            video_cards, limit=6, extra=f'<div class="pills" aria-label="YouTube playlists"><span>Playlists:</span>{playlists}</div>'),
+            video_cards, limit=6, panels=video_panels, extra=f'<div class="pills" aria-label="YouTube playlists"><span>Playlists:</span>{playlists}</div>'),
     section('open-source', 'BUILD IN PUBLIC', 'Open source and projects',
             f'Reference projects with their architecture decisions, plus {counts["merged"]} merged contributions to Strands Agents and GitLab. Open pull requests are labelled as open.',
             project_cards + code_cards, more=('https://github.com/pulls?q=is%3Apr+is%3Apublic+author%3Aschinchli', 'All public pull requests on GitHub'), limit=6, alt=True),
@@ -459,6 +472,7 @@ html = f'''<!doctype html>
 <meta name="twitter:image:alt" content="Shashank Chinchli, Senior Solutions Architect at GitLab, ex-AWS">
 <script type="application/ld+json">{ld_json}</script>
 <link rel="stylesheet" href="/css/home.css?v={asset_version('css/home.css')}">
+<link rel="stylesheet" href="/css/hallmark.css?v={asset_version('css/hallmark.css')}">
 <script>{INLINE_JS}</script>
 <noscript><style>{NOSCRIPT_CSS}</style></noscript>
 </head>
@@ -469,10 +483,10 @@ html = f'''<!doctype html>
 <main id="main">
 <section id="about" class="hero" aria-labelledby="h-name">{cert_wall}<div class="wrap hero-in">
 <div class="hero-copy">
-<p class="eyebrow">SENIOR SOLUTIONS ARCHITECT · AWS CLOUD &amp; AI · BENGALURU, INDIA</p>
 <h1 id="h-name">Shashank Chinchli</h1>
 <p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">13x AWS Certified</a></p>
 <p class="role">Senior Solutions Architect, <strong>GitLab</strong></p>
+<p class="where">Bengaluru, India</p>
 <p class="lede">I help enterprise teams turn AWS cloud, security and generative AI requirements into architecture decisions, technical demos and delivery plans. 14+ years across cloud architecture, DevSecOps, agentic AI and enterprise go-to-market, with previous roles at AWS and KPMG India.</p>
 <ul class="highlights" aria-label="Highlights">{highlights}</ul>
 <div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a><a class="btn ghost" href="{e(insta["url"])}">Follow on Instagram</a></div>
@@ -488,17 +502,17 @@ html = f'''<!doctype html>
 <div class="chips" role="group" aria-label="Filter by topic">{chips}</div><p id="filter-status" class="filter-status" role="status" aria-live="polite"></p></div>
 </div></section>
 
-<section id="expertise" class="sec" aria-labelledby="h-expertise"><div class="wrap"><p class="eyebrow">EXPERTISE</p><h2 id="h-expertise">Senior Solutions Architect for AWS cloud, security and AI</h2><p class="sec-intro">I translate customer requirements into architecture options, explain security and delivery trade-offs, and make designs concrete through demos and workshops for teams across India and ASEAN.</p><div class="xp-grid">{expertise}</div></div></section>
+<section id="expertise" class="sec" aria-labelledby="h-expertise"><div class="wrap"><h2 id="h-expertise">Senior Solutions Architect for AWS cloud, security and AI</h2><p class="sec-intro">I translate customer requirements into architecture options, explain security and delivery trade-offs, and make designs concrete through demos and workshops for teams across India and ASEAN.</p><div class="xp-grid">{expertise}</div></div></section>
 
-<section id="experience" class="sec alt" aria-labelledby="h-experience"><div class="wrap"><p class="eyebrow">EXPERIENCE</p><h2 id="h-experience">Where I have worked</h2><ol class="timeline">{timeline}</ol><p class="edu">{e(home["education"])}</p><p class="sec-more"><a href="/portfolio/#experience">Detailed experience and case studies <span aria-hidden="true">↗</span></a></p></div></section>
+<section id="experience" class="sec alt" aria-labelledby="h-experience"><div class="wrap"><h2 id="h-experience">Where I have worked</h2><ol class="timeline">{timeline}</ol><p class="edu">{e(home["education"])}</p><p class="sec-more"><a href="/portfolio/#experience">Detailed experience and case studies <span aria-hidden="true">↗</span></a></p></div></section>
 
 {body_sections}
 
-<section id="credentials" class="sec alt" aria-labelledby="h-credentials"><div class="wrap"><p class="eyebrow">CREDENTIALS</p><h2 id="h-credentials">Certifications and recognition</h2><p class="sec-intro">AWS Golden Jacket holder, with Google Cloud and security credentials. Each badge shows its issue date and current validity on <a href="https://www.credly.com/users/shashank-chinchli">Credly</a>.</p><div class="cred-grid">{creds}</div></div></section>
+<section id="credentials" class="sec alt" aria-labelledby="h-credentials"><div class="wrap"><h2 id="h-credentials">Certifications and recognition</h2><p class="sec-intro">AWS Golden Jacket holder, with Google Cloud and security credentials. Each badge shows its issue date and current validity on <a href="https://www.credly.com/users/shashank-chinchli">Credly</a>.</p><div class="cred-grid">{creds}</div></div></section>
 
-<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><p class="eyebrow">LET’S CONNECT</p><h2 id="h-contact">Discuss an architecture, a workshop or a talk</h2><p class="sec-intro">Message me on LinkedIn for professional enquiries, or book a mentoring session for career and design guidance.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div><div class="socials">{social_links}</div></div></section>
+<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><h2 id="h-contact">Discuss an architecture, a workshop or a talk</h2><p class="sec-intro">Message me on LinkedIn for professional enquiries, or book a mentoring session for career and design guidance.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div><div class="socials">{social_links}</div></div></section>
 </main>
-<footer class="foot"><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli · Views are my own and not of my employer · Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/aws-community/">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
+<footer class="foot"><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli. Views are my own and not of my employer. Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/aws-community/">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
 <script src="/js/home.js?v={asset_version('js/home.js')}" defer></script>
 </body>
 </html>

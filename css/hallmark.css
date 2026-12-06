@@ -1,0 +1,138 @@
+/* Hallmark · shape: kept · genre: editorial · theme: brand · redesign: restyle
+ * paper: oklch(0.15 0.01 350) · accent: oklch(0.80 0.08 55) · display: Manrope · body: Manrope · hero: kept · nav: kept · footer: kept · signature: kept
+ * axes: warm-noir/Manrope/peach · posture: kept · contrast: pass · fold: pass · v2.0.0 */
+/* Hallmark · pre-emit critique: P4 H4 E4 S4 R4 V4 · weakest: E, legacy sheets keep their own colour literals and off-scale spacing; this layer is the single source for tokens, states and the slop tells */
+/* waive 48 · legacy home/site/architect/content/community/landing sheets still hold colour literals; they are overridden here, not rewritten, so the cascade stays reviewable */
+
+/* One token set for every page. It loads last and re-points each legacy variable. */
+:root {
+  color-scheme: dark;
+  --hm-paper: #0f0a0e;
+  --hm-paper-2: #160d14;
+  --hm-raised: #1b1119;
+  --hm-raised-2: #22151f;
+  --hm-line: #3a2733;
+  --hm-ink: #f8f0ea;
+  --hm-ink-2: #d6c6be;
+  --hm-ink-3: #b3a29a;
+  --hm-accent: #efb38d;
+  --hm-accent-hi: #f8cdb0;
+  --hm-on-accent: #1b0d0f;
+  --hm-wash: #2a0f1e;
+  --hm-award: #f2b33d;
+  --hm-on-award: #2a1a04;
+  --hm-radius: 12px;
+  --hm-radius-ctl: 10px;
+  --hm-shadow: 0 24px 48px -28px #000;
+
+  --bg: var(--hm-paper);
+  --alt-a: var(--hm-paper-2);
+  --alt-b: var(--hm-paper-2);
+  --bg2: var(--hm-paper-2);
+  --surface: var(--hm-raised);
+  --surface2: var(--hm-raised-2);
+  --line: var(--hm-line);
+  --text: var(--hm-ink);
+  --muted: var(--hm-ink-2);
+  --soft: var(--hm-ink-3);
+  --accent: var(--hm-accent);
+  --accent-h: var(--hm-accent-hi);
+  --on-accent: var(--hm-on-accent);
+  --gold: var(--hm-accent);
+  --gold-h: var(--hm-accent-hi);
+  --btn-grad: none;
+  --r: var(--hm-radius);
+  --shadow: var(--hm-shadow);
+  --shadow-sm: none;
+  --bs-body-bg: var(--hm-paper);
+  --bs-body-color: var(--hm-ink);
+  --bs-heading-color: var(--hm-ink);
+  --bs-emphasis-color: var(--hm-ink);
+  --bs-border-color: var(--hm-line);
+}
+
+html, body { overflow-x: clip; }
+body { background: var(--hm-paper); color: var(--hm-ink); font-family: var(--font, Manrope, system-ui, sans-serif); }
+::selection { background: color-mix(in srgb, var(--hm-accent) 30%, transparent); color: var(--hm-ink); }
+
+/* Type: one weight and one colour per heading, balanced, never pure white. */
+h1, h2, h3 { color: var(--hm-ink); font-weight: 700; letter-spacing: -.025em; text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+h1 span, .hero h1 span, .timeline h3 span { color: inherit; }
+.role-line, .hero .role-line { color: var(--hm-ink-2); }
+
+/* Labels: body face, one step smaller, sentence case, untracked. */
+.eyebrow, .profile-label, .aws-label, .section-label, .identity, .tl-when, .hc-badge,
+.contribution-table th, .index, .card-index, .hero-credentials {
+  text-transform: none; letter-spacing: 0; font-family: inherit; font-size: .875rem; font-weight: 600; color: var(--hm-ink-3);
+}
+.eyebrow, .aws-label, .section-label { color: var(--hm-accent); }
+.hc-badge { padding: 2px 10px; border-radius: 999px; border: 1px solid var(--hm-line); color: var(--hm-accent); }
+.where { margin: -.25rem 0 1rem; color: var(--hm-ink-2); font-size: 1rem; }
+
+/* Surfaces: solid, stepped by lightness, hairline edges. No blur, no glow, no stripes. */
+.topbar, .site-nav, .content-nav, .community-nav { background: var(--hm-paper); backdrop-filter: none; -webkit-backdrop-filter: none; border-bottom: 1px solid var(--hm-line); }
+.hero { background: radial-gradient(60rem 26rem at 88% -25%, color-mix(in srgb, var(--hm-wash) 85%, transparent), transparent 70%), var(--hm-paper-2); border-bottom: 1px solid var(--hm-line); color: var(--hm-ink); }
+.hero::before, .hero::after { display: none; }
+.block.alt, .sec.alt, .finder, .contact, .public-work { background: var(--hm-paper-2); }
+.card, .widget, .project-card, .xp, .cred, .jump, .hc, .contribution-card, .proof-metrics > a {
+  background: var(--hm-raised); border: 1px solid var(--hm-line); border-radius: var(--hm-radius); box-shadow: none;
+}
+.card::before { display: none; }
+.card:hover, .project-card:hover, .hc:hover, .jump:hover, .contribution-card:hover { border-color: var(--hm-accent); box-shadow: none; }
+a.card:hover, .hc:hover { transform: none; }
+.panel { background: var(--hm-raised-2); border: 1px solid var(--hm-line); box-shadow: none; color: var(--hm-ink); }
+.panel h2 { color: var(--hm-ink); }
+.panel p, .panel li { color: var(--hm-ink-2); }
+.profile-frame, .portrait, .portrait img { box-shadow: none; }
+.thumb { box-shadow: none; }
+.thumb:hover img { transform: none; }
+.pov, .article-callout, .context { border-left: 1px solid var(--hm-line); border: 1px solid var(--hm-line); border-radius: var(--hm-radius); }
+#experience .entries > .entry:first-child { background: color-mix(in srgb, var(--hm-accent) 8%, transparent); box-shadow: none; border-radius: var(--hm-radius); }
+.contact { border-top: 1px solid var(--hm-line); }
+
+/* Buttons: one primary, solid; one ghost. */
+.btn, .btn-primary, .btn-gold { background-image: none; border-radius: var(--hm-radius-ctl); font-weight: 700; box-shadow: none; filter: none; transition: background-color .15s, border-color .15s, color .15s; }
+.btn, .btn-primary, .btn-gold { --bs-btn-bg: var(--hm-accent); --bs-btn-color: var(--hm-on-accent); --bs-btn-border-color: transparent; --bs-btn-hover-bg: var(--hm-accent-hi); --bs-btn-hover-color: var(--hm-on-accent); --bs-btn-hover-border-color: transparent; --bs-btn-active-bg: var(--hm-accent); --bs-btn-active-color: var(--hm-on-accent); background-color: var(--hm-accent); color: var(--hm-on-accent); }
+.btn:hover, .btn-primary:hover, .btn-gold:hover { background-color: var(--hm-accent-hi); color: var(--hm-on-accent); filter: none; }
+.btn:active, .btn-primary:active, .btn-gold:active { background-color: color-mix(in srgb, var(--hm-accent) 82%, var(--hm-paper)); transform: translateY(1px); }
+.btn.ghost, .btn-ghost-light, .btn-outline-secondary { background: transparent; background-color: transparent; color: var(--hm-ink); border: 1px solid var(--hm-line); --bs-btn-bg: transparent; --bs-btn-color: var(--hm-ink); --bs-btn-border-color: var(--hm-line); --bs-btn-hover-bg: transparent; --bs-btn-hover-color: var(--hm-accent-hi); --bs-btn-hover-border-color: var(--hm-accent); }
+.btn.ghost:hover, .btn-ghost-light:hover, .btn-outline-secondary:hover { border-color: var(--hm-accent); color: var(--hm-accent-hi); background-color: transparent; }
+.btn.ghost:active, .btn-ghost-light:active, .btn-outline-secondary:active { background-color: color-mix(in srgb, var(--hm-accent) 10%, transparent); }
+.btn:disabled, .btn[disabled], .btn.disabled, button:disabled, input:disabled { opacity: .5; cursor: not-allowed; transform: none; }
+.chip, .show-more, .pill, .soc { transition: background-color .15s, border-color .15s, color .15s; }
+.chip[aria-pressed="true"], .chip.is-on { background: var(--hm-accent); background-image: none; color: var(--hm-on-accent); border-color: var(--hm-accent); }
+.chip:active, .show-more:active, .pill:active, .soc:active { transform: translateY(1px); }
+a:active { color: var(--hm-accent); }
+
+/* The one award colour: solid, no glow, no status dot. */
+.gj-badge { background: var(--hm-award); background-image: none; color: var(--hm-on-award); box-shadow: none; letter-spacing: 0; }
+.gj-badge::before { display: none; }
+.gj-certs { color: var(--hm-accent-hi); border-bottom: 1px solid var(--hm-line); }
+.gj-certs:hover { color: var(--hm-ink); }
+
+/* Progress and back-to-top: solid; the top button is visible without scripting. */
+#progress { background: var(--hm-accent); }
+.to-top { background: var(--hm-accent); background-image: none; box-shadow: none; opacity: 1; transform: none; pointer-events: auto; }
+.js .to-top:not(.show) { opacity: 0; transform: translateY(10px); pointer-events: none; }
+.to-top .arrow { border-color: var(--hm-on-accent); animation: none; }
+
+/* Video tabs: long videos first. Without scripting both lists show under their own heading. */
+.vtabs { display: none; gap: 8px; margin: 0 0 20px; border-bottom: 1px solid var(--hm-line); }
+.js .vtabs { display: flex; }
+.js .vpanel-h { display: none; }
+.vpanel-h { margin: 24px 0 12px; font-size: 1.25rem; }
+.vtabs [role="tab"] { font: inherit; font-weight: 600; padding: 10px 16px; margin-bottom: -1px; background: transparent; color: var(--hm-ink-2); border: 0; border-bottom: 2px solid transparent; cursor: pointer; transition: color .15s, border-color .15s; }
+.vtabs [role="tab"]:hover { color: var(--hm-ink); }
+.vtabs [role="tab"][aria-selected="true"] { color: var(--hm-ink); border-bottom-color: var(--hm-accent); }
+.vtabs [role="tab"]:active { color: var(--hm-accent); }
+
+/* Focus is instant and visible on every surface. */
+:focus-visible { outline: 2px solid var(--hm-accent-hi); outline-offset: 3px; border-radius: 4px; transition: none; }
+.btn:focus-visible { outline-offset: 3px; }
+
+/* Figures line up. */
+.stat strong, .stat span, .jump strong, .filter-status, .year-count, .archive-count, .contribution-table, .contribution-table th, .proof-metrics strong, .status, .byline { font-variant-numeric: tabular-nums; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}

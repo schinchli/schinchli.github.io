@@ -13,6 +13,25 @@
     if (img.complete && img.naturalWidth === 0 && img.currentSrc) swap();
   });
 
+  // Video tabs: long videos first, Shorts second.
+  const vtabs = [...document.querySelectorAll('.vtabs [role=tab]')];
+  const selectTab = (tab, focus) => {
+    vtabs.forEach((t) => {
+      const on = t === tab;
+      t.setAttribute('aria-selected', String(on));
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  };
+  vtabs.forEach((tab, i) => {
+    tab.addEventListener('click', () => selectTab(tab));
+    tab.addEventListener('keydown', (ev) => {
+      const step = { ArrowRight: 1, ArrowLeft: -1 }[ev.key];
+      if (step) { ev.preventDefault(); selectTab(vtabs[(i + step + vtabs.length) % vtabs.length], true); }
+    });
+  });
+
   const grids = [...document.querySelectorAll('.hc-grid')];
   const expanded = new WeakSet();
 
