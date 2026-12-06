@@ -120,7 +120,19 @@ test('static files and internal links resolve', async ({ page, request }) => {
 test('hero shows the Golden Jacket persona, AWS badges and no résumé', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('.gj-badge')).toHaveText('AWS Golden Jacket holder');
-  await expect(page.locator('.cert-wall img')).toHaveCount(13);
+  await expect(page.locator('.cert-wall')).toHaveCount(0);
+  await expect(page.locator('#follow a[rel~="me"]')).toHaveCount(8);
+  await expect(page.locator('.topnav-follow')).toHaveAttribute('href', '#follow');
   await expect(page.locator('a[href*="resume"]')).toHaveCount(0);
   await expect(page.locator('footer')).toContainText('Views are my own and not of my employer');
+});
+
+test('videos: long videos first, Shorts in their own tab', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('#vt-long')).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('#vp-long .hc')).not.toHaveCount(0);
+  await expect(page.locator('#vp-shorts')).toBeHidden();
+  await page.locator('#vt-shorts').click();
+  await expect(page.locator('#vp-shorts')).toBeVisible();
+  await expect(page.locator('#vp-long')).toBeHidden();
 });
