@@ -486,7 +486,7 @@ html = f'''<!doctype html>
 <div class="hero-copy">
 <h1 id="h-name">Shashank Chinchli</h1>
 <p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">13x AWS Certified</a></p>
-<p class="role">Senior Solutions Architect, <strong>GitLab</strong></p>
+<p class="role"><strong>Senior Solutions Architect</strong> at GitLab, ex-AWS</p>
 <p class="where">Bengaluru, India</p>
 <p class="lede">I help enterprise teams turn AWS cloud, security and generative AI requirements into architecture decisions, technical demos and delivery plans. 14+ years across cloud architecture, DevSecOps, agentic AI and enterprise go-to-market, with previous roles at AWS and KPMG India.</p>
 <ul class="highlights" aria-label="Highlights">{highlights}</ul>
@@ -497,12 +497,19 @@ html = f'''<!doctype html>
 
 <section class="finder" aria-labelledby="h-finder"><div class="wrap">
 <h2 id="h-finder" class="finder-h">What would you like to see?</h2>
+<div class="views" role="group" aria-label="Show the page for"><span class="views-l">Show me</span>
+<button type="button" class="view is-on" data-view="all" aria-pressed="true">Everything</button>
+<button type="button" class="view" data-view="expertise experience credentials talks open-source contact" aria-pressed="false">Architecture and experience</button>
+<button type="button" class="view" data-view="videos articles talks community" aria-pressed="false">Learning AWS and AI</button>
+<button type="button" class="view" data-view="open-source articles expertise" aria-pressed="false">Code and projects</button>
+<button type="button" class="view" data-view="community talks videos contact" aria-pressed="false">Community and events</button></div>
 <div class="jumps">{jump_html}</div>
 <div class="filters" role="search"><label class="sr-only" for="q">Search all contributions</label><input id="q" type="search" placeholder="Search articles, talks, videos and code (e.g. Bedrock, security, Indore)" autocomplete="off">
 <div class="chips" role="group" aria-label="Filter by topic">{chips}</div><p id="filter-status" class="filter-status" role="status" aria-live="polite"></p></div>
 </div></section>
 
-<section id="expertise" class="sec" aria-labelledby="h-expertise"><div class="wrap"><h2 id="h-expertise">Senior Solutions Architect for AWS cloud, security and AI</h2><p class="sec-intro">I translate customer requirements into architecture options, explain security and delivery trade-offs, and make designs concrete through demos and workshops for teams across India and ASEAN.</p><div class="xp-grid">{expertise}</div></div></section>
+<section id="expertise" class="sec" aria-labelledby="h-expertise"><div class="wrap"><h2 id="h-expertise">Senior Solutions Architect for AWS cloud, security and AI</h2><p class="sec-intro">I translate customer requirements into architecture options, explain security and delivery trade-offs, and make designs concrete through demos and workshops for teams across India and ASEAN.</p><div class="xp-grid">{expertise}</div>
+<ol class="approach" aria-label="How I work with customers"><li><strong>Understand</strong><span>Requirements, constraints and who owns operations.</span></li><li><strong>Compare</strong><span>Architecture options with security, cost and delivery trade-offs.</span></li><li><strong>Prove</strong><span>A demo or workshop that makes the design concrete.</span></li><li><strong>Hand over</strong><span>A delivery plan the team can run.</span></li></ol></div></section>
 
 <section id="experience" class="sec alt" aria-labelledby="h-experience"><div class="wrap"><h2 id="h-experience">Where I have worked</h2><ol class="timeline">{timeline}</ol><p class="edu">{e(home["education"])}</p><p class="sec-more"><a href="/portfolio/#experience">Detailed experience and case studies <span aria-hidden="true">↗</span></a></p></div></section>
 

@@ -144,3 +144,20 @@ a:active { color: var(--hm-accent); }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
 }
+
+/* Views: a visitor picks what to see. Without scripting the full page shows. */
+.views { display: none; flex-wrap: wrap; align-items: center; gap: 8px; margin: 0 0 20px; }
+.js .views { display: flex; }
+.js #main { display: flex; flex-direction: column; }
+.views-l { color: var(--hm-ink-2); font-weight: 600; margin-right: 4px; }
+.view { font: inherit; font-weight: 600; padding: 8px 16px; background: transparent; color: var(--hm-ink-2); border: 1px solid var(--hm-line); border-radius: 999px; cursor: pointer; transition: background-color .15s, border-color .15s, color .15s; }
+.view:hover { border-color: var(--hm-accent); color: var(--hm-ink); }
+.view.is-on { background: var(--hm-accent); border-color: var(--hm-accent); color: var(--hm-on-accent); }
+.view:active { transform: translateY(1px); }
+.js #main > .hero { order: -2; } .js #main > .finder { order: -1; }
+
+/* How I work: four steps, one line each. */
+.approach { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; margin: 32px 0 0; padding: 0; counter-reset: step; }
+.approach li { counter-increment: step; display: flex; flex-direction: column; gap: 4px; padding: 16px; border: 1px solid var(--hm-line); border-radius: var(--hm-radius); background: var(--hm-raised); color: var(--hm-ink-2); }
+.approach li::before { content: counter(step); color: var(--hm-accent); font-weight: 700; font-variant-numeric: tabular-nums; }
+.approach strong { color: var(--hm-ink); font-size: 1.125rem; }

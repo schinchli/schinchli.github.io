@@ -65,6 +65,35 @@
     });
   });
 
+  // Views: show only the sections a visitor cares about, in a fitting order. Shareable as ?view=.
+  const main = document.getElementById('main');
+  const views = [...document.querySelectorAll('.view')];
+  const secs = [...main.querySelectorAll(':scope > section.sec')];
+  const setView = (btn, push) => {
+    const ids = btn.dataset.view === 'all' ? null : btn.dataset.view.split(' ');
+    secs.forEach((sec) => {
+      const at = ids ? ids.indexOf(sec.id) : -1;
+      sec.hidden = Boolean(ids) && at < 0;
+      sec.style.order = ids && at >= 0 ? at : '';
+    });
+    views.forEach((v) => { v.classList.toggle('is-on', v === btn); v.setAttribute('aria-pressed', String(v === btn)); });
+    if (push) {
+      const u = new URL(location.href);
+      if (ids) u.searchParams.set('view', views.indexOf(btn)); else u.searchParams.delete('view');
+      history.replaceState(null, '', u);
+    }
+  };
+  const showAll = () => setView(views[0], true);
+  views.forEach((v) => v.addEventListener('click', () => setView(v, true)));
+  const start = views[Number(new URLSearchParams(location.search).get('view'))];
+  if (start) setView(start, false);
+  // A jump link or a search must never land on a hidden section.
+  document.addEventListener('click', (ev) => {
+    const a = ev.target.closest('a[href^="#"]');
+    const t = a && document.getElementById(a.getAttribute('href').slice(1));
+    if (t && t.closest('section[hidden]')) showAll();
+  });
+
   const input = document.getElementById('q');
   const chips = [...document.querySelectorAll('.chip')];
   const status = document.getElementById('filter-status');
@@ -73,6 +102,7 @@
   const run = () => {
     const words = (input ? input.value : '').toLowerCase().trim().split(/\s+/).filter(Boolean);
     const filtering = Boolean(topic || words.length);
+    if (filtering) showAll();
     let shown = 0;
     document.querySelectorAll('.hc').forEach((card) => {
       const topics = (card.dataset.topics || '').split(' ');

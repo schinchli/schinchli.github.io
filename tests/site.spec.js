@@ -136,3 +136,12 @@ test('videos: long videos first, Shorts in their own tab', async ({ page }) => {
   await expect(page.locator('#vp-shorts')).toBeVisible();
   await expect(page.locator('#vp-long')).toBeHidden();
 });
+
+test('views: a visitor can narrow the page and a search restores it', async ({ page }) => {
+  await page.goto('/');
+  await page.getByRole('button', { name: 'Learning AWS and AI' }).click();
+  await expect(page.locator('#expertise')).toBeHidden();
+  await expect(page.locator('#videos')).toBeVisible();
+  await page.fill('#q', 'bedrock');
+  await expect(page.locator('#expertise')).toBeVisible();
+});
