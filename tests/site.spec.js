@@ -136,3 +136,11 @@ test('videos: long videos first, Shorts in their own tab', async ({ page }) => {
   await expect(page.locator('#vp-shorts')).toBeVisible();
   await expect(page.locator('#vp-long')).toBeHidden();
 });
+
+test('unlisted AWS contribution log shows banners and hours and stays out of search', async ({ page }) => {
+  await page.goto('/aws-contribution-log/');
+  await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
+  await expect(page.locator('.log-gallery img')).toHaveCount(9);
+  await expect(page.locator('.log-row').first()).toBeVisible();
+  await expect(page.locator('footer')).toContainText('Views are my own and not of my employer');
+});

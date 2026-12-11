@@ -30,8 +30,8 @@
   ],
   "education": "BTech, Information Technology, Gujarat University · Lean Six Sigma Green Belt",
   "credentials": [
-    {"title": "AWS Professional & Specialty", "body": "Generative AI Developer Pro, DevOps Engineer Pro, Security, Advanced Networking, Machine Learning, Database"},
-    {"title": "AWS Associate & Foundational", "body": "Developer, SysOps Administrator, Data Engineer, Machine Learning Engineer, AI Practitioner, Cloud Practitioner"},
+    {"title": "AWS Professional & Specialty", "body": "Solutions Architect Pro, DevOps Engineer Pro, Security, Advanced Networking, Machine Learning, Database"},
+    {"title": "AWS Associate & Foundational", "body": "Solutions Architect, Developer, SysOps Administrator, Data Engineer, Machine Learning Engineer, AI Practitioner, Cloud Practitioner"},
     {"title": "Recognition & community", "body": "AWS Golden Jacket holder, AWS Community Builder (AI), AWS User Group Indore Co-lead, AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"},
     {"title": "Other credentials", "body": "Google Cloud Generative AI Leader and Cloud Digital Leader, CCSP, CCSK v4, Microsoft Certified Trainer alumni"}
   ],

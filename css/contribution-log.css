@@ -1,0 +1,27 @@
+/* Unlisted AWS contribution log: banner thumbnails and documented session hours. */
+.contribution-log .content-hero h1{margin-bottom:.4rem}
+.log-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin:1.4rem 0 1rem}
+.log-stats div{background:var(--hm-raised);border:1px solid var(--hm-line);border-radius:var(--hm-radius);padding:14px 16px}
+.log-stats dt{font-size:.8rem;font-weight:600;color:var(--hm-ink-3);text-transform:uppercase;letter-spacing:.06em}
+.log-stats dd{margin:.2rem 0;font-size:2rem;font-weight:700;color:var(--hm-ink)}
+.log-stats span{font-size:.85rem;color:var(--hm-ink-2)}
+.log-note{color:var(--hm-ink-2);max-width:70ch;font-size:.92rem}
+.log-banners,.log-year{margin:2.2rem 0}
+.log-banners h2,.log-year h2{font-size:1.35rem;color:var(--hm-ink);margin-bottom:1rem}
+.log-year h2 span{font-size:.9rem;font-weight:500;color:var(--hm-ink-3);margin-left:.5rem}
+.log-gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.log-gallery figure{margin:0}
+.log-gallery img{width:100%;height:auto;aspect-ratio:1600/840;object-fit:cover;border-radius:var(--hm-radius-ctl);border:1px solid var(--hm-line)}
+.log-gallery figcaption{font-size:.85rem;color:var(--hm-ink-2);margin-top:.35rem}
+.log-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.log-row{display:grid;grid-template-columns:160px 1fr auto;gap:16px;align-items:center;background:var(--hm-raised);border:1px solid var(--hm-line);border-radius:var(--hm-radius);padding:10px 16px 10px 10px}
+.log-thumb img,.log-thumb-empty{display:block;width:160px;height:90px;object-fit:cover;border-radius:8px}
+.log-thumb-empty{display:grid;place-items:center;background:var(--hm-raised-2);color:var(--hm-ink-3);font-size:.8rem}
+.log-main h3{font-size:1rem;margin:0 0 .25rem;line-height:1.35}
+.log-main h3 a{color:var(--hm-ink);text-decoration:none}
+.log-main h3 a:hover{text-decoration:underline}
+.log-meta{margin:0;font-size:.85rem;color:var(--hm-ink-2)}
+.log-status{display:inline-block;margin-left:.3rem;padding:1px 8px;border-radius:99px;border:1px solid var(--hm-accent);color:var(--hm-accent);font-size:.75rem}
+.log-hours{margin:0;font-weight:700;font-size:1.05rem;color:var(--hm-award);white-space:nowrap}
+.log-hours-none{font-weight:500;font-size:.85rem;color:var(--hm-ink-3)}
+@media (max-width:640px){.log-row{grid-template-columns:96px 1fr;padding:8px}.log-thumb img,.log-thumb-empty{width:96px;height:54px}.log-hours{grid-column:2}}

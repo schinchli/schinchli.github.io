@@ -482,7 +482,7 @@ html = f'''<!doctype html>
 <header class="topbar"><div class="wrap topbar-in"><a class="brand" href="/"><span class="mark" aria-hidden="true">SC</span>Shashank Chinchli</a>
 <nav class="topnav" aria-label="Primary">{nav_links}<a href="/blog/">Blog</a><a class="topnav-follow" href="#follow">Follow</a></nav></div></header>
 <main id="main">
-<section id="about" class="hero" aria-labelledby="h-name"><div class="wrap hero-in">
+<section id="about" class="hero" aria-labelledby="h-name">{cert_wall}<div class="wrap hero-in">
 <div class="hero-copy">
 <h1 id="h-name">Shashank Chinchli</h1>
 <p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">13x AWS Certified</a></p>
