@@ -25,3 +25,6 @@
 .log-hours{margin:0;font-weight:700;font-size:1.05rem;color:var(--hm-award);white-space:nowrap}
 .log-hours-none{font-weight:500;font-size:.85rem;color:var(--hm-ink-3)}
 @media (max-width:640px){.log-row{grid-template-columns:96px 1fr;padding:8px}.log-thumb img,.log-thumb-empty{width:96px;height:54px}.log-hours{grid-column:2}}
+.log-lede{max-width:70ch;color:var(--hm-ink-2);font-size:1.05rem;margin:.2rem 0 .4rem}
+.log-thumb{display:block;flex:none}
+.log-thumb img{background:var(--hm-raised-2);object-position:center}

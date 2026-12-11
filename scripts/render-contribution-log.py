@@ -10,7 +10,7 @@ import json, re
 from source_links import link_sources
 
 ROOT = Path(__file__).resolve().parents[1]
-ROUTE = '/aws-contribution-log/'
+ROUTE = '/aws-community-builder/'
 TODAY = date.today()
 data = json.loads((ROOT / 'data/aws-contributions.json').read_text())
 records = [r for r in data['records'] if 'aws' in r['ecosystems']]
@@ -43,7 +43,7 @@ def date_label(d):
 def fmt_hours(h):
     return f'{h:g} h' if h is not None else 'Not recorded'
 
-ROLE_LABEL = {'speaking': 'Presenter', 'leadership': 'Organizer', 'code': 'Code', 'resources': 'Writing & learning'}
+ROLE_LABEL = {'speaking': 'Presenter', 'leadership': 'Organizer', 'code': 'Code contributor', 'resources': 'Author'}
 
 # One row per session: the presenter and organizer records of the same SAA-C03 week merge,
 # so their hours are counted once.
@@ -54,9 +54,33 @@ for r in records:
     row['records'].append(r)
 rows = sorted(rows.values(), key=lambda row: row['date'], reverse=True)
 
+# Covers already shown on the homepage cards (article heroes, video and pull-request previews).
+HOME_CARDS = {}
+for m in re.finditer(r'<a class="hc-media" href="([^"]+)"[^>]*><img src="([^"]+)"(?: data-fallback="([^"]+)")? alt="([^"]*)"', (ROOT / 'index.html').read_text()):
+    HOME_CARDS.setdefault(m[1], {'src': m[2], 'fallback': m[3], 'alt': m[4]})
+
+def local(url):
+    return re.sub(r'^https://schinchli\.github\.io', '', url)
+
+def cover(record):
+    urls = [local(u) for u in [record.get('titleUrl')] + [u for u, _ in record['links']] if u]
+    for u in urls:
+        if u in HOME_CARDS:
+            return HOME_CARDS[u]
+    for u in urls:
+        if (m := re.search(r'youtube\.com/watch\?v=([\w-]{11})', u)):
+            return {'src': f'https://i.ytimg.com/vi/{m[1]}/hqdefault.jpg', 'alt': 'Video thumbnail: ' + record['title']}
+        if (m := re.search(r'github\.com/([\w.-]+)/([\w.-]+)/(pull|issues)/(\d+)', u)):
+            return {'src': f'https://opengraph.githubassets.com/1/{m[1]}/{m[2]}/{m[3]}/{m[4]}', 'alt': 'GitHub preview: ' + record['title']}
+    return None
+
 def thumb(row):
     for r in row['records']:
         t = r.get('thumbnail') or (r.get('photos') or [None])[0]
+        if t:
+            return t
+    for r in row['records']:
+        t = cover(r)
         if t:
             return t
     return None
@@ -74,7 +98,7 @@ def render_row(row):
     first = row['records'][0]
     url = first.get('titleUrl') or first['links'][0][0]
     t = thumb(row)
-    media = (f'<a class="log-thumb" href="{esc(url, quote=True)}"><img src="{esc(t["src"], quote=True)}" alt="{esc(t["alt"], quote=True)}" loading="lazy" decoding="async" width="160" height="90"></a>'
+    media = (f'<a class="log-thumb" href="{esc(url, quote=True)}"><img src="{esc(t["src"], quote=True)}"{(' data-fallback="'+esc(t["fallback"],quote=True)+'"') if t.get("fallback") else ''} alt="{esc(t["alt"], quote=True)}" loading="lazy" decoding="async" width="160" height="90"></a>'
              if t else '<span class="log-thumb log-thumb-empty" aria-hidden="true">No banner</span>')
     roles = ' + '.join(dict.fromkeys(ROLE_LABEL[r['tab']] for r in row['records']))
     when = date_label(row['date']) + (' · ' + esc(row['time']) if row['time'] else '')
@@ -97,25 +121,25 @@ gallery = ''.join(
     f'<figure><a href="/img/events/{p.name}"><img src="/img/events/{p.name}" alt="SAA-C03 bootcamp banner{"" if "week" not in p.stem else ", Week " + p.stem[-1]}" loading="lazy" decoding="async" width="320" height="168"></a>'
     f'<figcaption>{"Bootcamp overview" if "week" not in p.stem else "Week " + p.stem[-1]}</figcaption></figure>' for p in banners)
 
-untimed_note = ', '.join(sorted({ROLE_LABEL[r['tab']].lower() for row in untimed for r in row['records']}))
-desc = 'Unlisted log of AWS community contributions with banner thumbnails and documented session hours.'
+desc = 'Unlisted log of AWS Community Builder contributions with banner thumbnails, covers and documented session hours.'
 html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AWS contribution log | Shashank Chinchli</title><meta name="description" content="{desc}">
+<title>AWS Community Builder contributions | Shashank Chinchli</title><meta name="description" content="{desc}">
 <meta name="robots" content="noindex, nofollow, noarchive, nosnippet, noimageindex"><meta name="googlebot" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer"><meta name="color-scheme" content="dark"><meta name="theme-color" content="#170c19">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/vendor/bootstrap.min.css"><link rel="stylesheet" href="/css/site.css"><link rel="stylesheet" href="/css/content.css"><link rel="stylesheet" href="/css/hallmark.css"><link rel="stylesheet" href="/css/contribution-log.css">
 </head><body class="content-page contribution-log"><a class="skip" href="#main">Skip to content</a>
 <nav class="content-nav" aria-label="Primary"><div class="container"><a class="content-brand" href="/">Shashank Chinchli</a><div><a href="/aws-community/">AWS contributions</a><a href="/blog/">Blog</a></div></div></nav>
-<main id="main"><header class="content-hero"><div class="container"><h1>AWS contribution log</h1>
+<main id="main"><header class="content-hero"><div class="container"><h1>AWS Community Builder contributions</h1><p class="log-lede">Talks, workshops, community organizing, open-source code and writing as an AWS Community Builder (AI) and AWS User Group Indore co-lead, with banners and session hours.</p>
 <p class="post-meta">Unlisted page: not linked from the site, kept out of search and the sitemap. Built {TODAY.strftime('%-d %b %Y')}.</p>
 <dl class="log-stats"><div><dt>Hours delivered</dt><dd>{delivered_h:g} h</dd><span>{len(delivered)} timed sessions</span></div>
 <div><dt>Hours scheduled</dt><dd>{scheduled_h:g} h</dd><span>{len(scheduled)} upcoming sessions</span></div>
 <div><dt>Contributions</dt><dd>{len(rows)}</dd><span>{len(untimed)} without documented hours</span></div></dl>
-<p class="log-note">Hours come from documented session start and end times only. Entries without a time ({untimed_note}) show “Not recorded” rather than an estimate. Presenter and organizer credits for the same SAA-C03 week are one row and count once.</p>
+<p class="log-note">Hours come from documented session start and end times only. Code, articles, videos and talks without a published time show “Not recorded” rather than an estimate. Presenter and organizer credits for the same SAA-C03 week are one row and count once.</p>
 </div></header>
 <div class="container"><section class="log-banners" aria-labelledby="h-banners"><h2 id="h-banners">SAA-C03 bootcamp banners</h2><div class="log-gallery">{gallery}</div></section>
 {log}</div></main>
+<script>document.querySelectorAll("img[data-fallback]").forEach(function(i){{i.addEventListener("error",function(){{if(i.dataset.fallback&&i.src.indexOf(i.dataset.fallback)<0)i.src=i.dataset.fallback}})}})</script>
 <footer class="content-footer"><div class="container"><p>© {TODAY.year} Shashank Chinchli · Views are my own and not of my employer</p><a href="/">Architecture portfolio</a></div></footer>
 </body></html>
 '''
