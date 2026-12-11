@@ -100,7 +100,7 @@ def render_row(row):
     t = thumb(row)
     media = (f'<a class="log-thumb" href="{esc(url, quote=True)}"><img src="{esc(t["src"], quote=True)}"{(' data-fallback="'+esc(t["fallback"],quote=True)+'"') if t.get("fallback") else ''} alt="{esc(t["alt"], quote=True)}" loading="lazy" decoding="async" width="160" height="90"></a>'
              if t else '<span class="log-thumb log-thumb-empty" aria-hidden="true">No banner</span>')
-    roles = ' + '.join(dict.fromkeys(ROLE_LABEL[r['tab']] for r in row['records']))
+    roles = ' + '.join(sorted(dict.fromkeys(ROLE_LABEL[r['tab']] for r in row['records']), key=list(ROLE_LABEL.values()).index))
     when = date_label(row['date']) + (' · ' + esc(row['time']) if row['time'] else '')
     status = '<span class="log-status">Scheduled</span>' if is_upcoming(row) else ''
     h = fmt_hours(row['hours'])
@@ -113,7 +113,7 @@ log = ''
 for y in years:
     yr = [row for row in rows if row['date'].startswith(y)]
     yh = sum(row['hours'] for row in yr if row['hours'] is not None)
-    log += (f'<section class="log-year" aria-labelledby="y{y}"><h2 id="y{y}">{y} <span>{len(yr)} contributions · {yh:g} h documented</span></h2>'
+    log += (f'<section class="log-year" aria-labelledby="y{y}"><h2 id="y{y}">{y} <span>{len(yr)} contribution{'s' if len(yr) != 1 else ''} · {yh:g} h documented</span></h2>'
             f'<ol class="log-list">{"".join(render_row(row) for row in yr)}</ol></section>')
 
 banners = sorted((ROOT / 'img/events').glob('saa-c03-*.webp'), key=lambda p: (p.stem != 'saa-c03-bootcamp-banner', p.stem))
