@@ -114,7 +114,7 @@ h2{font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.12;margin-bottom:.8rem;ma
 }
 @media (max-width:860px){
   .hero-in{grid-template-columns:1fr}
-  .portrait{justify-self:start;margin-top:8px;display:flex;align-items:center;gap:16px}
+  .portrait{order:0;justify-self:start;margin-top:8px;display:flex;align-items:center;gap:16px}
   .portrait img{max-width:112px;border-radius:20px;box-shadow:0 20px 40px -24px rgba(0,0,0,.9)}
   .portrait figcaption{margin:0;text-align:left;max-width:22ch}
   .portrait figcaption span{display:block;height:0;overflow:hidden;margin:0}
