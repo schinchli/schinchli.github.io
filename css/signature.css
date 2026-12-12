@@ -41,11 +41,10 @@ h2{font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.12;margin-bottom:.8rem;ma
 .highlights li{padding:6px 12px 6px 12px;border:1px solid var(--hair);border-radius:999px;font-size:.84rem;font-weight:600;color:var(--muted);background:rgba(255,255,255,.02)}
 .highlights li::before{display:none}
 .cta-row{gap:12px}
-.btn{padding:13px 22px;border-radius:999px;letter-spacing:.01em}
+.btn{padding:11px 19px;border-radius:999px;font-size:.93rem;letter-spacing:.01em}
 .btn.ghost{border-color:var(--hair)}
 .portrait{position:relative;justify-self:end;margin:0}
-.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:28px;opacity:.45;z-index:-1}
-.portrait img{max-width:400px;border-radius:28px;border:1px solid var(--hair);box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.portrait img{max-width:380px;border-radius:28px;border:1px solid var(--hair);box-shadow:16px 16px 0 -1px #140a12,16px 16px 0 0 rgba(230,197,143,.45),0 40px 80px -40px rgba(0,0,0,.9)}
 .portrait figcaption{margin-top:30px;font-size:.8rem;letter-spacing:.06em;color:var(--soft);text-align:center}
 .portrait figcaption span{margin:0 .35em}
 .cert-wall{opacity:.09}
@@ -116,8 +115,7 @@ h2{font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.12;margin-bottom:.8rem;ma
 @media (max-width:860px){
   .hero-in{grid-template-columns:1fr}
   .portrait{order:-1;justify-self:start;display:flex;align-items:center;gap:16px}
-  .portrait::before{display:none}
-  .portrait img{max-width:112px;border-radius:20px}
+  .portrait img{max-width:112px;border-radius:20px;box-shadow:0 20px 40px -24px rgba(0,0,0,.9)}
   .portrait figcaption{margin:0;text-align:left;max-width:22ch}
   .portrait figcaption span{display:none}
 }
