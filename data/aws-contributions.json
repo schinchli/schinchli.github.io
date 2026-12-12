@@ -1311,31 +1311,11 @@
       ]
     },
     {
-      "date": "2026-11-07",
-      "title": "Validate TypeScript interventions strings",
-      "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
-      "links": [
-        [
-          "https://github.com/strands-agents/harness-sdk/pull/5930",
-          "Pull request & status"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
       "date": "2026-10-12",
       "title": "Reject invalid TypeScript background-task selectors",
       "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "role": "<span class=\"status merged\">Merged</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Merged upstream.",
       "links": [
         [
           "https://github.com/strands-agents/harness-sdk/pull/5085",
@@ -1354,31 +1334,11 @@
       "date": "2026-10-12",
       "title": "Reject invalid Python background-task selectors",
       "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
+      "role": "<span class=\"status merged\">Merged</span> · Contributor",
+      "body": "strands-agents/harness-sdk. Merged upstream.",
       "links": [
         [
           "https://github.com/strands-agents/harness-sdk/pull/5084",
-          "Pull request & status"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
-      "date": "2026-10-03",
-      "title": "Isolate bash tool commands in the TypeScript SDK",
-      "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
-      "links": [
-        [
-          "https://github.com/strands-agents/harness-sdk/pull/4844",
           "Pull request & status"
         ]
       ],
@@ -1419,46 +1379,6 @@
       "links": [
         [
           "https://github.com/strands-agents/harness-sdk/pull/4790",
-          "Pull request & status"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
-      "date": "2026-10-01",
-      "title": "Clarify memory-injection limits",
-      "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
-      "links": [
-        [
-          "https://github.com/strands-agents/harness-sdk/pull/4787",
-          "Pull request & status"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
-      "date": "2026-09-30",
-      "title": "Add a turn-by-turn TypeScript calendar-assistant sample",
-      "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/samples. Open upstream proposal; not yet merged.",
-      "links": [
-        [
-          "https://github.com/strands-agents/samples/pull/318",
           "Pull request & status"
         ]
       ],
@@ -1520,90 +1440,6 @@
         [
           "https://github.com/strands-agents/harness-sdk/pull/4682",
           "Pull request & status"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
-      "date": "2026-09-29",
-      "title": "Validate Python interventions strings",
-      "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
-      "links": [
-        [
-          "https://github.com/strands-agents/harness-sdk/pull/4680",
-          "Pull request & status"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
-      "date": "2026-09-29",
-      "title": "Include trace attributes on memory spans",
-      "category": "Open source",
-      "role": "<span class=\"status open\">Open</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Open upstream proposal; not yet merged.",
-      "links": [
-        [
-          "https://github.com/strands-agents/harness-sdk/pull/4675",
-          "Pull request & status"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
-      "date": "2026-08-31",
-      "title": "POC Validator sample for Amazon Bedrock AgentCore",
-      "category": "Open source",
-      "role": "Contributor · Closed, not merged",
-      "body": "Submitted an upstream sample proposal for deterministic scope-of-work review using Amazon Nova. The proposal was closed without merging; the public AWS SOW Validator implementation remains available.",
-      "links": [
-        [
-          "https://github.com/awslabs/agentcore-samples/pull/1947",
-          "Upstream record"
-        ],
-        [
-          "https://github.com/schinchli/aws-sow-validator",
-          "Public implementation"
-        ]
-      ],
-      "photo": "",
-      "host": "AWS & Strands open source",
-      "tab": "code",
-      "ecosystems": [
-        "aws"
-      ],
-      "reviewed": "2026-11-29"
-    },
-    {
-      "date": "2025-05-11",
-      "title": "Feedback on the Bedrock multi-agent Financial Analyst sample",
-      "category": "Open source",
-      "role": "Issue reporter",
-      "body": "Raised content feedback for the Financial Analyst and Portfolio multi-agent sample.",
-      "links": [
-        [
-          "https://github.com/awslabs/amazon-bedrock-agent-samples/issues/127",
-          "Issue record"
         ]
       ],
       "photo": "",
