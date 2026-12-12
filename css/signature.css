@@ -18,7 +18,7 @@ h2{font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.12;margin-bottom:.8rem;ma
 .kicker::before{content:"";width:28px;height:1px;background:var(--gold)}
 
 /* Top bar */
-.topbar{background:rgba(15,10,14,.86);border-bottom:1px solid var(--hair)}
+.topbar{background:rgba(15,10,14,.95);border-bottom:1px solid var(--hair)}
 .topbar-in{min-height:68px}
 .brand{font-family:var(--display);font-weight:600;font-size:1.12rem;letter-spacing:-.01em}
 .mark{border-color:var(--hair);color:var(--gold);font-family:Manrope,system-ui,sans-serif;font-weight:800;letter-spacing:.04em}
@@ -78,7 +78,7 @@ h2{font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.12;margin-bottom:.8rem;ma
   radial-gradient(420px 300px at 100% 0%,rgba(230,197,143,.13),transparent 70%),
   linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,0) 60%),var(--surface)}
 .tile-merged h3{font-size:1.6rem}
-.tile-num{font-size:clamp(4.6rem,9vw,7rem);line-height:.9;margin:.2rem 0 1rem;
+.tile p.tile-num{font-weight:500;font-size:clamp(4.6rem,9vw,7rem);line-height:.9;margin:.2rem 0 1rem;
   background:linear-gradient(135deg,#fbe3b4,#d9a75f 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
 .tile-list{list-style:none;margin:.4rem 0 1.4rem;padding:0;border-top:1px solid var(--hair)}
 .tile-list li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:.9rem;color:var(--muted)}
