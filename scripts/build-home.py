@@ -537,8 +537,8 @@ html = f'''<!doctype html>
 <main id="main">
 <section id="about" class="hero" aria-labelledby="h-name">{cert_wall}<div class="wrap hero-in">
 <div class="hero-copy">
-<p class="hero-eyebrow">Senior Solutions Architect <span aria-hidden="true">·</span> GitLab <span aria-hidden="true">·</span> Bengaluru, India</p>
 <h1 id="h-name">Shashank Chinchli</h1>
+<p class="hero-title">Senior Solutions Architect <span aria-hidden="true">·</span> GitLab <span aria-hidden="true">·</span> Bengaluru, India</p>
 <p class="hero-statement">I design and build cloud, security and <em>generative AI</em> architectures on AWS.</p>
 <p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">13x AWS Certified</a></p>
 <p class="lede">I help enterprise teams turn AWS cloud, security and generative AI requirements into architecture decisions, working demos and delivery plans. 14+ years across cloud architecture, DevSecOps and agentic AI, previously at AWS and KPMG India.</p>
