@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-12",
   "records": [
     {
       "date": "2026-09-19",
@@ -45,15 +45,11 @@
       "title": "Show Me Your Architecture track",
       "category": "Speaking",
       "role": "Co-host",
-      "body": "AWS Community Day Bengaluru 2026.",
+      "body": "AWS Community Day Bengaluru 2026, 11 July 2026.",
       "links": [
         [
           "https://www.linkedin.com/posts/awsugblr_acdblr26-acdblr26-systemdesign-activity-7480614316925227008-ZGcS",
           "Post"
-        ],
-        [
-          "https://acd.awsugblr.in/",
-          "Community Day website"
         ]
       ],
       "photo": "",
@@ -68,7 +64,7 @@
           "Prabhu G."
         ]
       },
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "tab": "speaking",
       "intro": "Architecture choices become clearer when you can question them together. I co-hosted live whiteboarding discussions on trade-offs, deployability and AWS cost.",
       "readerLink": {
@@ -242,16 +238,12 @@
       "date": "2026-05-16",
       "title": "From Amazon Bedrock to Agents: Building Real GenAI Systems on AWS",
       "category": "Speaking",
-      "role": "Speaker, Co-organizer",
-      "body": "AWS User Group Indore relaunch day. I also co-hosted the relaunch meetup as a co-organizer.",
+      "role": "Speaker",
+      "body": "Afternoon session on AWS User Group Indore relaunch day, 16 May 2026. Meetup lists me as a speaker alongside Udit Parikh and Rishabh Gupta.",
       "links": [
         [
           "https://www.meetup.com/aws-user-group-indore/events/314696650/",
           "Event page"
-        ],
-        [
-          "https://www.meetup.com/aws-user-group-indore/events/314628984/",
-          "Relaunch meetup"
         ],
         [
           "https://www.awsugindore.in/",
@@ -260,18 +252,12 @@
       ],
       "photo": "",
       "host": "AWS User Group Indore",
-      "event": "AWS UG Indore relaunch · Build, Ship & Scale in the Cloud",
+      "event": "AWS UG Indore · Building and securing OpenClaw on AWS",
       "location": "Indore, India",
       "topic": "Amazon Bedrock and agents; community relaunch, cloud architecture and developer learning",
-      "collaboration": {
-        "label": "Relaunch co-host",
-        "names": [
-          "Suyog Mittal"
-        ]
-      },
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "tab": "speaking",
-      "intro": "Turning a GenAI concept into a useful system requires architecture around the model. My Indore session explored Amazon Bedrock and agents as part of the community relaunch.",
+      "intro": "Turning a GenAI concept into a useful system requires architecture around the model. My session covered Amazon Bedrock and agents at the relaunch-day afternoon event.",
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
         "label": "Explore the session"
@@ -292,14 +278,9 @@
           "caption": "Photo: From Amazon Bedrock to Agents · AWS User Group Indore relaunch 2026",
           "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
           "alt": "Shashank Chinchli presenting From Amazon Bedrock to Agents at the AWS User Group Indore relaunch"
-        },
-        {
-          "src": "/img/events/0a0432288154.svg",
-          "caption": "Session overview · Shashank Chinchli portfolio",
-          "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
-          "alt": "Session overview: From Amazon Bedrock to Agents: Building Real GenAI Systems on AWS"
         }
-      ]
+      ],
+      "time": "2:00–4:30 PM IST"
     },
     {
       "date": "2026-04-23",
@@ -423,11 +404,11 @@
         ]
       ],
       "photo": "",
-      "host": "CHARUSAT student community",
+      "host": "AWS Cloud Club CHARUSAT",
       "event": "AWS Student Community Day CHARUSAT 2026",
       "location": "CHARUSAT, Gujarat, India",
       "topic": "Building practical AI agents with Amazon services",
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "tab": "speaking",
       "intro": "A useful agent needs to do more than hold a conversation. This student-community session introduced practical AI-agent building with Amazon services.",
       "readerLink": {
@@ -764,8 +745,8 @@
       "date": "2024-04-06",
       "title": "Enhancing your Cloud Security Posture with GenAI",
       "category": "Speaking",
-      "role": "Co-speaker, with Ravindra Ved",
-      "body": "AWS Community Day Mumbai 2024, Track 2.",
+      "role": "Speaker",
+      "body": "AWS Community Day Mumbai 2024, Track 2, 6 April 2024, 2:00–2:30 PM, The Lalit, Mumbai.",
       "links": [
         [
           "https://acd.awsugmum.in/dev-page-acd/",
@@ -790,7 +771,7 @@
           "Ravindra Ved"
         ]
       },
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "photos": [
         {
           "src": "/img/community/aws-community-day-mumbai-genai-security-2024.webp",
@@ -838,7 +819,7 @@
     },
     {
       "date": "2023-03-18",
-      "title": "Fortifying the Cloud: Essential Security Strategies to Protect Resources",
+      "title": "Fortifying the Cloud: Essential Security Strategies for Protecting Your Resources",
       "category": "Speaking",
       "role": "Co-speaker, with Medha Shree",
       "body": "AWS Community Day Hyderabad 2023, Track 2.",
@@ -866,7 +847,7 @@
           "Medha Shree"
         ]
       },
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "photos": [
         {
           "src": "/img/community/hyderabad-2023.webp",
@@ -904,8 +885,8 @@
       "date": "2023-03-11",
       "title": "Overview of Security on the Cloud",
       "category": "Speaking",
-      "role": "Initiative creator, planner, co-host, presenter and closing panelist",
-      "body": "I conceived the Raise Your Security Posture initiative and planned the series with organiser Sanchit Jain. I lined up speakers and topics, co-hosted the series, and presented the opening session, Overview of Security on the Cloud, on 11 March 2023. I also participated in the closing panel. My contribution covered the initial idea, programme planning, speaker coordination, technical delivery and the panel close. The opening session remains available as an on-demand community learning resource.",
+      "role": "Presenter",
+      "body": "Opening session of the Raise Your Security Posture series hosted by AWS User Group Mumbai on 11 March 2023. The recording is available on demand.",
       "links": [
         [
           "https://www.meetup.com/awsugmum/events/292065278/",
@@ -921,7 +902,7 @@
       "event": "AWS UG Mumbai · Raise Your Security Posture, Session 1",
       "location": "Online",
       "topic": "Cloud security incidents, NIST and MITRE frameworks, shared responsibility and AWS Well-Architected",
-      "reviewed": "2026-11-29",
+      "reviewed": "2026-12-12",
       "mentions": [
         {
           "kind": "Organizer announcement",
@@ -951,7 +932,7 @@
         "recording": "The linked 11 March 2023 recording verifies the opening session and Shashank's presentation. It is not the closing-panel recording.",
         "organiser": "Sanchit Jain, credited at Shashank's request; the recording introduction identifies Sanchit as a community lead and series host."
       },
-      "intro": "I conceived and helped plan the Raise Your Security Posture series with Sanchit Jain. My opening talk connected cloud incidents, security frameworks and AWS architecture responsibilities.",
+      "intro": "My opening talk in the Raise Your Security Posture series connected cloud incidents, security frameworks and AWS architecture responsibilities.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=5banQvHheMM",
         "label": "Watch the session"
@@ -979,7 +960,7 @@
           "Watch on AWS UG Indore"
         ],
         [
-          "https://www.youtube.com/watch?v=5yGz_c_zWXI",
+          "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
           "Watch replay"
         ],
         [
@@ -1002,7 +983,7 @@
           "AWS Student Builder Group CHARUSAT"
         ]
       },
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "tab": "speaking",
       "concepts": [
         "Transit Gateway hub connectivity and multi-VPC routing",
@@ -1017,7 +998,7 @@
       ],
       "contentReviewed": "2026-11-29",
       "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
-      "time": "10:30–11:30 AM IST",
+      "time": "10:30–11:45 AM IST",
       "intro": "Networking and compute decisions shape the same architecture. I connected multi-VPC and hybrid connectivity to EC2 workload fit and purchasing choices through demos and exam scenarios.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
@@ -1103,7 +1084,7 @@
     },
     {
       "date": "2026-07-11",
-      "title": "Instanote: From Scattered Notes to a Calm, AI-Planned Day",
+      "title": "Weekend Productivity Challenge: Instanote: From Scattered Notes to a Calm, AI-Planned Day",
       "category": "Writing",
       "role": "Author",
       "body": "AWS Builder Center guide to an AI productivity workspace and explicit approval for state-changing actions.",
@@ -1118,11 +1099,12 @@
       "tab": "resources",
       "ecosystems": [
         "aws"
-      ]
+      ],
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-01-11",
-      "title": "Build Secure and Responsible GenAI with Guardrails for Amazon Bedrock",
+      "title": "How to Build Secure and Responsible GenAI application? The Complete Guide to Amazon Bedrock Guardrails",
       "category": "Writing",
       "role": "Author",
       "body": "Practical guide to content controls and responsible generative-AI architecture.",
@@ -1137,11 +1119,12 @@
       "tab": "resources",
       "ecosystems": [
         "aws"
-      ]
+      ],
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2025-12-03",
-      "title": "Automated Vulnerability Detection and Remediation with AWS Security Agent",
+      "title": "How to Use AWS Security Agent for Automated Vulnerability Detection and Remediation?",
       "category": "Writing",
       "role": "Author",
       "body": "Technical walkthrough of the security agent announced at re:Invent 2025.",
@@ -1156,11 +1139,12 @@
       "tab": "resources",
       "ecosystems": [
         "aws"
-      ]
+      ],
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2025-01-27",
-      "title": "How I Prepared for AWS Solutions Architect – Professional",
+      "title": "How did I Prepare for AWS Certified Solutions Architect Professional Course SAP-C02?",
       "category": "Writing",
       "role": "Author",
       "body": "Study plan, resources and exam preparation for SAP-C02 on AWS Builder Center.",
@@ -1175,7 +1159,8 @@
       "tab": "resources",
       "ecosystems": [
         "aws"
-      ]
+      ],
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2023-05-07",
@@ -1311,11 +1296,11 @@
       ]
     },
     {
-      "date": "2026-10-12",
+      "date": "2026-12-12",
       "title": "Reject invalid TypeScript background-task selectors",
       "category": "Open source",
       "role": "<span class=\"status merged\">Merged</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Merged upstream.",
+      "body": "strands-agents/harness-sdk. Merged upstream on 2026-12-12.",
       "links": [
         [
           "https://github.com/strands-agents/harness-sdk/pull/5085",
@@ -1328,14 +1313,14 @@
       "ecosystems": [
         "aws"
       ],
-      "reviewed": "2026-11-29"
+      "reviewed": "2026-12-12"
     },
     {
-      "date": "2026-10-12",
+      "date": "2026-12-10",
       "title": "Reject invalid Python background-task selectors",
       "category": "Open source",
       "role": "<span class=\"status merged\">Merged</span> · Contributor",
-      "body": "strands-agents/harness-sdk. Merged upstream.",
+      "body": "strands-agents/harness-sdk. Merged upstream on 2026-12-10.",
       "links": [
         [
           "https://github.com/strands-agents/harness-sdk/pull/5084",
@@ -1348,7 +1333,7 @@
       "ecosystems": [
         "aws"
       ],
-      "reviewed": "2026-11-29"
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-11-21",
@@ -1573,11 +1558,11 @@
       }
     },
     {
-      "date": "2023",
+      "date": "2023-10-28",
       "title": "AWS Community Day Nashik",
       "category": "Speaking",
       "role": "Speaker",
-      "body": "Cloud and DevOps session in the speaking portfolio; attendee recaps corroborate participation. The exact session date remains unconfirmed.",
+      "body": "AWS Community Day Nashik, 28 October 2023. Cloud and DevOps session; attendee recaps corroborate participation.",
       "links": [
         [
           "/portfolio/#also",
@@ -1593,9 +1578,9 @@
       "event": "AWS Community Day Nashik 2023",
       "location": "Nashik, India",
       "topic": "Modern application lifecycles and DevOps on AWS",
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "tab": "speaking",
-      "intro": "Modern application delivery brings development and operations decisions together. My Nashik contribution covered application lifecycles and DevOps on AWS; the exact session date remains unconfirmed.",
+      "intro": "Modern application delivery brings development and operations decisions together. My Nashik session covered application lifecycles and DevOps on AWS.",
       "readerLink": {
         "url": "/portfolio/#also",
         "label": "Explore the session"
@@ -1642,7 +1627,7 @@
           "AWS Student Builder Group CHARUSAT"
         ]
       },
-      "reviewed": "2026-11-28",
+      "reviewed": "2026-12-12",
       "tab": "speaking",
       "concepts": [
         "VPCs, public and private subnets, route tables and internet gateways",
@@ -1656,7 +1641,7 @@
       ],
       "contentReviewed": "2026-11-29",
       "contentEvidence": "Concepts and walkthroughs summarized from the public recording description and available chapters.",
-      "time": "10:30–11:30 AM IST",
+      "time": "10:30–11:45 AM IST",
       "intro": "Network diagrams become clearer when you trace a real request. I used a two-tier application to explain public and private subnets, routing, NAT and network controls.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
@@ -1744,7 +1729,7 @@
       "date": "2026-05-16",
       "title": "AWS UG Indore Relaunch: Build, Ship & Scale in the Cloud",
       "category": "Community organizing",
-      "role": "Co-leader, co-organizer & speaker",
+      "role": "Co-leader & co-organizer",
       "body": "Co-led the 2026 community relaunch with Suyog Mittal, bringing practitioners and students together for AWS learning and networking.",
       "host": "AWS User Group Indore",
       "tab": "leadership",
@@ -1791,14 +1776,15 @@
         "caption": "AWS UG Indore relaunch · 16 May 2026. Group photograph from Vaibhav Shukla’s event recap.",
         "source": "https://www.linkedin.com/posts/vaibhav-shuklaa_aws-cloudcomputing-awsusergroup-ugcPost-7466123012883509248-2zkf/",
         "kind": "event-photo"
-      }
+      },
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-05-16",
       "title": "Building and securing OpenClaw on AWS",
       "category": "Community organizing",
-      "role": "Co-leader & co-organizer",
-      "body": "Afternoon workshop listed alongside the relaunch day. Organizing credit is distinct from the workshop presenter role.",
+      "role": "Co-organizer & speaker",
+      "body": "Afternoon event on relaunch day. Meetup lists me as a speaker with Udit Parikh and Rishabh Gupta.",
       "host": "AWS User Group Indore",
       "tab": "leadership",
       "event": "Building and securing OpenClaw on AWS",
@@ -1821,8 +1807,8 @@
           "Relaunch recap"
         ]
       ],
-      "time": "2:00–4:00 PM IST",
-      "intro": "As an Indore co-leader and co-organizer, I helped organize the relaunch-day afternoon workshop on building and securing AI agents. This credit reflects my organizing role.",
+      "time": "2:00–4:30 PM IST",
+      "intro": "I co-organized the relaunch-day afternoon event on building and securing AI agents on AWS, and spoke there on Amazon Bedrock and agents.",
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
         "label": "View the event"
@@ -1836,7 +1822,8 @@
         "alt": "Session overview: Building and securing OpenClaw on AWS",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
-      }
+      },
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-11-14",
@@ -1911,7 +1898,7 @@
           "Watch replay"
         ]
       ],
-      "time": "10:30–11:30 AM IST",
+      "time": "10:30–11:45 AM IST",
       "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
@@ -1926,7 +1913,8 @@
         "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 2: VPC networking",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 2",
         "kind": "event-artwork"
-      }
+      },
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-11-28",
@@ -1956,7 +1944,7 @@
           "Watch replay"
         ]
       ],
-      "time": "10:30–11:30 AM IST",
+      "time": "10:30–11:45 AM IST",
       "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
@@ -1971,14 +1959,15 @@
         "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 3: Compute and purchasing options",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 3",
         "kind": "event-artwork"
-      }
+      },
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-12-05",
-      "title": "SAA-C03 Week 4: Storage for your workload",
+      "title": "SAA-C03 Week 4: S3, EBS & EFS storage",
       "category": "Scheduled event",
       "role": "Co-leader & co-organizer",
-      "body": "Scheduled · Week 4 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Ashwin Raiyani.",
+      "body": "Completed · Week 4 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Guest presenter.",
       "host": "AWS User Group Indore",
       "tab": "leadership",
       "event": "SAA-C03 Week 4: Storage for your workload",
@@ -1998,7 +1987,7 @@
         ]
       ],
       "time": "10:30–11:30 AM IST",
-      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT.",
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/317612590/",
         "label": "View the event"
@@ -2012,14 +2001,15 @@
         "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 4: Storage for your workload",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 4",
         "kind": "event-artwork"
-      }
+      },
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-12-12",
       "title": "SAA-C03 Week 5: Databases & high availability",
       "category": "Scheduled event",
       "role": "Co-leader & co-organizer",
-      "body": "Scheduled · Week 5 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Purva Kutwal.",
+      "body": "Week 5 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Guest Solutions Architect presenter.",
       "host": "AWS User Group Indore",
       "tab": "leadership",
       "event": "SAA-C03 Week 5: Databases & high availability",
@@ -2053,48 +2043,8 @@
         "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 5: Databases and high availability",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 5",
         "kind": "event-artwork"
-      }
-    },
-    {
-      "date": "2026-12-19",
-      "title": "SAA-C03 Week 6: Scaling & monitoring",
-      "category": "Scheduled event",
-      "role": "Co-leader & co-organizer",
-      "body": "Scheduled · Week 6 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter to be announced.",
-      "host": "AWS User Group Indore",
-      "tab": "leadership",
-      "event": "SAA-C03 Week 6: Scaling & monitoring",
-      "location": "Online · India Standard Time",
-      "topic": "Scaling & monitoring",
-      "collaboration": {
-        "label": "Organizing team",
-        "names": [
-          "Shashank Chinchli",
-          "Suyog Mittal"
-        ]
       },
-      "links": [
-        [
-          "https://www.meetup.com/aws-user-group-indore/events/317612604/",
-          "Event listing"
-        ]
-      ],
-      "time": "10:30–11:30 AM IST",
-      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
-      "readerLink": {
-        "url": "https://www.meetup.com/aws-user-group-indore/events/317612604/",
-        "label": "View the event"
-      },
-      "ecosystems": [
-        "aws"
-      ],
-      "thumbnail": {
-        "src": "/img/events/saa-c03-week-6.webp",
-        "source": "https://www.meetup.com/aws-user-group-indore/events/317612604/",
-        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 6: Scaling and monitoring",
-        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 6",
-        "kind": "event-artwork"
-      }
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-12-26",
@@ -2141,8 +2091,8 @@
       "date": "2027-01-02",
       "title": "SAA-C03 Week 8: Serverless, edge & exam tactics",
       "category": "Scheduled event",
-      "role": "Co-leader & co-organizer · presenter",
-      "body": "Scheduled · Week 8 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli.",
+      "role": "Co-leader & co-organizer · host",
+      "body": "Scheduled · Week 8 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Guest Solutions Architect presenter, to be announced.",
       "host": "AWS User Group Indore",
       "tab": "leadership",
       "event": "SAA-C03 Week 8: Serverless, edge & exam tactics",
@@ -2176,7 +2126,8 @@
         "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 8: Serverless, edge, exam tactics",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 8",
         "kind": "event-artwork"
-      }
+      },
+      "reviewed": "2026-12-12"
     },
     {
       "date": "2026-11-14",
@@ -2256,10 +2207,10 @@
       "event": "Two-day AI Enablement Program and SheKnowsAI hackathon",
       "location": "East Point College of Engineering and Technology, Bengaluru",
       "category": "AI education",
-      "role": "AWS Solution Architect · AI instructor and hackathon mentor",
+      "role": "AI instructor and hackathon mentor",
       "topic": "Generative AI, Amazon Bedrock, Amazon Q and applied AI",
       "intro": "Taught hands-on sessions on Amazon Bedrock and Amazon Q as part of a two-day AI enablement program for women in technology at East Point College.",
-      "body": "The program brought together 300 women participants. Day 1 included an introduction to Generative AI, followed by sessions on PartyRock, Amazon Bedrock and Amazon Q led by Shashank. Day 2 featured a JAM hackathon with 100+ shortlisted participants. Separately, East Point’s SheKnowsAI Hackathon brought AWS and Aspire For Her together for an intercollegiate event; the college newsletter lists Shashank among the AWS delegates and mentors. Participant counts are reported in Shashank’s event recap; the college newsletter corroborates the hackathon and delegate role.",
+      "body": "A two-day AI enablement program for women in technology. Day 1 covered generative AI foundations and hands-on sessions on PartyRock, Amazon Bedrock and Amazon Q; Day 2 was a JAM hackathon. East Point’s newsletter lists me among the AWS delegates and mentors for its SheKnowsAI Hackathon.",
       "links": [
         [
           "https://www.linkedin.com/posts/shashankk_ai-womenintech-techempowerment-activity-7272654048174972928-Qrj6",
@@ -2291,8 +2242,8 @@
           "Amazon Web Services"
         ]
       },
-      "summary": "A two-day AI enablement program for 300 women participants, followed by a JAM hackathon with 100+ shortlisted participants. Shashank taught Amazon Bedrock and Amazon Q sessions.",
-      "contentEvidence": "Session topics and participant totals from Shashank’s public event recap; East Point newsletter independently lists him among AWS delegates for the SheKnowsAI Hackathon.",
+      "summary": "A two-day AI enablement program for women in technology, followed by a JAM hackathon. I taught the Amazon Bedrock and Amazon Q sessions.",
+      "contentEvidence": "Session topics from my public event recap; the East Point newsletter lists me among the AWS delegates for the SheKnowsAI Hackathon.",
       "readerLink": {
         "url": "https://www.linkedin.com/posts/shashankk_ai-womenintech-techempowerment-activity-7272654048174972928-Qrj6",
         "label": "Read the program recap"
@@ -2303,7 +2254,8 @@
         "alt": "Graphic overview of AI enablement topics taught at East Point College",
         "caption": "AI enablement program overview",
         "kind": "generated"
-      }
+      },
+      "reviewed": "2026-12-12"
     }
   ],
   "communities": [

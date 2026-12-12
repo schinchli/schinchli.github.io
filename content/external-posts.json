@@ -1,6 +1,6 @@
 [
   {
-    "title": "Instanote: From Scattered Notes to a Calm, AI-Planned Day",
+    "title": "Weekend Productivity Challenge: Instanote: From Scattered Notes to a Calm, AI-Planned Day",
     "date": "2026-07-11",
     "category": "Generative AI",
     "publication": "AWS Builder Center",
@@ -10,7 +10,7 @@
     "imageAlt": "Hero image from the Instanote article on AWS Builder Center"
   },
   {
-    "title": "Build Secure and Responsible GenAI with Guardrails for Amazon Bedrock",
+    "title": "How to Build Secure and Responsible GenAI application? The Complete Guide to Amazon Bedrock Guardrails",
     "date": "2026-01-11",
     "category": "Security",
     "publication": "AWS in Plain English",
@@ -18,7 +18,7 @@
     "description": "Practical guidance on Amazon Bedrock Guardrails for safer, more responsible generative AI applications."
   },
   {
-    "title": "Automated Vulnerability Detection and Remediation with AWS Security Agent",
+    "title": "How to Use AWS Security Agent for Automated Vulnerability Detection and Remediation?",
     "date": "2025-12-03",
     "category": "Security",
     "publication": "AWS in Plain English",
@@ -26,7 +26,7 @@
     "description": "A walkthrough of AWS Security Agent for vulnerability detection and remediation workflows."
   },
   {
-    "title": "How I Prepared for AWS Solutions Architect – Professional",
+    "title": "How did I Prepare for AWS Certified Solutions Architect Professional Course SAP-C02?",
     "date": "2025-01-27",
     "category": "AWS certification",
     "publication": "AWS Builder Center",

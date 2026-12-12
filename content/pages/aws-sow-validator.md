@@ -1,6 +1,6 @@
 ---
 title: AWS SOW Validator — AI-Assisted Architecture Reviews
-description: Shashank Chinchli’s AWS SOW Validator uses Amazon Nova to interpret scope documents and deterministic Python rules to validate architecture and pricing.
+description: Shashank Chinchli’s AWS SOW Validator uses an Amazon Bedrock model to interpret scope documents and deterministic Python rules to validate architecture and pricing.
 date: 2026-11-29
 slug: aws-sow-validator
 ---
@@ -11,7 +11,7 @@ A reference implementation by **Shashank Chinchli**, Senior Solutions Architect,
 
 How can an assistant read a scope document without treating every model-generated recommendation as a verified architecture fact?
 
-The project separates interpretation from validation. Amazon Nova interprets document content; Python and versioned YAML rules check integrations, pricing and recommendations. The useful boundary is explicit: the model extracts and explains, while code applies the checks.
+The project separates interpretation from validation. An Amazon Bedrock model interprets document content (Claude by default in the code, Amazon Nova in the hosted demo); Python and versioned YAML rules check integrations, pricing and recommendations. The useful boundary is explicit: the model extracts and explains, while code applies the checks.
 
 ## Decisions in the implementation
 

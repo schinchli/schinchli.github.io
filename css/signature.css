@@ -1,0 +1,133 @@
+/* Signature layer for the homepage (loads after home.css and hallmark.css).
+ * Editorial, senior tone: Fraunces display serif over Manrope, generous spacing,
+ * hairline rules, a builder bento and a proof strip. Colours stay on the warm-noir brand. */
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces-latin.woff2) format("woff2");font-weight:300 900;font-style:normal;font-display:swap}
+@font-face{font-family:Fraunces;src:url(../fonts/fraunces-latin-italic.woff2) format("woff2");font-weight:300 900;font-style:italic;font-display:swap}
+:root{
+  --display:Fraunces,"Iowan Old Style","Palatino Linotype",Georgia,serif;
+  --gold:#e6c58f;--gold-2:#c9a063;--hair:rgba(230,197,143,.22);
+  --w:1200px;
+}
+body{font-size:1.02rem;line-height:1.65}
+h1,h2,.hero-statement,.tile-num,.proof dt,.finder-h{font-family:var(--display);font-optical-sizing:auto;font-weight:500;letter-spacing:-.015em}
+h2{font-size:clamp(1.9rem,3.6vw,2.75rem);line-height:1.12;margin-bottom:.8rem;max-width:22ch}
+.wrap{padding:0 clamp(20px,4vw,40px)}
+
+/* Kicker above every section heading */
+.kicker{display:flex;align-items:center;gap:12px;margin:0 0 .9rem;font-size:.74rem;font-weight:800;letter-spacing:.2em;text-transform:uppercase;color:var(--gold)}
+.kicker::before{content:"";width:28px;height:1px;background:var(--gold)}
+
+/* Top bar */
+.topbar{background:rgba(15,10,14,.86);border-bottom:1px solid var(--hair)}
+.topbar-in{min-height:68px}
+.brand{font-family:var(--display);font-weight:600;font-size:1.12rem;letter-spacing:-.01em}
+.mark{border-color:var(--hair);color:var(--gold);font-family:Manrope,system-ui,sans-serif;font-weight:800;letter-spacing:.04em}
+.topnav a{font-size:.84rem;letter-spacing:.02em}
+
+/* Hero */
+.hero{padding:clamp(56px,9vw,112px) 0 0;background:
+  radial-gradient(900px 520px at 88% -8%,rgba(222,84,124,.20),transparent 62%),
+  radial-gradient(700px 420px at 0% 100%,rgba(230,197,143,.07),transparent 70%),
+  linear-gradient(180deg,#1b0b16 0%,var(--bg) 92%)}
+.hero-in{grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:clamp(32px,6vw,80px);align-items:center}
+.hero-eyebrow{margin:0 0 1.1rem;font-size:.8rem;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hero-eyebrow span{color:var(--soft);margin:0 .35em}
+.hero h1{font-size:clamp(2.9rem,7.4vw,5.6rem);line-height:.98;letter-spacing:-.03em;margin:0 0 1.1rem;font-weight:500}
+.hero-statement{font-size:clamp(1.35rem,2.6vw,1.9rem);line-height:1.3;color:var(--text);max-width:26ch;margin:0 0 1.3rem}
+.hero-statement em{font-style:italic;color:var(--accent-h)}
+.gj{margin:0 0 1.2rem}
+.lede{font-size:1.08rem;line-height:1.7;max-width:60ch;margin-bottom:1.3rem}
+.highlights{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 1.8rem}
+.highlights li{padding:6px 12px 6px 12px;border:1px solid var(--hair);border-radius:999px;font-size:.84rem;font-weight:600;color:var(--muted);background:rgba(255,255,255,.02)}
+.highlights li::before{display:none}
+.cta-row{gap:12px}
+.btn{padding:13px 22px;border-radius:999px;letter-spacing:.01em}
+.btn.ghost{border-color:var(--hair)}
+.portrait{position:relative;justify-self:end;margin:0}
+.portrait::before{content:"";position:absolute;inset:18px -18px -18px 18px;border:1px solid var(--gold);border-radius:28px;opacity:.45;z-index:-1}
+.portrait img{max-width:400px;border-radius:28px;border:1px solid var(--hair);box-shadow:0 40px 80px -40px rgba(0,0,0,.9)}
+.portrait figcaption{margin-top:30px;font-size:.8rem;letter-spacing:.06em;color:var(--soft);text-align:center}
+.portrait figcaption span{margin:0 .35em}
+.cert-wall{opacity:.09}
+
+/* Proof strip */
+.proof{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin:clamp(48px,7vw,88px) 0 0;border-top:1px solid var(--hair)}
+.proof div{padding:26px 24px 34px 0}
+.proof div+div{padding-left:24px;border-left:1px solid var(--hair)}
+.proof dt{font-size:clamp(2.2rem,4vw,3.2rem);line-height:1;color:var(--gold);margin-bottom:.5rem}
+.proof dd{margin:0;font-size:.9rem;line-height:1.5;color:var(--muted);max-width:26ch}
+
+/* Sections */
+.sec{padding:clamp(64px,9vw,112px) 0}
+.sec-intro{font-size:1.06rem;line-height:1.7;max-width:68ch;margin-bottom:2.2rem}
+.sec-more a{text-decoration:none;border-bottom:1px solid var(--hair);padding-bottom:2px}
+
+/* Builder bento */
+.built{background:linear-gradient(180deg,var(--bg),#130a11)}
+.bento{display:grid;grid-template-columns:1.15fr 1fr 1fr;gap:18px}
+.tile{position:relative;display:flex;flex-direction:column;padding:26px 26px 22px;border:1px solid var(--line);border-radius:20px;
+  background:linear-gradient(160deg,rgba(255,255,255,.035),rgba(255,255,255,0) 60%),var(--surface);transition:border-color .2s,transform .2s,box-shadow .2s}
+.tile:hover{border-color:var(--gold-2);transform:translateY(-3px);box-shadow:0 30px 60px -36px rgba(0,0,0,.9)}
+.tile-k{margin:0 0 .7rem;font-size:.7rem;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.tile h3{font-family:var(--display);font-weight:500;font-size:1.32rem;line-height:1.22;letter-spacing:-.01em;margin:0 0 .6rem}
+.tile h3 a{color:var(--text);text-decoration:none}
+.tile h3 a:hover{color:var(--accent-h)}
+.tile p{color:var(--muted);font-size:.94rem;line-height:1.6;margin:0 0 .9rem}
+.tile .tile-tags{font-size:.78rem;letter-spacing:.04em;color:var(--soft);margin-top:auto}
+.tile-cta{font-size:.86rem;font-weight:700;text-decoration:none}
+.tile-merged{grid-row:span 3;padding:34px 32px;background:
+  radial-gradient(420px 300px at 100% 0%,rgba(230,197,143,.13),transparent 70%),
+  linear-gradient(160deg,rgba(255,255,255,.04),rgba(255,255,255,0) 60%),var(--surface)}
+.tile-merged h3{font-size:1.6rem}
+.tile-num{font-size:clamp(4.6rem,9vw,7rem);line-height:.9;margin:.2rem 0 1rem;
+  background:linear-gradient(135deg,#fbe3b4,#d9a75f 70%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.tile-list{list-style:none;margin:.4rem 0 1.4rem;padding:0;border-top:1px solid var(--hair)}
+.tile-list li{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid var(--hair);font-size:.9rem;color:var(--muted)}
+.tile-list b{color:var(--gold);font-weight:800}
+.tile-links{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:auto!important}
+
+/* Practice, experience, credentials */
+.xp-grid{gap:18px}
+.xp,.cred{padding:26px;border-radius:18px}
+.xp h3,.cred h3{font-family:var(--display);font-weight:500;font-size:1.25rem}
+.timeline{padding-left:28px;border-left:1px solid var(--hair);gap:34px}
+.timeline li::before{left:-35px;width:13px;height:13px;border:2px solid var(--gold);background:var(--bg)}
+.timeline h3{font-family:var(--display);font-weight:500;font-size:1.35rem}
+.timeline h3 span{color:var(--gold)}
+.timeline p{max-width:78ch}
+
+/* Finder and cards */
+.finder{padding:clamp(56px,8vw,96px) 0 40px;background:var(--bg);border-color:var(--hair)}
+.finder-h{font-size:clamp(1.7rem,3vw,2.3rem);margin-bottom:1.4rem}
+.jump{border-radius:16px;padding:18px}
+.jump strong{font-family:var(--display);font-weight:500;color:var(--gold);font-size:2rem}
+.hc{border-radius:18px}
+.hc:hover{box-shadow:0 26px 50px -34px rgba(0,0,0,.9)}
+.hc h3{font-size:1.06rem}
+.contact h2{max-width:none}
+
+@media (max-width:1000px){
+  .bento{grid-template-columns:1fr 1fr}
+  .tile-merged{grid-row:auto;grid-column:1/-1}
+  .proof{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .proof div:nth-child(3){padding-left:0;border-left:0}
+  .proof div:nth-child(n+3){border-top:1px solid var(--hair)}
+}
+@media (max-width:860px){
+  .hero-in{grid-template-columns:1fr}
+  .portrait{order:-1;justify-self:start;display:flex;align-items:center;gap:16px}
+  .portrait::before{display:none}
+  .portrait img{max-width:112px;border-radius:20px}
+  .portrait figcaption{margin:0;text-align:left;max-width:22ch}
+  .portrait figcaption span{display:none}
+}
+@media (max-width:620px){
+  .bento{grid-template-columns:1fr}
+  .tile,.tile-merged{padding:22px}
+  .proof dd{font-size:.84rem}
+  .proof div{padding:20px 14px 24px 0}
+  .proof div+div{padding-left:14px}
+  .hero-eyebrow{font-size:.7rem;letter-spacing:.12em}
+  h2{max-width:none}
+}
+@media (prefers-reduced-motion:reduce){.tile:hover{transform:none}}
