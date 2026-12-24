@@ -4,7 +4,7 @@ from datetime import datetime
 from html import escape as esc
 import json, re, sys, subprocess
 from source_links import link_sources
-from public_metrics import metric_cards, annual_metrics
+from public_metrics import metric_cards, annual_metrics, metrics, REVIEWED_LABEL
 
 ROOT = Path(__file__).resolve().parents[1]
 if len(sys.argv) == 1:
@@ -104,18 +104,19 @@ photo_count = sum(len(r.get('photos',[])) for r in speaking)
 mention_count = sum(len(r.get('mentions',[])) for r in speaking)
 route = '/aws-community/' if scope == 'aws' else '/community/'
 impact = metric_cards(records, route)
+counts = metrics(records)
 directory = '<details class="community-directory" id="community-sources"><summary>Explore the community event archives</summary><div class="community-source-grid">' + ''.join(f'<a href="{esc(c["archive"],quote=True)}"><strong>{esc(c["name"])}</strong><span>{esc(c["note"])}</span></a>' for c in data.get('communities',[])) + '</div></details>'
 tabs = [('speaking','Speaking & workshops','speaking-history'),('leadership','Indore co-lead','indore-leadership'),('code','Code contributions','code'),('resources','Articles & learning','learning-resources')]
 tablist = '<nav class="contribution-tabs" role="tablist" aria-label="Contribution categories">' + ''.join(f'<a href="#{pid}" role="tab" id="tab-{key}" aria-controls="{pid}" aria-selected="{str(key=="speaking").lower()}" tabindex="{0 if key=="speaking" else -1}">{esc(label)}<span>{sum(r["tab"]==key for r in records)}</span></a>' for key,label,pid in tabs) + '</nav>'
 panels = render_panel('speaking','Speaking & workshops','speaking-history','Talks, technical workshops, community hosting and teaching sessions, grouped by year and host. Browse the event cards by year and community. Choose Know more for my role, session topics, collaborators and recordings.')
 leadership = data['indoreLeadership']
 photo = leadership['photo']
-feature = f'''<div class="indore-lead-intro"><p>I co-lead AWS User Group Indore with Suyog Mittal, organizing practical AWS learning and the eight-week SAA-C03 study program.</p><div class="links"><a href="{esc(leadership['organizerSource'],quote=True)}">Meet the organizing team</a><a href="{esc(leadership['instagram'],quote=True)}">Instagram · @awsugindore</a><a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">Bootcamp recordings</a></div><p class="byline">As of 29 November 2026: 2 relaunch-day event listings; 8 bootcamp sessions, with 3 completed and 5 scheduled.</p></div>'''
+feature = f'''<div class="indore-lead-intro"><p>I co-lead AWS User Group Indore with Suyog Mittal, organizing practical AWS learning and the eight-week SAA-C03 study program.</p><div class="links"><a href="{esc(leadership['organizerSource'],quote=True)}">Meet the organizing team</a><a href="{esc(leadership['instagram'],quote=True)}">Instagram · @awsugindore</a><a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">Bootcamp recordings</a></div><p class="byline">As of {REVIEWED_LABEL}: 2 relaunch-day event listings, the re:Invent 2026 re:Cap meetup, and {counts['programWeeks']} bootcamp sessions, {counts['completedWeeks']} past and {counts['scheduledWeeks']} scheduled.</p></div>'''
 
-lead_panel = render_panel('leadership','AWS UG Indore co-leader & co-organizer','indore-leadership','The 2026 relaunch and documented event schedule, arranged by year. Presenter credits are listed separately from my organizing role. Upcoming sessions retain their scheduled status; the bootcamp program also appears in learning resources.')
+lead_panel = render_panel('leadership','AWS UG Indore co-leader & co-organizer','indore-leadership','The 2026 relaunch, the re:Invent 2026 re:Cap and the documented event schedule, arranged by year. Presenter credits are listed separately from my organizing role. Upcoming sessions retain their scheduled status; the bootcamp program also appears in learning resources.')
 lead_panel = lead_panel.replace('<div class="archive-controls">',feature+'<div class="archive-controls">',1)
 panels += lead_panel
-panels += render_panel('code','AWS code contributions','code','AWS and Strands SDK fixes, samples and documentation proposals. Status labels distinguish merged work from open or closed proposals. The 13 Strands pull requests include 5 merged and 8 open, verified on 29 November 2026.')
+panels += render_panel('code','AWS code contributions','code',f'Merged AWS and Strands SDK fixes, samples and documentation. All {counts["mergedPRs"]} Strands pull requests listed here are merged.')
 panels += render_panel('resources','Articles, tutorials & learning initiatives','learning-resources','Published architecture articles, independent video tutorials and community learning programs. Speaking engagements and code proposals have their own tabs. <a href="/blog/">Browse the blog</a> or <a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">watch the Indore SAA-C03 playlist</a>.')
 scope_links = '<nav class="archive-scope" aria-label="Community archive scope">' + ''.join(f'<a href="{url}" '+('aria-current="page"' if key == scope else '')+f'>{label}</a>' for key,url,label in [('aws','/aws-community/','AWS contributions'),('all','/community/','All DevRel activities')]) + '</nav>'
 section = f'''<section class="block alt" aria-labelledby="h-record"><div class="container">

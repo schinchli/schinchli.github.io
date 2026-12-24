@@ -1,7 +1,9 @@
 """Derive public output metrics from the source-linked contribution archive."""
+from datetime import datetime
 from html import escape as esc
 import re
-REVIEWED = '2026-11-29'
+REVIEWED = '2026-12-24'
+REVIEWED_LABEL = datetime.strptime(REVIEWED, '%Y-%m-%d').strftime('%-d %B %Y')
 
 def metrics(records):
     sessions = [r for r in records if r['tab']=='speaking']
@@ -23,4 +25,4 @@ def annual_metrics(records):
         vals=[sum(r['tab']=='speaking' for r in rs),len({r['links'][0][0] for r in rs if r['category']=='Writing'}),sum(r['tab']=='code' and 'status merged' in r['role'] for r in rs),sum(r['tab']=='leadership' and r['date']<=REVIEWED for r in rs),sum(r['tab']=='leadership' and r['date']>REVIEWED for r in rs)]
         rows+=f'<tr><th scope="row">{year}</th>'+''.join(f'<td>{n}</td>' for n in vals)+'</tr>'
     m=metrics(records)
-    return f'''<details class="annual-metrics" id="metrics"><summary>Contributions by year</summary><div class="table-responsive"><table><caption>Documented public work, reviewed 29 November 2026</caption><thead><tr><th scope="col">Year</th><th scope="col">Sessions</th><th scope="col">Articles</th><th scope="col">Merged PRs</th><th scope="col">Organized event listings</th><th scope="col">Scheduled listings</th></tr></thead><tbody>{rows}</tbody></table></div><p>Session counts include documented talks, workshops and teaching entries; they are not unique-event or attendance totals. Presenting and organizing can refer to the same event. Article counts use unique linked publications. Merged contributions are confirmed Strands pull requests; open proposals and issue reports are counted separately in the code tab. The Indore program has {m['completedWeeks']} completed and {m['scheduledWeeks']} scheduled weekly sessions.</p></details>'''
+    return f'''<details class="annual-metrics" id="metrics"><summary>Contributions by year</summary><div class="table-responsive"><table><caption>Documented public work, reviewed {REVIEWED_LABEL}</caption><thead><tr><th scope="col">Year</th><th scope="col">Sessions</th><th scope="col">Articles</th><th scope="col">Merged PRs</th><th scope="col">Organized event listings</th><th scope="col">Scheduled listings</th></tr></thead><tbody>{rows}</tbody></table></div><p>Session counts include documented talks, workshops and teaching entries; they are not unique-event or attendance totals. Presenting and organizing can refer to the same event. Article counts use unique linked publications. Merged contributions are confirmed Strands pull requests. The Indore program has {m['completedWeeks']} past and {m['scheduledWeeks']} scheduled weekly sessions.</p></details>'''

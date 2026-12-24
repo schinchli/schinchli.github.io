@@ -1,6 +1,68 @@
 {
-  "updated": "2026-12-12",
+  "updated": "2026-12-24",
   "records": [
+    {
+      "date": "2026-12-19",
+      "host": "AWS User Group Indore",
+      "event": "AWS re:Invent 2026 Recap | In-Person Meetup in Indore",
+      "location": "Orange Data Tech, Indore",
+      "time": "10:00 AM–12:30 PM IST",
+      "reviewed": "2026-12-24",
+      "ecosystems": [
+        "aws"
+      ],
+      "photo": "",
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317713269/",
+          "Event page"
+        ],
+        [
+          "https://www.linkedin.com/feed/update/urn:li:activity:7541387522044563456/",
+          "Organizer post"
+        ]
+      ],
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/317713269/",
+        "label": "View the event"
+      },
+      "title": "AWS re:Invent 2026 re:Cap: AI/ML launches for builders",
+      "category": "Speaking",
+      "role": "Presenter & co-lead",
+      "tab": "speaking",
+      "body": "Presented the AWS re:Invent 2026 re:Cap at AWS User Group Indore, the community I co-lead with Suyog Mittal. My takeaway for architects: agents are moving from demo to production, so guardrails, sandboxes and cost controls now matter as much as the choice of model.",
+      "intro": "Agents are moving from demo to production. I presented the re:Invent 2026 AI/ML launches that matter for that shift, separating what teams can adopt now from what is still in preview.",
+      "topic": "Amazon Bedrock, agentic AI, agent guardrails, sandboxing and cost visibility",
+      "concepts": [
+        "Model choice and access: Amazon Ergo (GA) and Amazon Bedrock Gateway with smart routing (gated preview)",
+        "Running agents: Claude Managed Agents for Amazon Bedrock (preview) and the Strands harness (GA)",
+        "Keeping agents in bounds: AWS Greenlight automated reasoning (preview) and Strands Box on Amazon Bedrock AgentCore (GA)",
+        "Operating cost: AgentCore cost visibility by agent, session and trace (preview)",
+        "Where models run: Claude and OpenAI models in your own data center with AWS AI Factories (GA)"
+      ],
+      "contentEvidence": "Launches and availability as published in the AWS User Group Indore session post, December 2026.",
+      "thumbnail": {
+        "src": "/img/community/awsug-indore-reinvent-recap-card-2026.webp",
+        "caption": "Photo: AWS re:Invent 2026 re:Cap · AWS User Group Indore, 19 December 2026",
+        "source": "https://www.linkedin.com/feed/update/urn:li:activity:7541387522044563456/",
+        "alt": "Shashank Chinchli presenting the AWS re:Invent 2026 re:Cap to a seated audience at AWS User Group Indore, with the title slide projected beside him",
+        "kind": "event-photo"
+      },
+      "photos": [
+        {
+          "src": "/img/community/awsug-indore-reinvent-recap-2026.webp",
+          "caption": "Photo: AWS re:Invent 2026 re:Cap · AWS User Group Indore, 19 December 2026",
+          "source": "https://www.linkedin.com/feed/update/urn:li:activity:7541387522044563456/",
+          "alt": "Shashank Chinchli presenting the AWS re:Invent 2026 re:Cap to a seated audience at AWS User Group Indore, with the title slide projected beside him"
+        },
+        {
+          "src": "/img/community/awsug-indore-reinvent-recap-group-2026.webp",
+          "caption": "Photo: community group at the AWS re:Invent 2026 re:Cap · AWS User Group Indore",
+          "source": "https://www.linkedin.com/feed/update/urn:li:activity:7541387522044563456/",
+          "alt": "Attendees and organizers of the AWS re:Invent 2026 re:Cap standing together at the AWS User Group Indore meetup"
+        }
+      ]
+    },
     {
       "date": "2026-09-19",
       "title": "Building the Memory Layer for AI Agents",
@@ -2045,6 +2107,61 @@
         "kind": "event-artwork"
       },
       "reviewed": "2026-12-12"
+    },
+    {
+      "date": "2026-12-19",
+      "host": "AWS User Group Indore",
+      "event": "AWS re:Invent 2026 Recap | In-Person Meetup in Indore",
+      "location": "Orange Data Tech, Indore",
+      "time": "10:00 AM–12:30 PM IST",
+      "reviewed": "2026-12-24",
+      "ecosystems": [
+        "aws"
+      ],
+      "photo": "",
+      "links": [
+        [
+          "https://www.meetup.com/aws-user-group-indore/events/317713269/",
+          "Event page"
+        ],
+        [
+          "https://www.linkedin.com/feed/update/urn:li:activity:7541387522044563456/",
+          "Organizer post"
+        ]
+      ],
+      "readerLink": {
+        "url": "https://www.meetup.com/aws-user-group-indore/events/317713269/",
+        "label": "View the event"
+      },
+      "title": "AWS re:Invent 2026 re:Cap: in-person meetup in Indore",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer",
+      "tab": "leadership",
+      "body": "Organized with Suyog Mittal as an in-person session at Orange Data Tech, open to builders, architects, students and anyone following re:Invent. I also presented the session.",
+      "intro": "I co-hosted this meetup with Suyog Mittal: a tour of the year’s AWS launches, open Q&A and networking for builders, architects and students in Indore.",
+      "topic": "AWS re:Invent 2026 announcements, open Q&A and networking",
+      "collaboration": {
+        "label": "Organizing team",
+        "names": [
+          "Shashank Chinchli",
+          "Suyog Mittal"
+        ]
+      },
+      "thumbnail": {
+        "src": "/img/community/awsug-indore-reinvent-recap-group-card-2026.webp",
+        "caption": "Photo: community group at the AWS re:Invent 2026 re:Cap · AWS User Group Indore",
+        "source": "https://www.linkedin.com/feed/update/urn:li:activity:7541387522044563456/",
+        "alt": "Attendees and organizers of the AWS re:Invent 2026 re:Cap standing together at the AWS User Group Indore meetup",
+        "kind": "event-photo"
+      },
+      "photos": [
+        {
+          "src": "/img/community/awsug-indore-reinvent-recap-group-2026.webp",
+          "caption": "Photo: community group at the AWS re:Invent 2026 re:Cap · AWS User Group Indore",
+          "source": "https://www.linkedin.com/feed/update/urn:li:activity:7541387522044563456/",
+          "alt": "Attendees and organizers of the AWS re:Invent 2026 re:Cap standing together at the AWS User Group Indore meetup"
+        }
+      ]
     },
     {
       "date": "2026-12-26",
