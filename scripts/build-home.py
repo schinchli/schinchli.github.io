@@ -134,7 +134,7 @@ articles.sort(key=lambda a: a['date'], reverse=True)
 image_hosts: set[str] = set()
 
 
-def card(*, title, url, image, alt, meta, body, cta, topic, badge='', fallback_kicker='Shashank Chinchli', extra_class=''):
+def card(*, title, url, image, alt, meta, body, cta, topic, badge='', fallback_kicker='Shashank Chinchli', extra_class='', second=None):
     fallback = cover(title, fallback_kicker)
     if not image:
         image, alt = fallback, f'Cover artwork for {title}'
@@ -143,10 +143,11 @@ def card(*, title, url, image, alt, meta, body, cta, topic, badge='', fallback_k
         image_hosts.add(f'https://{host}')
     search = re.sub(r'<[^>]+>', ' ', f'{title} {meta} {body} {badge}').lower()
     search = re.sub(r'\s+', ' ', search).strip()
+    second_html = f'<img src="{e(second["src"])}" alt="{e(second["alt"])}" width="480" height="135" loading="lazy" decoding="async">' if second else ''
     badge_html = f'<span class="hc-badge">{e(badge)}</span>' if badge else ''
     return (f'<article class="hc{extra_class}" data-topics="{e(topic)}" data-search="{e(search)}">'
-            f'<a class="hc-media" href="{e(url)}" tabindex="-1" aria-hidden="true">'
-            f'<img src="{e(image)}" data-fallback="{e(fallback)}" alt="{e(alt)}" width="480" height="270" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>'
+            f'<a class="hc-media{" hc-duo" if second else ""}" href="{e(url)}" tabindex="-1" aria-hidden="true">'
+            f'<img src="{e(image)}" data-fallback="{e(fallback)}" alt="{e(alt)}" width="480" height="270" loading="lazy" decoding="async" referrerpolicy="no-referrer">{second_html}</a>'
             f'<div class="hc-body"><p class="hc-meta">{meta}{badge_html}</p>'
             f'<h3><a href="{e(url)}">{e(title)}</a></h3>'
             f'<p class="hc-text">{e(body)}</p>'
@@ -176,7 +177,7 @@ def record_card(r, cta=None, badge=None):
         body=r.get('intro') or r.get('body', ''), cta=cta or r['readerLink'].get('label', 'Explore'),
         badge=badge or ('Upcoming' if upcoming else r.get('role', '')),
         topic=topics(r['title'], r.get('topic', ''), r.get('body', ''), r.get('host', '')),
-        fallback_kicker=r.get('host') or 'Session')
+        fallback_kicker=r.get('host') or 'Session', second=r.get('cardPhoto'))
 
 
 talk_cards = ''.join(record_card(r) for r in talks)
