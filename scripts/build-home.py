@@ -166,9 +166,9 @@ article_cards = ''.join(card(
 talks = [r for r in records if r['tab'] == 'speaking' and 'SAA-C03' not in r['title'] and not r['readerLink']['url'].startswith('/portfolio/#also')]
 talks.sort(key=lambda r: r['date'], reverse=True)
 
-# In-person 2026 recap: past sessions with a venue, in date order
+# In-person 2026 recap: past sessions with a venue, newest first
 PLACES = ['Bengaluru', 'Indore', 'Mumbai', 'Bhopal', 'CHARUSAT']
-recap = sorted((r for r in talks if r['date'].startswith('2026') and r['date'] <= TODAY and not r['location'].startswith('Online')), key=lambda r: r['date'])
+recap = sorted((r for r in talks if r['date'].startswith('2026') and r['date'] <= TODAY and not r['location'].startswith('Online')), key=lambda r: r['date'], reverse=True)
 recap_place = {r['title']: next(p for p in PLACES if p in r['location']) for r in recap}
 recap_places = ''.join(f'<li><strong>{n}</strong> {p}</li>' for p in PLACES if (n := list(recap_place.values()).count(p)))
 recap_cards = ''.join(

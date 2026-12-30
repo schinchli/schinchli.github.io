@@ -212,3 +212,10 @@ test('recognition explains and links each AWS program, and the page ends with on
   for (const u of ['https://builder.aws.com/community/community-builders', 'https://builder.aws.com/community/user-groups']) await expect(page.locator(`#recognition h3 a[href="${u}"]`)).toHaveCount(1);
   await expect(page.locator('#contact .btn')).toHaveCount(1);
 });
+
+test('2026 recap runs newest first', async ({ page }) => {
+  await page.goto('/');
+  const dates = await page.locator('#speaking time').evaluateAll(ts => ts.map(t => t.getAttribute('datetime')));
+  expect(dates.length).toBeGreaterThan(1);
+  expect(dates).toEqual([...dates].sort().reverse());
+});
