@@ -331,7 +331,7 @@ SECTIONS = {
             f'Reference implementations with their architecture decisions, plus {counts["merged"]} merged contributions to Strands Agents and GitLab.',
             project_cards + code_cards, more=('https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aschinchli', 'All merged pull requests on GitHub'), limit=6),
     'community': section('community', 'Community leadership', 'AWS User Group Indore and the SAA-C03 bootcamp',
-            'I co-lead AWS User Group Indore. We relaunched the group in May 2026 and run a free eight-week Solutions Architect Associate bootcamp on Saturdays, 14 November 2026 to 2 January 2027.',
+            'I co-lead AWS User Group Indore. We relaunched the group in May 2026 and run a free seven-week Solutions Architect Associate bootcamp on Saturdays, 14 November 2026 to 2 January 2027.',
             community_cards, more=('https://www.awsugindore.in/', 'Visit AWS User Group Indore'), limit=6, alt=True),
 }
 
@@ -369,7 +369,7 @@ built_html = (
     + tile('Reference implementation', sow['title'], sow['body'], sow['label'], sow['url'], 'Read the design')
     + tile('Reference implementation', cal['title'], cal['body'], cal['label'], cal['url'], 'Read the design')
     + tile('Community platform', 'AWS User Group Indore and its SAA-C03 bootcamp',
-           'I built and maintain the group’s website, and co-run a free eight-week Solutions Architect Associate bootcamp with sessions recorded to a public playlist.',
+           'I built and maintain the group’s website, and co-run a free seven-week Solutions Architect Associate bootcamp with sessions recorded to a public playlist.',
            'Web · YouTube · Meetup', ug['url'], 'Visit the site')
     + tile('Learning lab', 'learnk8s: animated Kubernetes labs', k8s['body'], k8s['label'], k8s['url'], 'Open the labs')
     + tile('Teaching channel', 'Mr Cloud Architect on YouTube',

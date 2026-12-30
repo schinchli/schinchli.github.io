@@ -178,7 +178,7 @@ test('videos: long videos first, Shorts in their own tab', async ({ page }) => {
 test('unlisted AWS Community Builder page shows banners and hours and stays out of search', async ({ page }) => {
   await page.goto('/aws-community-builder/');
   await expect(page.locator('meta[name="robots"]')).toHaveAttribute('content', /noindex/);
-  await expect(page.locator('.log-gallery img')).toHaveCount(9);
+  await expect(page.locator('.log-gallery img')).toHaveCount(8);
   await expect(page.locator('.log-row').first()).toBeVisible();
   await expect(page.locator('footer')).toContainText('Views are my own and not of my employer');
 });

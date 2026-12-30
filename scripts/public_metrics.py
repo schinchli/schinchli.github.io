@@ -2,14 +2,14 @@
 from datetime import datetime
 from html import escape as esc
 import re
-REVIEWED = '2026-12-24'
+REVIEWED = '2026-12-30'
 REVIEWED_LABEL = datetime.strptime(REVIEWED, '%Y-%m-%d').strftime('%-d %B %Y')
 
 def metrics(records):
     sessions = [r for r in records if r['tab']=='speaking']
     writing = {r['links'][0][0] for r in records if r['category']=='Writing'}
     merged = [r for r in records if r['tab']=='code' and 'status merged' in r['role']]
-    weeks = [r for r in records if r['tab']=='leadership' and re.search(r'SAA-C03 Week [1-8]:',r['title'])]
+    weeks = [r for r in records if r['tab']=='leadership' and re.search(r'SAA-C03 Week [1-7]:',r['title'])]
     return {'sessions':len(sessions),'articles':len(writing),'mergedPRs':len(merged),'programWeeks':len(weeks),'completedWeeks':sum(r['date']<=REVIEWED for r in weeks),'scheduledWeeks':sum(r['date']>REVIEWED for r in weeks)}
 
 def metric_cards(records, route='/community/', css='impact-grid'):

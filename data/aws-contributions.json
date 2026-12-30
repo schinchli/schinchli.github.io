@@ -1084,14 +1084,14 @@
       "thumbnail": {
         "src": "/img/events/saa-c03-week-3.webp",
         "source": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
-        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 3: Compute and purchasing options",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 3: Transit Gateway, Direct Connect, EC2",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 3",
         "kind": "event-artwork"
       }
     },
     {
       "date": "2026-11-14",
-      "title": "AWS User Group Indore: free eight-week SAA-C03 bootcamp",
+      "title": "AWS User Group Indore: free seven-week SAA-C03 bootcamp",
       "category": "Leadership",
       "role": "UG Co-lead, mentor & presenter",
       "body": "Community study series running 14 November 2026–2 January 2027, in collaboration with AWS Student Builder Group CHARUSAT. Concepts, demos, practice questions and Q&A every Saturday.",
@@ -1105,19 +1105,35 @@
           "Week 1 recording"
         ],
         [
-          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
-          "Official Indore bootcamp playlist"
+          "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
+          "Week 2 recording"
         ],
         [
-          "https://aws-architecting-field-guide.schinchli.chatgpt.site/",
-          "Companion field guide"
+          "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
+          "Week 3 recording"
+        ],
+        [
+          "https://www.youtube.com/watch?v=1BiA0fMYKN0",
+          "Week 4 recording"
+        ],
+        [
+          "https://www.youtube.com/watch?v=PjY-Js7ByrI",
+          "Week 5 recording"
+        ],
+        [
+          "https://www.youtube.com/watch?v=vgCEvdXQ4ZQ",
+          "Week 6 recording"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Official Indore bootcamp playlist"
         ]
       ],
       "photo": "",
       "host": "AWS User Group Indore",
       "event": "AWS UG Indore · SAA-C03 community bootcamp",
       "location": "Online · AWS User Group Indore",
-      "topic": "Eight-week architecture study series; Week 1 AWS foundations, IAM, MFA and least privilege",
+      "topic": "Seven-week architecture study series; Week 1 AWS foundations, IAM, MFA and least privilege",
       "collaboration": {
         "label": "Community collaboration",
         "names": [
@@ -1132,7 +1148,7 @@
       "thumbnail": {
         "src": "/img/events/saa-c03-bootcamp-banner.webp",
         "source": "https://www.awsugindore.in/events/solutions-architect-associate-8-week-bootcamp",
-        "alt": "AWS User Group Indore banner for the free eight-week SAA-C03 Solutions Architect Associate exam prep bootcamp, 14 Nov 2026 to 2 Jan 2027",
+        "alt": "AWS User Group Indore banner for the free seven-week SAA-C03 Solutions Architect Associate exam prep bootcamp, 14 Nov 2026 to 2 Jan 2027",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner",
         "kind": "event-artwork"
       }
@@ -1925,10 +1941,14 @@
         [
           "https://www.youtube.com/watch?v=wkTnMNkhFQc",
           "Watch replay"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
       "time": "10:30–11:30 AM IST",
-      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
+      "intro": "A completed session in the seven-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=wkTnMNkhFQc",
         "label": "Watch the session"
@@ -1970,10 +1990,14 @@
         [
           "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
           "Watch replay"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
       "time": "10:30–11:45 AM IST",
-      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
+      "intro": "A completed session in the seven-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=F8ZDbHkEUS0",
         "label": "Watch the session"
@@ -2016,10 +2040,14 @@
         [
           "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
           "Watch replay"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
       "time": "10:30–11:45 AM IST",
-      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
+      "intro": "A completed session in the seven-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
         "url": "https://www.youtube.com/watch?v=BxQ3jcuj8RU",
         "label": "Watch the session"
@@ -2030,7 +2058,7 @@
       "thumbnail": {
         "src": "/img/events/saa-c03-week-3.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612532/",
-        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 3: Compute and purchasing options",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 3: Transit Gateway, Direct Connect, EC2",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 3",
         "kind": "event-artwork"
       },
@@ -2039,9 +2067,9 @@
     {
       "date": "2026-12-05",
       "title": "SAA-C03 Week 4: S3, EBS & EFS storage",
-      "category": "Scheduled event",
-      "role": "Co-leader & co-organizer",
-      "body": "Completed · Week 4 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Guest presenter.",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer · presenter",
+      "body": "Completed · Week 4 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli, with guest speaker Anekant Jain (live Amazon S3 console demo).",
       "host": "AWS User Group Indore",
       "tab": "leadership",
       "event": "SAA-C03 Week 4: Storage for your workload",
@@ -2058,13 +2086,21 @@
         [
           "https://www.meetup.com/aws-user-group-indore/events/317612590/",
           "Event listing"
+        ],
+        [
+          "https://www.youtube.com/watch?v=1BiA0fMYKN0",
+          "Watch replay"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
-      "time": "10:30–11:30 AM IST",
-      "intro": "A completed session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT.",
+      "time": "10:30–11:45 AM IST",
+      "intro": "A completed session in the seven-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
-        "url": "https://www.meetup.com/aws-user-group-indore/events/317612590/",
-        "label": "View the event"
+        "url": "https://www.youtube.com/watch?v=1BiA0fMYKN0",
+        "label": "Watch the session"
       },
       "ecosystems": [
         "aws"
@@ -2072,18 +2108,18 @@
       "thumbnail": {
         "src": "/img/events/saa-c03-week-4.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612590/",
-        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 4: Storage for your workload",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 4: S3, EBS and EFS storage",
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 4",
         "kind": "event-artwork"
       },
-      "reviewed": "2026-12-12"
+      "reviewed": "2026-12-30"
     },
     {
       "date": "2026-12-12",
       "title": "SAA-C03 Week 5: Databases & high availability",
-      "category": "Scheduled event",
-      "role": "Co-leader & co-organizer",
-      "body": "Week 5 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Guest Solutions Architect presenter.",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer · presenter",
+      "body": "Completed · Week 5 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli, with guest speaker Palak Kumrawat (live Amazon RDS MySQL demo).",
       "host": "AWS User Group Indore",
       "tab": "leadership",
       "event": "SAA-C03 Week 5: Databases & high availability",
@@ -2100,13 +2136,21 @@
         [
           "https://www.meetup.com/aws-user-group-indore/events/317612601/",
           "Event listing"
+        ],
+        [
+          "https://www.youtube.com/watch?v=PjY-Js7ByrI",
+          "Watch replay"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
-      "time": "10:30–11:30 AM IST",
-      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "time": "10:30–11:45 AM IST",
+      "intro": "A completed session in the seven-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
-        "url": "https://www.meetup.com/aws-user-group-indore/events/317612601/",
-        "label": "View the event"
+        "url": "https://www.youtube.com/watch?v=PjY-Js7ByrI",
+        "label": "Watch the session"
       },
       "ecosystems": [
         "aws"
@@ -2118,17 +2162,17 @@
         "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 5",
         "kind": "event-artwork"
       },
-      "reviewed": "2026-12-12"
+      "reviewed": "2026-12-30"
     },
     {
       "date": "2026-12-26",
-      "title": "SAA-C03 Week 7: Automation, containers & hybrid networking",
-      "category": "Scheduled event",
-      "role": "Co-leader & co-organizer",
-      "body": "Scheduled · Week 7 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter to be announced.",
+      "title": "SAA-C03 Week 6: Automation, containers & hybrid networking",
+      "category": "Community organizing",
+      "role": "Co-leader & co-organizer · presenter",
+      "body": "Completed · Week 6 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli.",
       "host": "AWS User Group Indore",
       "tab": "leadership",
-      "event": "SAA-C03 Week 7: Automation, containers & hybrid networking",
+      "event": "SAA-C03 Week 6: Automation, containers & hybrid networking",
       "location": "Online · India Standard Time",
       "topic": "Automation, containers & hybrid networking",
       "collaboration": {
@@ -2142,34 +2186,43 @@
         [
           "https://www.meetup.com/aws-user-group-indore/events/317612610/",
           "Event listing"
+        ],
+        [
+          "https://www.youtube.com/watch?v=vgCEvdXQ4ZQ",
+          "Watch replay"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
-      "time": "10:30–11:30 AM IST",
-      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "time": "10:30–11:45 AM IST",
+      "intro": "A completed session in the seven-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the session topic, presenter and available recording.",
       "readerLink": {
-        "url": "https://www.meetup.com/aws-user-group-indore/events/317612610/",
-        "label": "View the event"
+        "url": "https://www.youtube.com/watch?v=vgCEvdXQ4ZQ",
+        "label": "Watch the session"
       },
       "ecosystems": [
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/saa-c03-week-7.webp",
+        "src": "/img/events/saa-c03-week-6.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612610/",
-        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 7: Automation, containers, hybrid",
-        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 7",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 6: Automation, containers, hybrid",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 6",
         "kind": "event-artwork"
-      }
+      },
+      "reviewed": "2026-12-30"
     },
     {
       "date": "2027-01-02",
-      "title": "SAA-C03 Week 8: Serverless, edge & exam tactics",
+      "title": "SAA-C03 Week 7: Serverless, edge & exam tactics",
       "category": "Scheduled event",
       "role": "Co-leader & co-organizer · host",
-      "body": "Scheduled · Week 8 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Guest Solutions Architect presenter, to be announced.",
+      "body": "Scheduled · Week 7 of the free SAA-C03 study program, organized with Suyog Mittal and AWS Student Builder Group CHARUSAT. Presenter: Shashank Chinchli.",
       "host": "AWS User Group Indore",
       "tab": "leadership",
-      "event": "SAA-C03 Week 8: Serverless, edge & exam tactics",
+      "event": "SAA-C03 Week 7: Serverless, edge & exam tactics",
       "location": "Online · India Standard Time",
       "topic": "Serverless, edge & exam tactics",
       "collaboration": {
@@ -2183,10 +2236,14 @@
         [
           "https://www.meetup.com/aws-user-group-indore/events/317612710/",
           "Event listing"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "Full study playlist"
         ]
       ],
       "time": "10:30–11:30 AM IST",
-      "intro": "An upcoming session in the eight-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
+      "intro": "An upcoming session in the seven-week SAA-C03 learning initiative I co-organize with Suyog Mittal and AWS Student Builder Group CHARUSAT. Explore the topic, presenter and joining information.",
       "readerLink": {
         "url": "https://www.meetup.com/aws-user-group-indore/events/317612710/",
         "label": "View the event"
@@ -2195,20 +2252,20 @@
         "aws"
       ],
       "thumbnail": {
-        "src": "/img/events/saa-c03-week-8.webp",
+        "src": "/img/events/saa-c03-week-7.webp",
         "source": "https://www.meetup.com/aws-user-group-indore/events/317612710/",
-        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 8: Serverless, edge, exam tactics",
-        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 8",
+        "alt": "AWS User Group Indore SAA-C03 bootcamp banner, Week 7: Serverless, edge, exam tactics",
+        "caption": "AWS User Group Indore · SAA-C03 bootcamp banner, Week 7",
         "kind": "event-artwork"
       },
-      "reviewed": "2026-12-12"
+      "reviewed": "2026-12-30"
     },
     {
       "date": "2026-11-14",
       "title": "AWS IAM & Account Security Explained | SAA-C03 Week 1",
       "category": "Teaching",
       "role": "Presenter, mentor & AWS UG Indore co-leader",
-      "body": "Presented the opening lesson of the eight-week AWS UG Indore SAA-C03 learning initiative. Connected identity and account-security concepts to architecture decisions through whiteboards, practical examples and knowledge checks.",
+      "body": "Presented the opening lesson of the seven-week AWS UG Indore SAA-C03 learning initiative. Connected identity and account-security concepts to architecture decisions through whiteboards, practical examples and knowledge checks.",
       "host": "AWS User Group Indore",
       "tab": "speaking",
       "event": "SAA-C03 Week 1: AWS foundations & account security",
