@@ -131,6 +131,16 @@
       "topics": "community certification"
     },
     {
+      "title": "AWS Solutions Architect learning path",
+      "date": "2026",
+      "label": "CloudFormation · AWS CDK · Terraform",
+      "url": "https://github.com/schinchli/How-to-Become-an-AWS-Solutions-Architect",
+      "image": "https://opengraph.githubassets.com/1/schinchli/How-to-Become-an-AWS-Solutions-Architect",
+      "imageAlt": "GitHub preview of the schinchli/How-to-Become-an-AWS-Solutions-Architect repository",
+      "body": "Four tested AWS labs paired with video sessions and handwritten notes, then generative and agentic AI. For the SAA-C03 exam, agentic AI architecture and AWS interview preparation.",
+      "topics": "certification architecture ai community"
+    },
+    {
       "title": "AWS SOW Validator",
       "date": "2026",
       "label": "Python · Amazon Bedrock AgentCore",

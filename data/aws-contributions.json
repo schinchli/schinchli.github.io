@@ -2,6 +2,35 @@
   "updated": "2026-12-24",
   "records": [
     {
+      "date": "2026-12-30",
+      "title": "How to Become an AWS Solutions Architect: open labs and learning path",
+      "category": "Community learning",
+      "role": "Author & maintainer",
+      "summary": "Four tested AWS labs, 15 videos and handwritten notes for SAA-C03, agentic AI and AWS interview preparation.",
+      "body": "An open GitHub learning path in three parts: architecting on AWS, generative AI with Amazon Bedrock, and agentic AI. Four labs (IAM, S3 and CloudFront, ECS Fargate, serverless) are paired with the AWS User Group Indore SAA-C03 recordings; six videos published by AWS cover agents. It helps people prepare for the Solutions Architect Associate exam, move into agentic AI architecture and practise explaining design decisions for AWS interviews.",
+      "links": [
+        [
+          "https://github.com/schinchli/How-to-Become-an-AWS-Solutions-Architect",
+          "Open the learning path on GitHub"
+        ],
+        [
+          "/blog/aws-solutions-architect-learning-path/",
+          "Read the write-up"
+        ],
+        [
+          "https://www.youtube.com/playlist?list=PLMIo9wW6ySrA",
+          "SAA-C03 recordings"
+        ]
+      ],
+      "photo": "",
+      "host": "GitHub",
+      "reviewed": "2026-12-30",
+      "tab": "resources",
+      "ecosystems": [
+        "aws"
+      ]
+    },
+    {
       "date": "2026-12-19",
       "host": "AWS User Group Indore",
       "event": "AWS re:Invent 2026 Recap | In-Person Meetup in Indore",
