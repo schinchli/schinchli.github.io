@@ -157,7 +157,8 @@ test('static files and internal links resolve', async ({ page, request }) => {
 test('hero shows the Golden Jacket persona, AWS badges and no résumé', async ({ page }) => {
   await page.goto('/');
   await expect(page.locator('.gj-badge')).toHaveText('AWS Golden Jacket holder');
-  await expect(page.locator('.cert-wall')).toHaveCount(0);
+  await expect(page.locator('.cert-wall img')).toHaveCount(14);
+  await expect(page.locator('.gj-certs')).toHaveText('14x AWS Certified');
   await expect(page.locator('#follow a[rel~="me"]')).toHaveCount(8);
   await expect(page.locator('.topnav-follow')).toHaveAttribute('href', '#follow');
   await expect(page.locator('a[href*="resume"]')).toHaveCount(0);

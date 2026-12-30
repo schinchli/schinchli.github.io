@@ -384,6 +384,7 @@ built_html = (
 # ---------- AWS certification badges (Credly, decorative hero layer) ----------
 AWS_CERTS = [
     ('AWS Certified Solutions Architect – Professional', '2d84e428-9078-49b6-a804-13c15383d0de'),
+    ('AWS Certified Generative AI Developer – Professional', 'images/52c6e5ac-9516-4944-a4df-e31b23c9bbf2/blob'),  # Credly has no resized version
     ('AWS Certified DevOps Engineer – Professional', 'bd31ef42-d460-493e-8503-39592aaf0458'),
     ('AWS Certified Advanced Networking – Specialty', '4d08274f-64c1-495e-986b-3143f51b1371'),
     ('AWS Certified Security – Specialty', '53acdae5-d69f-4dda-b650-d02ed7a50dd7'),
@@ -399,7 +400,7 @@ AWS_CERTS = [
 ]
 image_hosts.add('https://images.credly.com')
 cert_wall = '<div class="cert-wall" aria-hidden="true">' + ''.join(
-    f'<img src="https://images.credly.com/size/340x340/images/{u}/image.png" width="96" height="96" alt="" '
+    f'<img src="https://images.credly.com/{u if "/" in u else f"size/340x340/images/{u}/image.png"}" width="96" height="96" alt="" '
     f'loading="lazy" decoding="async" fetchpriority="low">' for _, u in AWS_CERTS) + '</div>'
 
 # ---------- structured data ----------
@@ -410,13 +411,13 @@ same = [s['url'] for s in home['social']] + ['https://contributors.gitlab.com/us
 person['sameAs'] = list(dict.fromkeys(same))
 person['award'] = ['AWS Golden Jacket', 'AWS Community Builder (AI)']
 person['jobTitle'] = 'Senior Solutions Architect'
-person['award'] = ['AWS Golden Jacket (all AWS certifications, 13x AWS Certified)', 'AWS Community Builder (AI)']
+person['award'] = [f'AWS Golden Jacket (all AWS certifications, {len(AWS_CERTS)}x AWS Certified)', 'AWS Community Builder (AI)']
 person['hasCredential'] = [{'@type': 'EducationalOccupationalCredential', 'name': n, 'credentialCategory': 'certification',
                             'recognizedBy': {'@type': 'Organization', 'name': 'Amazon Web Services'}} for n, _ in AWS_CERTS]
 person['alternateName'] = 'Shashank Chinchli, Senior Solutions Architect'
 person['description'] = ('Senior Solutions Architect in Bengaluru, India, with 14+ years in AWS cloud architecture, '
                          'generative and agentic AI, cloud security and DevSecOps. Currently at GitLab; formerly '
-                         'Solutions Architect II and Technical Trainer at Amazon Web Services, and KPMG India. AWS Golden Jacket holder, 13x AWS Certified.')
+                         f'Solutions Architect II and Technical Trainer at Amazon Web Services, and KPMG India. AWS Golden Jacket holder, {len(AWS_CERTS)}x AWS Certified.')
 person['hasOccupation'] = [
     {'@type': 'Occupation', 'name': 'Senior Solutions Architect',
      'alternateName': ['Solutions Architect', 'Cloud Solutions Architect', 'AWS Solutions Architect'],
@@ -551,7 +552,7 @@ html = f'''<!doctype html>
 <h1 id="h-name">Shashank Chinchli</h1>
 <p class="hero-title">Senior Solutions Architect <span aria-hidden="true">·</span> GitLab <span aria-hidden="true">·</span> Bengaluru, India</p>
 <p class="hero-statement">I design and build cloud, security and <em>generative AI</em> architectures on AWS.</p>
-<p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">13x AWS Certified</a></p>
+<p class="gj"><span class="gj-badge">AWS Golden Jacket holder</span><a class="gj-certs" href="#credentials">{len(AWS_CERTS)}x AWS Certified</a></p>
 <p class="lede">I help enterprise teams turn AWS cloud, security and generative AI requirements into architecture decisions, working demos and delivery plans. 14+ years across cloud architecture, DevSecOps and agentic AI, previously at AWS and KPMG India.</p>
 <ul class="highlights" aria-label="Highlights">{highlights}</ul>
 <div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="#built">See what I have built</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a></div>

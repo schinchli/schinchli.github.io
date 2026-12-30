@@ -39,7 +39,7 @@ Read this before changing any content. `CONTENT.md` explains how to add content;
 - Every link to another page opens in a new tab with `rel="noopener noreferrer"`. In-page `#` anchors and `mailto:` links do not.
 - The footer reads exactly: **Views are my own and not of my employer**.
 - No résumé or CV download anywhere on the site.
-- The homepage hero shows all **13** AWS certification badges from Credly, including the expired Solutions Architect ones.
+- The homepage hero shows all **14** AWS certification badges from Credly, including the expired Solutions Architect ones.
 - No open-to-work, job-seeking or availability wording unless Shashank asks for it.
 - `/aws-community-builder/` stays unlisted (`noindex`, not in navigation or the sitemap) until Shashank decides otherwise.
 
@@ -47,6 +47,6 @@ Read this before changing any content. `CONTENT.md` explains how to add content;
 
 1. Run the builders: `python3 scripts/render-community.py`, `python3 scripts/render-contribution-log.py`, `python3 scripts/build-home.py`, `python3 scripts/source_links.py` (and `node scripts/build-content.mjs` when Markdown changed).
 2. Search the output for unmerged pull requests, "open", "in review", "draft" and "not merged" next to code entries.
-3. Confirm the footer text, 13 hero badges, new-tab links and no résumé link.
+3. Confirm the footer text, 14 hero badges, new-tab links and no résumé link.
 4. Push to `main`, wait for the Pages deployment, and check the changed pages live at desktop and mobile widths.
 5. Note in the commit message what was verified and what could not be.
