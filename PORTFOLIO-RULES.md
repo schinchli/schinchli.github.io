@@ -38,6 +38,7 @@ Read this before changing any content. `CONTENT.md` explains how to add content;
 
 - Every link to another page opens in a new tab with `rel="noopener noreferrer"`. In-page `#` anchors and `mailto:` links do not.
 - The footer reads exactly: **Views are my own and not of my employer**.
+- No em dashes in visible copy. Say "14 AWS certifications earned", never "14x AWS Certified": two of them have since expired.
 - No résumé or CV download anywhere on the site.
 - The homepage hero shows all **14** AWS certification badges from Credly, including the expired Solutions Architect ones.
 - No open-to-work, job-seeking or availability wording unless Shashank asks for it.

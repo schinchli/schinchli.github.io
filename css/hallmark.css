@@ -104,11 +104,6 @@ a.card:hover, .hc:hover { transform: none; }
 .chip:active, .show-more:active, .pill:active, .soc:active { transform: translateY(1px); }
 a:active { color: var(--hm-accent); }
 
-/* The one award colour: solid, no glow, no status dot. */
-.gj-badge { background: var(--hm-award); background-image: none; color: var(--hm-on-award); box-shadow: none; letter-spacing: 0; }
-.gj-badge::before { display: none; }
-.gj-certs { color: var(--hm-accent-hi); border-bottom: 1px solid var(--hm-line); }
-.gj-certs:hover { color: var(--hm-ink); }
 
 /* Progress and back-to-top: solid; the top button is visible without scripting. */
 #progress { background: var(--hm-accent); }

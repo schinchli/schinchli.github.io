@@ -51,45 +51,45 @@
     }
   ],
   "highlights": [
-    "Ex-AWS GTM, 3.8 years as AWS Solutions Architect",
-    "AWS Community Builder (AI)",
-    "AWS User Group Indore Co-lead"
+    "Senior Solutions Architect, GitLab · Ex-AWS Solutions Architect (GTM)",
+    "AWS Golden Jacket · 14 AWS Certifications Earned · AWS Community Builder (AI)",
+    "Co-Lead, AWS User Group Indore · Mentor & Conference Speaker"
   ],
   "expertise": [
     {
-      "title": "Cloud & platform architecture",
-      "body": "AWS landing zones, Well-Architected reviews, migrations, Kubernetes and serverless, designed around operational ownership and cost.",
-      "tags": "AWS · Azure · Google Cloud · Terraform"
+      "title": "Cloud & Platform Modernization",
+      "body": "Landing zones, Well-Architected governance and FinOps, so migrations land on platforms with clear ownership and predictable cost.",
+      "tags": "Well-Architected Governance · FinOps · Landing Zones"
     },
     {
-      "title": "Enterprise DevSecOps",
-      "body": "Secure delivery workflows that bring CI/CD, application security, compliance and GitOps into the way teams already ship.",
-      "tags": "GitLab · Argo CD · Kubernetes"
+      "title": "Enterprise DevSecOps & Compliance",
+      "body": "Security, compliance and GitOps built into the delivery workflow, so teams ship with controls auditors can trace.",
+      "tags": "GitLab Duo · Software Supply Chain Security · GitOps"
     },
     {
-      "title": "Secure generative & agentic AI",
-      "body": "Model integration, tool boundaries, guardrails and observability: practical architecture for moving beyond a proof of concept.",
-      "tags": "Amazon Bedrock · AgentCore · Strands"
+      "title": "Production Generative & Agentic AI",
+      "body": "Guardrails, deterministic tools and evaluation that take agents from proof of concept to governed production use.",
+      "tags": "Guardrails · Deterministic Tooling · Eval & Observability"
     }
   ],
   "experience": [
     {
-      "period": "Jan 2026 – present",
+      "period": "Jan 2026 to present",
       "role": "Senior Solutions Architect",
       "org": "GitLab",
-      "body": "Helps enterprise teams in India and ASEAN adopt DevSecOps and GitLab Duo Agent Platform, including workshops with Amazon Bedrock."
+      "body": "Lead executive discovery and solution architecture for enterprise DevSecOps across India and ASEAN. Work with CTOs, engineering leaders and Cloud Centers of Excellence to define reference architectures, govern AI in the software lifecycle and move GitLab Duo Agent Platform from evaluation to adoption, including joint workshops on Amazon Bedrock."
     },
     {
-      "period": "Jul 2022 – Jan 2026",
+      "period": "Jul 2022 to Jan 2026",
       "role": "AWS Solutions Architect",
       "org": "Amazon Web Services (GTM)",
-      "body": "Designed cloud and AI/ML architectures with enterprise customers in financial services, healthcare and technology, led Well-Architected reviews and migration assessments, and taught customer and partner teams as a Champion Authorized Instructor."
+      "body": "Led technical discovery and architecture for enterprise customers in financial services, healthcare and technology. Turned Well-Architected reviews and migration assessments into cloud and AI/ML roadmaps, and enabled customer and partner teams as a Champion Authorized Instructor."
     },
     {
-      "period": "Feb 2021 – Jul 2022",
+      "period": "Feb 2021 to Jul 2022",
       "role": "Manager, Cloud Security Architect",
       "org": "KPMG India",
-      "body": "Led cloud security architecture for global enterprise clients: zero trust, identity and compliance automation across AWS, Azure and Google Cloud."
+      "body": "Led cloud security architecture for global enterprise clients. Aligned security leaders and cloud governance teams on zero trust, identity and compliance automation across AWS, Azure and Google Cloud."
     }
   ],
   "education": "BTech, Information Technology, Gujarat University · Lean Six Sigma Green Belt",
@@ -128,13 +128,13 @@
       "title": "AWS SOW Validator",
       "label": "Python · Amazon Bedrock AgentCore",
       "url": "/aws-sow-validator/",
-      "body": "A reference implementation for reviewing AWS scopes of work: a Bedrock model interprets the document, then versioned rules validate integrations, pricing and recommendations."
+      "body": "A reference implementation that catches integration, pricing and architecture gaps before delivery. A Bedrock model reads the scope of work, then versioned rules check it."
     },
     {
       "title": "Strands Calendar Agent",
       "label": "TypeScript · Strands Agents · SQLite",
       "url": "/calendar-agent/",
-      "body": "A reference agent with typed tools and SQLite. Calendar rules check conflicts in code before any write, and a delete runs only when the tool call carries an explicit confirmation flag."
+      "body": "A deterministic safety pattern for agentic AI. Conflict checks run in code before any write, and a delete needs an explicit confirmation flag."
     },
     {
       "title": "learnk8s: animated Kubernetes labs",

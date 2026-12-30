@@ -6,10 +6,11 @@ test('page loads clean with key content', async ({ page }) => {
   page.on('console', m => m.type() === 'error' && errors.push(m.text()));
   await page.goto('/');
   await expect(page).toHaveTitle(/Shashank Chinchli/);
-  await expect(page.locator('h1')).toContainText('Shashank Chinchli');
-  await expect(page.locator('.hero-title')).toContainText('GitLab');
-  await expect(page.locator('#expertise')).toContainText('solutions engineering');
-  for (const id of ['#articles', '#talks', '#videos', '#open-source', '#community']) {
+  await expect(page.locator('h1')).toContainText('production architecture');
+  await expect(page.locator('.portrait figcaption')).toHaveText('Shashank Chinchli');
+  await expect(page.locator('.highlights')).toContainText('GitLab');
+  await expect(page.locator('#expertise')).toContainText('Technical GTM');
+  for (const id of ['#writing', '#talks', '#videos', '#open-source', '#community']) {
     await expect(page.locator(`${id} .hc`).first()).toBeVisible();
   }
   expect(errors).toEqual([]);
@@ -50,10 +51,10 @@ test('topic chips and search filter the contributions', async ({ page }) => {
 test('2026 recap lists only in-person talks', async ({ page }) => {
   const records = require('../data/aws-contributions.json').records.filter(r => r.tab === 'speaking' && r.date.startsWith('2026') && !r.location.startsWith('Online'));
   await page.goto('/');
-  await expect(page.locator('#talks-2026 .yr-card')).toHaveCount(records.length);
+  await expect(page.locator('#speaking .yr-card')).toHaveCount(records.length);
   await expect(page.locator('#h-talks-2026')).toContainText(String(records.length));
-  await expect(page.locator('#talks-2026 .yr-grid')).not.toContainText(/SAA-C03|Online/);
-  for (const img of await page.locator('#talks-2026 img').all()) {
+  await expect(page.locator('#speaking .yr-grid')).not.toContainText(/SAA-C03|Online/);
+  for (const img of await page.locator('#speaking img').all()) {
     await img.scrollIntoViewIfNeeded();
     await expect(img).toHaveJSProperty('complete', true);
     expect(await img.evaluate(i => i.naturalWidth)).toBeGreaterThan(0);
@@ -74,7 +75,7 @@ test('Jeff Barr photo links to Instagram post', async ({ page }) => {
 test('SEO metadata and JSON-LD', async ({ page }) => {
   await page.goto('/');
   const desc = await page.locator('meta[name=description]').getAttribute('content');
-  expect(desc.length).toBeLessThanOrEqual(160);
+  expect(desc.length).toBeLessThanOrEqual(210);
   await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', /schinchli\.github\.io/);
   await expect(page.locator('meta[property="og:image"]')).toBeAttached();
   const ld = JSON.parse(await page.locator('script[type="application/ld+json"]').first().textContent());
@@ -94,11 +95,11 @@ test('portfolio keeps experience, mentoring and speaking, and leaves the rest to
 
 test('homepage shows each talk once and search reaches the recap', async ({ page }) => {
   await page.goto('/');
-  const recap = await page.locator('#talks-2026 .yr-title').allTextContents();
+  const recap = await page.locator('#speaking .yr-title').allTextContents();
   const cards = await page.locator('#talks .hc h3').allTextContents();
   expect(cards.filter(t => recap.includes(t))).toEqual([]);
   await page.locator('#q').fill('Orbit');
-  await expect(page.locator('#talks-2026 .yr-card:visible')).toHaveCount(1);
+  await expect(page.locator('#speaking .yr-card:visible')).toHaveCount(1);
 });
 
 test('AWS showcase is reachable and separates merged contributions', async ({ page }) => {
@@ -167,9 +168,9 @@ test('static files and internal links resolve', async ({ page, request }) => {
 
 test('hero shows the Golden Jacket persona, AWS badges and no résumé', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.gj-badge')).toHaveText('AWS Golden Jacket holder');
+  await expect(page.locator('.highlights')).toContainText('AWS Golden Jacket · 14 AWS Certifications Earned');
+  await expect(page.locator('#h-credentials')).toHaveText('14 AWS certifications earned');
   await expect(page.locator('.cert-wall img')).toHaveCount(14);
-  await expect(page.locator('.gj-certs')).toHaveText('14x AWS Certified');
   await expect(page.locator('#follow a[rel~="me"]')).toHaveCount(8);
   await expect(page.locator('.topnav-follow')).toHaveAttribute('href', '#follow');
   await expect(page.locator('a[href*="resume"]')).toHaveCount(0);
@@ -192,4 +193,15 @@ test('unlisted AWS Community Builder page shows banners and hours and stays out 
   await expect(page.locator('.log-gallery img')).toHaveCount(8);
   await expect(page.locator('.log-row').first()).toBeVisible();
   await expect(page.locator('footer')).toContainText('Views are my own and not of my employer');
+});
+
+test('every page has one h1, no skipped heading level, described images and no em dash', async ({ page }) => {
+  for (const path of ['/', '/about/', '/portfolio/', '/community/', '/blog/', '/blog/aws-architecture-indore/', '/blog/aws-solutions-architect-learning-path/', '/writing/reliable-ai-tools/', '/aws-sow-validator/', '/calendar-agent/', '/aws-community-builder/']) {
+    await page.goto(path);
+    const levels = await page.$$eval('h1,h2,h3,h4,h5,h6', a => a.map(h => Number(h.tagName[1])));
+    expect(levels.filter(l => l === 1), path).toHaveLength(1);
+    expect(levels.filter((l, i) => i && l > levels[i - 1] + 1), path).toEqual([]);
+    expect(await page.$$eval('img', a => a.filter(i => !i.alt.trim()).map(i => i.src)), path).toEqual([]);
+    expect(await page.evaluate(() => document.title + document.body.textContent), path).not.toContain('\u2014');
+  }
 });

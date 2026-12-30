@@ -13,31 +13,31 @@ That is the focus of our free AWS User Group Indore Solutions Architect Associat
 
 ## Start with the six available lessons
 
-**Week 1 — AWS foundations and account security.** Start with the identity making a request, the permissions that apply, and the account boundary. Review IAM, temporary credentials, least privilege and multi-account governance.
+**Week 1: AWS foundations and account security.** Start with the identity making a request, the permissions that apply, and the account boundary. Review IAM, temporary credentials, least privilege and multi-account governance.
 
 [Watch Week 1](https://www.youtube.com/watch?v=wkTnMNkhFQc)
 
-**Week 2 — VPC networking.** Trace a request through subnets and route tables. Understand how Internet Gateways, NAT and security groups affect the path, rather than memorising a diagram without following the traffic.
+**Week 2: VPC networking.** Trace a request through subnets and route tables. Understand how Internet Gateways, NAT and security groups affect the path, rather than memorising a diagram without following the traffic.
 
 [Watch Week 2](https://www.youtube.com/watch?v=F8ZDbHkEUS0)
 
-**Week 3 — Transit Gateway, Direct Connect and EC2.** Connect multi-VPC and hybrid networking decisions with compute workload fit and purchasing options.
+**Week 3: Transit Gateway, Direct Connect and EC2.** Connect multi-VPC and hybrid networking decisions with compute workload fit and purchasing options.
 
 [Watch Week 3](https://www.youtube.com/watch?v=BxQ3jcuj8RU)
 
-**Week 4 — S3 vs EBS vs EFS.** Compare object, block and file storage by access pattern, durability, performance and cost. Guest speaker Anekant Jain walks through a live Amazon S3 console demo.
+**Week 4: S3 vs EBS vs EFS.** Compare object, block and file storage by access pattern, durability, performance and cost. Guest speaker Anekant Jain walks through a live Amazon S3 console demo.
 
 [Watch Week 4](https://www.youtube.com/watch?v=1BiA0fMYKN0)
 
-**Week 5 — RDS vs Aurora vs DynamoDB.** Choose a database by workload, and separate Multi-AZ for availability from read replicas for scaling. Guest speaker Palak Kumrawat runs a live Amazon RDS MySQL demo.
+**Week 5: RDS vs Aurora vs DynamoDB.** Choose a database by workload, and separate Multi-AZ for availability from read replicas for scaling. Guest speaker Palak Kumrawat runs a live Amazon RDS MySQL demo.
 
 [Watch Week 5](https://www.youtube.com/watch?v=PjY-Js7ByrI)
 
-**Week 6 — ECS vs EKS vs Fargate, and CloudFormation.** Automate infrastructure, pick a container service, and compare Site-to-Site VPN with Direct Connect.
+**Week 6: ECS vs EKS vs Fargate, and CloudFormation.** Automate infrastructure, pick a container service, and compare Site-to-Site VPN with Direct Connect.
 
 [Watch Week 6](https://www.youtube.com/watch?v=vgCEvdXQ4ZQ)
 
-**Week 7 — Lambda, API Gateway, CloudFront and exam tips.** The final live session is on 2 January 2027. [RSVP on Meetup](https://www.meetup.com/aws-user-group-indore/events/317612710/).
+**Week 7: Lambda, API Gateway, CloudFront and exam tips.** The final live session is on 2 January 2027. [RSVP on Meetup](https://www.meetup.com/aws-user-group-indore/events/317612710/).
 
 The [official Indore playlist](https://www.youtube.com/playlist?list=PLMIo9wW6ySrA) keeps the available lessons together.
 

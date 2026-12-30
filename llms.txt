@@ -1,7 +1,7 @@
 # Shashank Chinchli
 > Senior Solutions Architect at GitLab in Bengaluru, India, with 14+ years in AWS cloud architecture, generative AI, cloud security and DevSecOps. Ex-AWS GTM, 3.8 years as an AWS Solutions Architect; earlier at KPMG India. Works with teams across India and ASEAN.
 
-- [Homepage](https://schinchli.github.io/): projects, experience, [talks](https://schinchli.github.io/#talks-2026), [articles](https://schinchli.github.io/#articles), [videos](https://schinchli.github.io/#videos), [open source](https://schinchli.github.io/#open-source) and [credentials](https://schinchli.github.io/#credentials)
+- [Homepage](https://schinchli.github.io/): projects, experience, [talks](https://schinchli.github.io/#speaking), [articles](https://schinchli.github.io/#writing), [videos](https://schinchli.github.io/#videos), [open source](https://schinchli.github.io/#open-source) and [credentials](https://schinchli.github.io/#credentials)
 - [Portfolio](https://schinchli.github.io/portfolio/): detailed experience, mentoring and session formats
 - [Community and AWS contributions by year](https://schinchli.github.io/community/): AWS Community Builder (AI) and AWS User Group Indore Co-lead; talks, bootcamp, publications and merged pull requests
 - [Architecture blog](https://schinchli.github.io/blog/): original posts and links to published articles; [RSS](https://schinchli.github.io/blog/feed.xml)
@@ -9,6 +9,6 @@
 - [AWS Solutions Architect learning path](https://github.com/schinchli/How-to-Become-an-AWS-Solutions-Architect): open labs, videos and handwritten notes for the SAA-C03 exam, agentic AI architecture and AWS interviews; [write-up](https://schinchli.github.io/blog/aws-solutions-architect-learning-path/)
 - [About](https://schinchli.github.io/about/)
 
-Credentials: 14x AWS Certified, GCP and Azure certifications, CCSP. [Issuance and validity on Credly](https://www.credly.com/users/shashank-chinchli).
+Credentials: 14 AWS certifications earned, GCP and Azure certifications, CCSP. [Issuance and validity on Credly](https://www.credly.com/users/shashank-chinchli).
 
 Elsewhere: [LinkedIn](https://www.linkedin.com/in/shashankk/), [GitHub](https://github.com/schinchli), [YouTube](https://www.youtube.com/@mr.cloudarchitect), [Instagram](https://www.instagram.com/mrcloudar/), [Mentoring](https://topmate.io/heyshashank/)

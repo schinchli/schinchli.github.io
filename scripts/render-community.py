@@ -81,7 +81,7 @@ def entry(record):
     when = f'<time datetime="{record["date"]}">{date_label(record["date"])}</time>'
     if record.get('time'): when += ' · ' + esc(record['time'])
     where = esc(record.get('location') or record['host'])
-    overview = f'<p class="contribution-summary"><span><strong>When</strong> {when}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>Where</strong> {where}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>How</strong> {role} — {esc(context)}</span></p>'
+    overview = f'<p class="contribution-summary"><span><strong>When</strong> {when}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>Where</strong> {where}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>How</strong> {role}: {esc(context)}</span></p>'
     more = record['body'].removeprefix(context).strip()
     detail = '' if not (more or facts or learning or mentions) else f'<details class="contribution-detail"><summary>Know more</summary><div>{f"<p>{esc(more)}</p>" if more else ""}{facts}{learning}{mentions}</div></details>'
     return f'''<article class="timeline-entry" data-ecosystems="{ecosystems}"><div class="entry-main"><span class="timeline-category">{esc(record['category'])}</span><h4>{title_html}</h4>{overview}<div class="links">{links}</div>{photos}{record.get('photo','')}{detail}</div></article>'''

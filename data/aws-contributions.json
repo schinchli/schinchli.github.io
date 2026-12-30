@@ -138,7 +138,7 @@
       "thumbnail": {
         "src": "/img/events/e5f1bd6ab4a4.svg",
         "source": "https://www.meetup.com/bangalore-yugabytedb-user-group/events/316349639/",
-        "alt": "Session overview: Building the Memory Layer for AI Agents",
+        "alt": "Session artwork: Building the Memory Layer for AI Agents, Shashank Chinchli, Bangalore YugabyteDB User Group, Bengaluru",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
@@ -238,7 +238,7 @@
       "thumbnail": {
         "src": "/img/events/c066c51f83c2.svg",
         "source": "https://www.linkedin.com/posts/kayleefung_gitlab-gitlabduo-awsbedrock-activity-7472112757203599360-ry1J",
-        "alt": "Session overview: GitLab Duo Agent Platform × Amazon Bedrock workshop",
+        "alt": "Session artwork: GitLab Duo Agent Platform × Amazon Bedrock workshop, Shashank Chinchli, GitLab technical workshops, Mumbai",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
@@ -332,7 +332,7 @@
       "thumbnail": {
         "src": "/img/events/905774fc2d22.svg",
         "source": "https://www.meetup.com/aws-user-group-bhopal/events/314584960/",
-        "alt": "Session overview: Building Production-Ready GenAI Apps using Amazon Bedrock",
+        "alt": "Session artwork: Building Production-Ready GenAI Apps using Amazon Bedrock, Shashank Chinchli, AWS User Group Bhopal",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
@@ -524,7 +524,7 @@
       "thumbnail": {
         "src": "/img/events/f36b2afee513.svg",
         "source": "https://aws-community-day-rose.vercel.app/",
-        "alt": "Session overview: From Chatbots to Coworkers: Building Real AI Agents with Amazon",
+        "alt": "Session artwork: From Chatbots to Coworkers: Building Real AI Agents with Amazon, Shashank Chinchli, AWS Cloud Club CHARUSAT",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
@@ -584,7 +584,7 @@
         "src": "/img/charusat/endowment-teaching.webp",
         "caption": "Teaching and architecture discussions · CHARUSAT",
         "source": "https://www.linkedin.com/posts/dr-sanket-suthar_aws-awsacademy-awscertified-activity-7408790228334993408-FYAG",
-        "alt": "Teaching and architecture discussions · CHARUSAT",
+        "alt": "Shashank Chinchli’s cloud, security and AI teaching program at CHARUSAT, Changa, December 2025",
         "kind": "event-photo"
       }
     },
@@ -630,7 +630,7 @@
       "thumbnail": {
         "src": "/img/events/29af1a061bf6.svg",
         "source": "https://www.meetup.com/women-awsugnepal/events/312206661/",
-        "alt": "Session overview: Building Chatbots with Amazon Bedrock Knowledge Bases and Agents",
+        "alt": "Session artwork: Building Chatbots with Amazon Bedrock Knowledge Bases and Agents, Shashank Chinchli, AWS UG Women in Tech Nepal, Kathmandu",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
@@ -750,7 +750,7 @@
         "src": "/img/aws-pune/workshop-speakers.webp",
         "caption": "Workshop co-leads · Shashank Chinchli and Deepayan Pandharkar",
         "source": "https://www.instagram.com/p/DO47QHKiVpN/",
-        "alt": "Shashank Chinchli and Deepayan Pandharkar leading the Amazon Bedrock workshop",
+        "alt": "Shashank Chinchli and Deepayan Pandharkar leading the Amazon Bedrock agents workshop at AWS Community Day Pune 2025",
         "kind": "event-photo"
       }
     },
@@ -784,7 +784,7 @@
       "thumbnail": {
         "src": "/img/events/video-BY4YlxhSKr8.jpg",
         "source": "https://www.youtube.com/watch?v=BY4YlxhSKr8",
-        "alt": "Recording thumbnail: A beginners guide to Amazon Bedrock, Amazon Bedrock Knowledge Bases, Guardrails and Security",
+        "alt": "Recording of Shashank Chinchli’s session: A beginners guide to Amazon Bedrock, Amazon Bedrock Knowledge Bases, Guardrails and Security, BeSA Cloud Academy",
         "caption": "Thumbnail from the linked recording",
         "kind": "recording"
       }
@@ -980,7 +980,7 @@
         "src": "/img/community/hyderabad-2023.webp",
         "caption": "Speaker recap · AWS Community Day Hyderabad 2023",
         "source": "https://www.linkedin.com/posts/shashankk_aws-awscommunity-awsugindia-activity-7043457420794179584-OPFC",
-        "alt": "Photo collage from Shashank’s AWS Community Day Hyderabad 2023 recap",
+        "alt": "Photo collage of the cloud security talk by Shashank Chinchli at AWS Community Day Hyderabad 2023",
         "kind": "event-photo"
       }
     },
@@ -1047,13 +1047,13 @@
         "src": "/img/community/mumbai-security-studio-2023.webp",
         "caption": "Raise Your Security Posture · studio photo shared by Sanchit Jain",
         "source": "https://www.linkedin.com/feed/update/urn:li:activity:7040193603586994176/",
-        "alt": "Studio photograph shared for Shashank’s Overview of Security on the Cloud session",
+        "alt": "Studio photograph shared for Shashank Chinchli’s Overview of Security on the Cloud session, AWS User Group Mumbai, online",
         "kind": "event-photo"
       }
     },
     {
       "date": "2026-11-28",
-      "title": "Transit Gateway, Direct Connect & EC2 — SAA-C03 Week 3",
+      "title": "Transit Gateway, Direct Connect & EC2 (SAA-C03 Week 3)",
       "category": "Community learning",
       "role": "Presenter & mentor",
       "body": "Free AWS User Group Indore session connecting multi-VPC and hybrid networking to EC2 workload and purchasing choices.",
@@ -1584,7 +1584,7 @@
       "thumbnail": {
         "src": "/img/events/d38c298aee96.svg",
         "source": "/portfolio/#also",
-        "alt": "Session overview: Additional AWS sessions",
+        "alt": "Session artwork: Additional AWS sessions, Shashank Chinchli, AWS Summits & workshops",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
@@ -1619,7 +1619,7 @@
       "thumbnail": {
         "src": "/img/events/b2601dcd946b.svg",
         "source": "/portfolio/#also",
-        "alt": "Session overview: AWS Cloud Club CHARUSAT Infrastructure Camp",
+        "alt": "Session artwork: AWS Cloud Club CHARUSAT Infrastructure Camp, Shashank Chinchli, CHARUSAT student community",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
@@ -1710,14 +1710,14 @@
       "thumbnail": {
         "src": "/img/events/bed90055ea49.svg",
         "source": "/portfolio/#also",
-        "alt": "Session overview: AWS Community Day Nashik",
+        "alt": "Session artwork: AWS Community Day Nashik, Shashank Chinchli, AWS User Group Nashik",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       }
     },
     {
       "date": "2026-11-21",
-      "title": "VPC networking — SAA-C03 Week 2",
+      "title": "VPC networking (SAA-C03 Week 2)",
       "category": "Community learning",
       "role": "Presenter & mentor",
       "body": "AWS User Group Indore bootcamp lesson covering subnets, route tables, NAT, and security groups.",
@@ -1938,7 +1938,7 @@
       "thumbnail": {
         "src": "/img/events/5e9c0e75bd61.svg",
         "source": "https://www.meetup.com/aws-user-group-indore/events/314696650/",
-        "alt": "Session overview: Building and securing OpenClaw on AWS",
+        "alt": "Session artwork: Building and securing OpenClaw on AWS, Shashank Chinchli, AWS User Group Indore",
         "caption": "Session overview · Shashank Chinchli portfolio",
         "kind": "summary"
       },
@@ -2411,7 +2411,7 @@
       "thumbnail": {
         "src": "/img/events/east-point-ai-enablement.svg",
         "source": "https://www.linkedin.com/posts/shashankk_ai-womenintech-techempowerment-activity-7272654048174972928-Qrj6",
-        "alt": "Graphic overview of AI enablement topics taught at East Point College",
+        "alt": "Overview of the Amazon Bedrock and Amazon Q topics Shashank Chinchli taught at East Point College, Bengaluru",
         "caption": "AI enablement program overview",
         "kind": "generated"
       },

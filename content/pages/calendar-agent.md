@@ -1,5 +1,5 @@
 ---
-title: Strands Calendar Agent — Typed Tools and Booking Rules
+title: Strands Calendar Agent: Typed Tools and Booking Rules
 description: Shashank Chinchli’s TypeScript calendar agent combines Strands Agents, Amazon Bedrock and SQLite with typed tools, conflict checks and confirmed deletion.
 date: 2026-11-29
 slug: calendar-agent
