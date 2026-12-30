@@ -42,9 +42,6 @@ p{margin:0 0 1rem}
 .role{font-size:clamp(1.1rem,2.4vw,1.4rem);color:var(--muted);margin-bottom:1rem}
 .role strong{color:var(--text)}
 .lede{font-size:1.06rem;color:var(--muted);max-width:62ch}
-.highlights{list-style:none;padding:0;margin:0 0 1.5rem;display:grid;gap:8px}
-.highlights li{position:relative;padding-left:24px;color:var(--text)}
-.highlights li::before{content:"";position:absolute;left:0;top:.6em;width:10px;height:10px;border-radius:3px;background:var(--accent)}
 .cta-row{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:1.2rem}
 .btn{display:inline-flex;align-items:center;gap:8px;padding:11px 18px;border-radius:10px;font-weight:700;text-decoration:none;background:linear-gradient(135deg,#f8cfb0,#e48f68);color:var(--on-accent);border:1px solid transparent}
 .btn:hover{color:var(--on-accent);filter:brightness(1.06)}
@@ -60,12 +57,6 @@ p{margin:0 0 1rem}
 /* Finder */
 .finder{padding:40px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--bg2)}
 .finder-h{font-size:1.4rem;margin-bottom:1rem}
-.jumps{display:grid;grid-template-columns:repeat(auto-fill,minmax(170px,1fr));gap:12px;margin-bottom:1.4rem}
-.jump{display:flex;flex-direction:column;gap:2px;padding:14px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface);text-decoration:none;color:var(--text)}
-.jump:hover{border-color:var(--accent);color:var(--text)}
-.jump strong{font-size:1.6rem;color:var(--accent);line-height:1.1}
-.jump-t{font-weight:700}
-.jump-s{font-size:.82rem;color:var(--soft);line-height:1.4}
 .filters input{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--surface);color:var(--text);font:inherit}
 .filters input::placeholder{color:var(--soft)}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
@@ -84,7 +75,6 @@ html:not(.js) .filters{display:none}
 .xp-grid,.cred-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}
 .xp,.cred{padding:20px;border:1px solid var(--line);border-radius:var(--r);background:var(--surface)}
 .xp p,.cred p{color:var(--muted);margin-bottom:.6rem}
-.xp-tags{font-size:.82rem;color:var(--soft)!important;margin:0!important}
 .timeline{list-style:none;margin:0;padding:0 0 0 22px;border-left:2px solid var(--line);display:grid;gap:22px}
 .timeline li{position:relative}
 .timeline li::before{content:"";position:absolute;left:-30px;top:.35em;width:14px;height:14px;border-radius:50%;background:var(--bg2);border:3px solid var(--accent)}

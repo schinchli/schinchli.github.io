@@ -47,13 +47,13 @@ def entry(record):
     if not re.fullmatch(r'<span class="status (merged|open)">(Merged|Open)</span> · Contributor', role):
         role = esc(role)
     links = ''.join(f'<a href="{esc(url, quote=True)}">{esc(label)}</a>' for url, label in record['links'])
-    fields = [("Event", record.get('event')), ("Host", record['host'] if record.get('event') else None), ("Where", record.get('location')), ("Time", record.get('time')), ("Topic", record.get('topic')), ("Recording channel", record.get('recordingChannel'))]
+    fields = [("Event", record.get('event') if record.get('event') != record['title'] else None), ("Topic", record.get('topic')), ("Recording channel", record.get('recordingChannel'))]
     collaboration = record.get('collaboration')
     if collaboration:
         fields.append((collaboration['label'], ', '.join(collaboration['names'])))
     facts = '<dl class="event-facts">' + ''.join(f'<div><dt>{esc(label)}</dt><dd>{esc(value)}</dd></div>' for label, value in fields if value) + '</dl>' if record.get('event') else ''
     learning = ''.join('<div class="session-learning"><h5>'+esc(label)+'</h5><ul>'+''.join('<li>'+esc(v)+'</li>' for v in record.get(key,[]))+'</ul></div>' for key,label in [('concepts','Concepts presented'),('demonstrations','Walkthroughs & scenarios')] if record.get(key))
-    if learning: learning += '<p class="byline">'+esc(record['contentEvidence'])+'</p>'
+    
     photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["src"],quote=True)}"><img src="{esc(p["src"],quote=True)}"{dims(p["src"])} loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in record.get('photos', [])) + '</div>' if record.get('photos') else ''
     mentions = '<details class="session-evidence"><summary>Mentions &amp; community feedback</summary><ul>' + ''.join(f'<li><span class="evidence-kind">{esc(m["kind"])}</span><a href="{esc(m["url"],quote=True)}">{esc(m["author"])}</a><p>{esc(m["body"])}</p></li>' for m in record.get('mentions',[])) + '</ul></details>' if record.get('mentions') else ''
     if record['tab'] in ('speaking','leadership'):
@@ -74,7 +74,7 @@ def entry(record):
         reader_link = f'<a class="event-reader-link" href="{esc(action["url"],quote=True)}">{esc(action["label"])}</a>'
         expanded = f'<div class="event-expanded"><p class="event-role">{role}</p><p>{esc(record["body"])}</p>{facts}{learning}{additional_photos}{mentions}<div class="event-actions">{reader_link}<div class="links">{links}</div></div></div>'
         column = 'col-md-9' if media else 'col-12'
-        return f'''<article class="timeline-entry event-card" data-ecosystems="{ecosystems}"><div class="row g-0">{media}<div class="{column}"><div class="entry-main"><span class="timeline-category">{esc(record['category'])}</span><h4>{title_html}</h4>{metadata}<p class="event-card-intro">{esc(record['intro'])}</p><details class="contribution-detail"><summary>Know more</summary>{expanded}</details></div></div></div></article>'''
+        return f'''<article class="timeline-entry event-card" data-ecosystems="{ecosystems}"><div class="row g-0">{media}<div class="{column}"><div class="entry-main"><span class="timeline-category">{esc(record['category'])}</span><h4>{title_html}</h4>{metadata}<details class="contribution-detail"><summary>Know more</summary>{expanded}</details></div></div></div></article>'''
     context = record.get('summary') or re.split(r'(?<=[.!?])\s+', record['body'])[0]
     if len(context) > 150:
         context = context[:147].rsplit(' ',1)[0].rstrip(' ,;:') + '…'

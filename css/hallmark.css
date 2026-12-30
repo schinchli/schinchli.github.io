@@ -74,11 +74,11 @@ h1 span, .hero h1 span, .timeline h3 span { color: inherit; }
 .hero { background: radial-gradient(60rem 26rem at 88% -25%, color-mix(in srgb, var(--hm-wash) 85%, transparent), transparent 70%), var(--hm-paper-2); border-bottom: 1px solid var(--hm-line); color: var(--hm-ink); }
 .hero::before, .hero::after { display: none; }
 .block.alt, .sec.alt, .finder, .contact, .public-work { background: var(--hm-paper-2); }
-.card, .widget, .project-card, .xp, .cred, .jump, .hc, .contribution-card, .proof-metrics > a {
+.card, .widget, .project-card, .xp, .cred, .hc, .contribution-card, .proof-metrics > a {
   background: var(--hm-raised); border: 1px solid var(--hm-line); border-radius: var(--hm-radius); box-shadow: none;
 }
 .card::before { display: none; }
-.card:hover, .project-card:hover, .hc:hover, .jump:hover, .contribution-card:hover { border-color: var(--hm-accent); box-shadow: none; }
+.card:hover, .project-card:hover, .hc:hover, .contribution-card:hover { border-color: var(--hm-accent); box-shadow: none; }
 a.card:hover, .hc:hover { transform: none; }
 .panel { background: var(--hm-raised-2); border: 1px solid var(--hm-line); box-shadow: none; color: var(--hm-ink); }
 .panel h2 { color: var(--hm-ink); }
@@ -134,7 +134,7 @@ a:active { color: var(--hm-accent); }
 .btn:focus-visible { outline-offset: 3px; }
 
 /* Figures line up. */
-.stat strong, .stat span, .jump strong, .filter-status, .year-count, .archive-count, .contribution-table, .contribution-table th, .proof-metrics strong, .status, .byline { font-variant-numeric: tabular-nums; }
+.stat strong, .stat span, .filter-status, .year-count, .archive-count, .contribution-table, .contribution-table th, .proof-metrics strong, .status, .byline { font-variant-numeric: tabular-nums; }
 
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }

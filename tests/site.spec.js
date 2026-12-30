@@ -7,8 +7,8 @@ test('page loads clean with key content', async ({ page }) => {
   await page.goto('/');
   await expect(page).toHaveTitle(/Shashank Chinchli/);
   await expect(page.locator('h1')).toContainText('production architecture');
-  await expect(page.locator('.portrait figcaption')).toHaveText('Shashank Chinchli');
-  await expect(page.locator('.highlights')).toContainText('GitLab');
+  await expect(page.locator('.hero-name')).toHaveText('Shashank Chinchli');
+  await expect(page.locator('.hero-title')).toContainText('GitLab');
   await expect(page.locator('#expertise')).toContainText('Technical GTM');
   for (const id of ['#writing', '#talks', '#videos', '#open-source', '#community']) {
     await expect(page.locator(`${id} .hc`).first()).toBeVisible();
@@ -87,7 +87,7 @@ test('portfolio keeps experience, mentoring and speaking, and leaves the rest to
   page.on('pageerror', e => errors.push(e.message));
   await page.goto('/portfolio/');
   await expect(page.locator('main > section')).toHaveCount(5);
-  await expect(page.locator('#experience')).toContainText('AWS Solutions Architect');
+  await expect(page.locator('#experience')).toContainText('Solutions Architect (GTM), AWS');
   await expect(page.locator('#also')).toBeVisible();
   for (const h of await page.$$eval('a[href^="#"]', a => a.map(x => x.getAttribute('href')))) expect(await page.locator(h).count(), h).toBe(1);
   expect(errors).toEqual([]);
@@ -168,8 +168,8 @@ test('static files and internal links resolve', async ({ page, request }) => {
 
 test('hero shows the Golden Jacket persona, AWS badges and no résumé', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.highlights')).toContainText('AWS Golden Jacket · 14 AWS Certifications Earned');
-  await expect(page.locator('#h-credentials')).toHaveText('14 AWS certifications earned');
+  await expect(page.locator('.hero .lede')).toContainText('AWS Golden Jacket · 14 AWS Certifications');
+  await expect(page.locator('#h-credentials')).toHaveText('14 AWS certifications earned · AWS Golden Jacket holder');
   await expect(page.locator('.cert-wall img')).toHaveCount(14);
   await expect(page.locator('#follow a[rel~="me"]')).toHaveCount(8);
   await expect(page.locator('.topnav-follow')).toHaveAttribute('href', '#follow');

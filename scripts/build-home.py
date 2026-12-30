@@ -134,7 +134,7 @@ articles.sort(key=lambda a: a['date'], reverse=True)
 image_hosts: set[str] = set()
 
 
-def card(*, title, url, image, alt, meta, body, cta, topic, badge='', fallback_kicker='Shashank Chinchli', extra_class='', second=None):
+def card(*, title, url, image, alt, meta, body, cta, topic, badge='', fallback_kicker='Shashank Chinchli', extra_class='', second=None, show_body=False):
     fallback = cover(title, fallback_kicker)
     if not image:
         image, alt = fallback, f'Cover artwork for {title}'
@@ -150,7 +150,7 @@ def card(*, title, url, image, alt, meta, body, cta, topic, badge='', fallback_k
             f'<img src="{e(image)}" data-fallback="{e(fallback)}" alt="{e(alt)}" width="480" height="270" loading="lazy" decoding="async" referrerpolicy="no-referrer">{second_html}</a>'
             f'<div class="hc-body"><p class="hc-meta">{meta}{badge_html}</p>'
             f'<h3><a href="{e(url)}">{e(title)}</a></h3>'
-            + (f'<p class="hc-text">{e(body)}</p>' if body else '') +
+            + (f'<p class="hc-text">{e(body)}</p>' if show_body and body else '') +
             f'<a class="hc-cta" href="{e(url)}">{e(cta)} <span aria-hidden="true">↗</span></a></div></article>')
 
 
@@ -174,10 +174,10 @@ recap_places = ''.join(f'<li><strong>{n}</strong> {p}</li>' for p in PLACES if (
 recap_cards = ''.join(
     f'<li data-topics="{topics(r["title"], r.get("topic", ""), r.get("body", ""), r.get("host", ""))}"><a class="yr-card" href="{e(r["readerLink"]["url"])}"><img src="{e(r["thumbnail"]["src"])}" alt="{e(r["thumbnail"]["alt"])}" width="480" height="270" loading="lazy" decoding="async">'
     f'<span class="yr-meta"><time datetime="{e(r["date"])}">{nice_date(r["date"])}</time> · {recap_place[r["title"]]}</span>'
-    f'<strong class="yr-title">{e(r["title"])}</strong><span class="yr-event">{e(r["role"])} · {e(r["event"] if r["event"] != r["title"] else r["host"])}</span></a></li>' for r in recap)
+    f'<strong class="yr-title">{e(r["title"])}</strong><span class="yr-event">{e(r["event"] if r["event"] != r["title"] else r["host"])}</span></a></li>' for r in recap)
 
 
-def record_card(r, cta=None, badge=None):
+def record_card(r, cta=None, badge=None, show_body=False):
     thumb = r.get('thumbnail') or {}
     where = ', '.join(x for x in [r.get('host', ''), r.get('location', '')] if x)
     upcoming = r['date'] > TODAY
@@ -187,7 +187,7 @@ def record_card(r, cta=None, badge=None):
         body=r.get('intro') or r.get('body', ''), cta=cta or r['readerLink'].get('label', 'Explore'),
         badge=badge or ('Upcoming' if upcoming else r.get('role', '')),
         topic=topics(r['title'], r.get('topic', ''), r.get('body', ''), r.get('host', '')),
-        fallback_kicker=r.get('host') or 'Session', second=r.get('cardPhoto'))
+        fallback_kicker=r.get('host') or 'Session', second=r.get('cardPhoto'), show_body=show_body)
 
 
 talk_cards = ''.join(record_card(r) for r in talks if r not in recap)  # the 2026 recap already shows those
@@ -195,7 +195,7 @@ talk_cards = ''.join(record_card(r) for r in talks if r not in recap)  # the 202
 # Community leadership
 leaders = sorted([r for r in records if r['tab'] == 'leadership'], key=lambda r: r['date'], reverse=True)
 weeks = sorted((r for r in leaders if 'SAA-C03 Week' in r['title']), key=lambda r: r['date'])
-community_cards = ''.join(record_card(r) for r in leaders if r not in weeks)
+community_cards = ''.join(record_card(r, show_body=True) for r in leaders if r not in weeks)
 week_pills = ''.join(f'<a class="pill" href="{e(r["readerLink"]["url"])}">{e(r["title"].removeprefix("SAA-C03 "))}</a>' for r in weeks)
 
 # Videos: long-form first, Shorts in their own tab
@@ -278,25 +278,15 @@ NAV = [('built', 'Built'), ('expertise', 'Practice'), ('experience', 'Experience
 follow_links = ''.join(f'<a href="{e(s["url"])}" rel="me" aria-label="{e(s["name"])} ({e(s["handle"])})">{e(s["name"])}</a>' for s in home['social'])
 nav_links = ''.join(f'<a href="#{i}">{l}</a>' for i, l in NAV)
 
-jump = [
-    ('writing', counts['articles'], 'Articles & blog posts', 'AWS Machine Learning Blog, Builder Center and more'),
-    ('speaking', counts['talks'], 'Talks & workshops', 'AWS Summits, Community Days, user groups, webcasts'),
-    ('videos', counts['videos'], 'Videos & tutorials', 'Tutorials on Mr Cloud Architect and event recordings'),
-    ('open-source', counts['code'], 'Open source contributions', 'Strands Agents and GitLab'),
-    ('community', counts['community'], 'Community leadership', 'AWS User Group Indore and the free SAA-C03 bootcamp'),
-    ('experience', len(home['experience']), 'Experience', 'GitLab, Amazon Web Services and KPMG India'),
-]
-jump_html = ''.join(f'<a class="jump" href="#{i}"><strong>{n}</strong><span class="jump-t">{e(t)}</span><span class="jump-s">{e(s)}</span></a>' for i, n, t, s in jump)
 chips = '<button type="button" class="chip is-on" data-topic="">All</button>' + ''.join(
     f'<button type="button" class="chip" data-topic="{k}">{e(v)}</button>' for k, v in TOPIC_LABELS.items())
 
-highlights = ''.join(f'<li>{e(h)}</li>' for h in home['highlights'])
-proof = [('14+', 'Years in enterprise cloud, security & technical GTM', 'experience'),
-         (str(counts['talks']), 'Talks & workshops at AWS Summits, DevFest & Community Days', 'speaking'),
-         (str(counts['merged']), 'Upstream contributions merged into GitLab & Strands Agents', 'open-source'),
-         (str(counts['articles']), 'Published guides, incl. AWS Machine Learning Blog & Builder Center', 'writing')]
+proof = [('14+', 'Years Experience', 'experience'),
+         (str(counts['talks']), 'Talks & Workshops', 'speaking'),
+         (str(counts['merged']), 'Upstream PRs/MRs', 'open-source'),
+         (str(counts['articles']), 'Published Guides', 'writing')]
 proof_html = ''.join(f'<div><dt>{e(n)}</dt><dd><a href="#{i}">{e(t)}</a></dd></div>' for n, t, i in proof)
-expertise = ''.join(f'<article class="xp"><h3>{e(x["title"])}</h3><p>{e(x["body"])}</p><p class="xp-tags">{e(x["tags"])}</p></article>' for x in home['expertise'])
+expertise = ''.join(f'<article class="xp"><h3>{e(x["title"])}</h3><p>{e(x["body"])}</p></article>' for x in home['expertise'])
 timeline = ''.join(f'<li><p class="tl-when">{e(x["period"])}</p><h3>{e(x["role"])}, <span>{e(x["org"])}</span></h3><p>{e(x["body"])}</p></li>' for x in home['experience'])
 creds = ''.join(f'<article class="cred"><h3>{e(c["title"])}</h3><p>{e(c["body"])}</p></article>' for c in home['credentials'])
 playlists = ''.join(f'<a class="pill" href="{e(p["url"])}">{e(p["title"])}</a>' for p in home['playlists'])
@@ -307,7 +297,8 @@ yt = next(s for s in home['social'] if s['icon'] == 'youtube')
 def section(sid, eyebrow, title, intro, cards, more=None, limit=6, alt=False, extra='', panels=''):
     more_html = f'<p class="sec-more"><a href="{e(more[0])}">{e(more[1])} <span aria-hidden="true">↗</span></a></p>' if more else ''
     return (f'<section id="{sid}" class="sec{" alt" if alt else ""}" aria-labelledby="h-{sid}"><div class="wrap">'
-            f'{"<span id=\"articles\"></span>" if sid == "writing" else ""}<p class="kicker">{e(eyebrow.title() if eyebrow.isupper() else eyebrow)}</p><h2 id="h-{sid}">{title}</h2><p class="sec-intro">{intro}</p>{extra}'
+            f'{"<span id=\"articles\"></span>" if sid == "writing" else ""}<p class="kicker">{e(eyebrow.title() if eyebrow.isupper() else eyebrow)}</p><h2 id="h-{sid}">{title}</h2>'
+            + (f'<p class="sec-intro">{intro}</p>' if intro else '') + extra
             + (panels or (f'<div class="hc-grid" data-limit="{limit}">{cards}</div>'
             f'<button type="button" class="show-more" hidden>Show all</button>'
             f'<p class="empty" hidden>Nothing here matches that filter.</p>')) + f'{more_html}</div></section>')
@@ -315,16 +306,16 @@ def section(sid, eyebrow, title, intro, cards, more=None, limit=6, alt=False, ex
 
 SECTIONS = {
     'articles': section('writing', 'Writing', 'Guides on architecture, security and certification',
-            'Published on the AWS Machine Learning Blog, AWS Builder Center, AWS in Plain English, LinkedIn and this site.',
+            '',
             article_cards, more=('/blog/', 'Browse the full blog'), limit=6, alt=True),
     'talks': section('talks', 'Speaking archive', 'Earlier and online sessions',
-            'Workshops and talks for user groups, universities and Community Days in India and Nepal. Each links to its event page, recording or organizer post.',
+            '',
             talk_cards, more=('/community/#speaker', 'Full speaking archive with sources'), limit=6),
     'videos': section('videos', 'Teaching', 'AWS architecture, explained on video',
-            f'Free AWS tutorials on <a href="{e(yt["url"])}">Mr Cloud Architect ({e(yt["handle"])})</a>, event recordings published by the organisers, and reels and carousels on <a href="{e(insta["url"])}">Instagram ({e(insta["handle"])})</a>.',
+            f'Free AWS tutorials on <a href="{e(yt["url"])}">Mr Cloud Architect ({e(yt["handle"])})</a>, event recordings, and reels on <a href="{e(insta["url"])}">Instagram ({e(insta["handle"])})</a>.',
             video_cards, limit=6, panels=video_panels, alt=True, extra=f'<div class="pills" aria-label="YouTube playlists"><span>Playlists:</span>{playlists}</div>'),
     'open-source': section('open-source', 'Open source', 'Upstream fixes, accepted by maintainers',
-            'Merged into GitLab and Strands Agents. Each card links to the pull request or merge request.',
+            '',
             code_cards, more=('https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aschinchli', 'All merged pull requests on GitHub'), limit=6),
     'community': section('community', 'Community leadership', 'Leading AWS User Group Indore',
             'I co-lead the group, which we relaunched in May 2026. Our free seven-week SAA-C03 bootcamp runs on Saturdays, 14 November 2026 to 2 January 2027.',
@@ -352,26 +343,23 @@ def tile(kind, title, body, tags, url, cta, cls=''):
 
 
 path = proj['AWS Solutions Architect learning path']
-sow, cal, k8s, ug = proj['AWS SOW Validator'], proj['Strands Calendar Agent'], proj['learnk8s: animated Kubernetes labs'], proj['AWS User Group Indore website']
+sow, cal, k8s = proj['AWS SOW Validator'], proj['Strands Calendar Agent'], proj['learnk8s']
 built_html = (
     '<section id="built" class="sec built" aria-labelledby="h-built"><div class="wrap">'
     '<p class="kicker">Proof of Execution</p><h2 id="h-built">Reference architectures, upstream code &amp; GTM assets</h2>'
-    '<p class="sec-intro">Strategy has to survive contact with production. These public implementations, upstream fixes, and labs demonstrate how I de-risk customer architectures.</p>'
+    '<p class="sec-intro">Public implementations and labs that show how I de-risk customer architectures.</p>'
     '<div class="bento">'
-    f'<article class="tile tile-merged"><p class="tile-k">Merged upstream</p><p class="tile-num">{counts["merged"]}</p>'
-    '<h3>Contributions merged into Strands Agents and GitLab</h3>'
-    '<p>Fixes, documentation and samples accepted by the maintainers of the Strands Agents SDK and of GitLab itself.</p>'
+    f'<article class="tile tile-merged"><p class="tile-k">Open source</p><p class="tile-num">{counts["merged"]}</p>'
+    '<h3>Merged Upstream PRs/MRs</h3>'
+    '<p>Fixes and samples merged into gitlab-org/gitlab and strands-agents.</p>'
     f'<ul class="tile-list" aria-label="Merged contributions by repository">{repo_rows}</ul>'
     '<p class="tile-links"><a class="tile-cta" href="https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aschinchli">Merged pull requests <span aria-hidden="true">↗</span></a>'
     '<a class="tile-cta" href="https://gitlab.com/gitlab-org/gitlab/-/merge_requests?scope=all&amp;state=merged&amp;author_username=hey.shashank">GitLab merge requests <span aria-hidden="true">↗</span></a></p></article>'
     + tile('Pre-sales governance', sow['title'], sow['body'], sow['label'], sow['url'], 'Read the design')
     + tile('Reference implementation', cal['title'], cal['body'], cal['label'], cal['url'], 'Read the design')
-    + tile('Community platform', 'AWS User Group Indore and its SAA-C03 bootcamp',
-           'I built and maintain the group’s website, and co-run its free seven-week Solutions Architect Associate bootcamp.',
-           'Web · YouTube · Meetup', ug['url'], 'Visit the site')
-    + tile('Learning lab', 'learnk8s: animated Kubernetes labs', k8s['body'], k8s['label'], k8s['url'], 'Open the labs')
-    + tile('Teaching channel', 'Mr Cloud Architect on YouTube',
-           'Free AWS tutorials I script, record and publish.',
+    + tile('Learning lab', k8s['title'], k8s['body'], k8s['label'], k8s['url'], 'Open the labs')
+    + tile('Teaching channel', 'Mr Cloud Architect',
+           'Free AWS architecture tutorials on YouTube.',
            'YouTube · Instagram', yt['url'], 'Watch the channel')
     + tile('Learning path', path['title'], path['body'], path['label'], path['url'], 'Start learning')
     + '</div></div></section>')
@@ -540,13 +528,13 @@ html = f'''<!doctype html>
 <main id="main">
 <section id="about" class="hero" aria-labelledby="h-name">{cert_wall}<div class="wrap hero-in">
 <div class="hero-copy">
-<p class="hero-title">Senior Solutions Architect · Enterprise DevSecOps, Cloud &amp; GenAI · Bengaluru, India</p>
-<h1 id="h-name">I help enterprise leaders turn cloud, security and generative AI strategy into production architecture.</h1>
-<p class="lede">14+ years partnering with CTOs, engineering leaders, and Cloud Centers of Excellence across India &amp; ASEAN to accelerate DevSecOps adoption, govern agentic AI, and move architectures from discovery to delivery.</p>
-<ul class="highlights" aria-label="Highlights">{highlights}</ul>
-<div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="#built">See Architecture &amp; GTM Work</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a></div>
+<p class="hero-name">Shashank Chinchli</p>
+<p class="hero-title">Senior Solutions Architect · GitLab · Ex-AWS</p>
+<h1 id="h-name">Turning cloud, security and generative AI strategy into production architecture.</h1>
+<p class="lede">{proof[0][0]} years advising enterprise leaders across India &amp; ASEAN. AWS Golden Jacket · {len(AWS_CERTS)} AWS Certifications · AI Community Builder.</p>
+<div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="#built">See My Work</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a></div>
 </div>
-<figure class="portrait"><img src="/img/shashank-chinchli.jpg" width="512" height="512" fetchpriority="high" alt="Portrait of Shashank Chinchli, Senior Solutions Architect at GitLab, Bengaluru, India"><figcaption>Shashank Chinchli</figcaption></figure>
+<figure class="portrait"><img src="/img/shashank-chinchli.jpg" width="512" height="512" fetchpriority="high" alt="Portrait of Shashank Chinchli, Senior Solutions Architect at GitLab, Bengaluru, India"></figure>
 </div>
 <div class="wrap"><dl class="proof" aria-label="At a glance">{proof_html}</dl></div>
 </section>
@@ -559,23 +547,22 @@ html = f'''<!doctype html>
 
 <section class="finder" aria-labelledby="h-finder"><div class="wrap">
 <p class="kicker">The full record</p><h2 id="h-finder" class="finder-h">Talks, writing, code and community</h2>
-<div class="jumps">{jump_html}</div>
-<div class="filters" role="search"><label class="sr-only" for="q">Search all contributions</label><input id="q" type="search" placeholder="Search talks, articles, videos and code (e.g. Bedrock, security, Indore)" autocomplete="off">
+<div class="filters" role="search"><label class="sr-only" for="q">Search all contributions</label><input id="q" type="search" placeholder="Search talks, articles, videos and code (e.g. Bedrock, security)" autocomplete="off">
 <div class="chips" role="group" aria-label="Filter by topic">{chips}</div><p id="filter-status" class="filter-status" role="status" aria-live="polite"></p></div>
 </div></section>
 
-<section id="speaking" class="sec alt" aria-labelledby="h-talks-2026"><div class="wrap"><span id="talks-2026"></span><p class="kicker">Speaking</p><h2 id="h-talks-2026">On stage in 2026: {len(recap)} talks and workshops</h2><p class="sec-intro">AWS Summits, DevFest, Community Days and user groups where I presented, co-led or co-hosted in person.</p><ul class="yr-places" aria-label="Sessions by location">{recap_places}</ul><ol class="yr-grid">{recap_cards}</ol></div></section>
+<section id="speaking" class="sec alt" aria-labelledby="h-talks-2026"><div class="wrap"><span id="talks-2026"></span><p class="kicker">Speaking</p><h2 id="h-talks-2026">On stage in 2026: {len(recap)} talks and workshops</h2><ul class="yr-places" aria-label="Sessions by location">{recap_places}</ul><ol class="yr-grid">{recap_cards}</ol></div></section>
 
 {SECTIONS["talks"]}
 {SECTIONS["articles"]}
 {SECTIONS["open-source"]}
 {SECTIONS["community"]}
 
-<section id="credentials" class="sec" aria-labelledby="h-credentials"><div class="wrap"><p class="kicker">Credentials</p><h2 id="h-credentials">{len(AWS_CERTS)} AWS certifications earned</h2><p class="sec-intro">AWS Golden Jacket holder. Each badge shows its issue date and current validity on <a href="https://www.credly.com/users/shashank-chinchli">Credly</a>.</p><div class="cred-grid">{creds}</div></div></section>
+<section id="credentials" class="sec" aria-labelledby="h-credentials"><div class="wrap"><p class="kicker">Credentials</p><h2 id="h-credentials">{len(AWS_CERTS)} AWS certifications earned&nbsp;· AWS Golden Jacket holder</h2><p class="sec-intro">Issue dates and current validity are on <a href="https://www.credly.com/users/shashank-chinchli">Credly</a>.</p><div class="cred-grid">{creds}</div></div></section>
 
 {SECTIONS["videos"]}
 
-<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><p class="kicker">Contact</p><h2 id="h-contact">Partner on architecture, technical GTM, speaking or mentorship</h2><p class="sec-intro">Reach out on LinkedIn for senior SA roles, executive architecture reviews, and workshops, or book a 1:1 on Topmate for AWS certification roadmaps and career mentorship.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div></div></section>
+<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><p class="kicker">Contact</p><h2 id="h-contact">Let's connect.</h2><p class="sec-intro">Architecture reviews, speaking or senior SA roles: message me on LinkedIn. AWS certifications and career mentorship: book a 1:1 on Topmate.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div></div></section>
 </main>
 <footer class="foot"><div class="wrap"><p id="follow" class="foot-follow"><span>Follow on socials</span>{follow_links}</p></div><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli. Views are my own and not of my employer. Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/community/?view=aws">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
 <script src="/js/home.js?v={asset_version('js/home.js')}" defer></script>

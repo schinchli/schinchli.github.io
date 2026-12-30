@@ -50,26 +50,18 @@
       "icon": "mentor"
     }
   ],
-  "highlights": [
-    "Senior Solutions Architect, GitLab · Ex-AWS Solutions Architect (GTM)",
-    "AWS Golden Jacket · 14 AWS Certifications Earned · AWS Community Builder (AI)",
-    "Co-Lead, AWS User Group Indore · Mentor & Conference Speaker"
-  ],
   "expertise": [
     {
-      "title": "Cloud & Platform Modernization",
-      "body": "Landing zones, Well-Architected governance and FinOps, so migrations land on platforms with clear ownership and predictable cost.",
-      "tags": "Well-Architected Governance · FinOps · Landing Zones"
+      "title": "Cloud Modernization",
+      "body": "Landing zones, Well-Architected governance and FinOps."
     },
     {
-      "title": "Enterprise DevSecOps & Compliance",
-      "body": "Security, compliance and GitOps built into the delivery workflow, so teams ship with controls auditors can trace.",
-      "tags": "GitLab Duo · Software Supply Chain Security · GitOps"
+      "title": "Enterprise DevSecOps",
+      "body": "GitLab Duo, supply chain security and GitOps compliance."
     },
     {
-      "title": "Production Generative & Agentic AI",
-      "body": "Guardrails, deterministic tools and evaluation that take agents from proof of concept to governed production use.",
-      "tags": "Guardrails · Deterministic Tooling · Eval & Observability"
+      "title": "Production Agentic AI",
+      "body": "Guardrails, deterministic tooling, eval and observability."
     }
   ],
   "experience": [
@@ -77,19 +69,19 @@
       "period": "Jan 2026 to present",
       "role": "Senior Solutions Architect",
       "org": "GitLab",
-      "body": "Lead executive discovery and solution architecture for enterprise DevSecOps across India and ASEAN. Work with CTOs, engineering leaders and Cloud Centers of Excellence to define reference architectures, govern AI in the software lifecycle and move GitLab Duo Agent Platform from evaluation to adoption, including joint workshops on Amazon Bedrock."
+      "body": "Enterprise DevSecOps and GitLab Duo Agent Platform GTM across India & ASEAN, including joint workshops with Amazon Bedrock."
     },
     {
       "period": "Jul 2022 to Jan 2026",
-      "role": "AWS Solutions Architect",
-      "org": "Amazon Web Services (GTM)",
-      "body": "Led technical discovery and architecture for enterprise customers in financial services, healthcare and technology. Turned Well-Architected reviews and migration assessments into cloud and AI/ML roadmaps, and enabled customer and partner teams as a Champion Authorized Instructor."
+      "role": "Solutions Architect (GTM)",
+      "org": "AWS",
+      "body": "Enterprise cloud, Well-Architected and GenAI/ML architecture across BFSI, healthcare and tech. Champion Authorized Instructor."
     },
     {
       "period": "Feb 2021 to Jul 2022",
       "role": "Manager, Cloud Security Architect",
       "org": "KPMG India",
-      "body": "Led cloud security architecture for global enterprise clients. Aligned security leaders and cloud governance teams on zero trust, identity and compliance automation across AWS, Azure and Google Cloud."
+      "body": "Multi-cloud zero trust, identity and compliance automation across AWS, Azure and GCP."
     }
   ],
   "education": "BTech, Information Technology, Gujarat University · Lean Six Sigma Green Belt",
@@ -104,7 +96,7 @@
     },
     {
       "title": "Recognition",
-      "body": "AWS Golden Jacket holder, AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"
+      "body": "AWS Community Builder (AI), AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"
     },
     {
       "title": "Other credentials",
@@ -113,34 +105,28 @@
   ],
   "projects": [
     {
-      "title": "AWS User Group Indore website",
-      "label": "Web · AWS community",
-      "url": "https://awsugindore.in",
-      "body": "The community site for AWS User Group Indore: event pages, the free seven-week SAA-C03 exam prep program and Meetup sign-up links. Built and maintained by me."
-    },
-    {
       "title": "AWS Solutions Architect learning path",
       "label": "CloudFormation · AWS CDK · Terraform",
       "url": "https://github.com/schinchli/How-to-Become-an-AWS-Solutions-Architect",
-      "body": "Four tested AWS labs paired with video sessions and handwritten notes, then generative and agentic AI. For the SAA-C03 exam, agentic AI architecture and AWS interview preparation."
+      "body": "Four hands-on labs, 15 videos and handwritten notes for SAA-C03 and agentic AI."
     },
     {
       "title": "AWS SOW Validator",
       "label": "Python · Amazon Bedrock AgentCore",
       "url": "/aws-sow-validator/",
-      "body": "A reference implementation that catches integration, pricing and architecture gaps before delivery. A Bedrock model reads the scope of work, then versioned rules check it."
+      "body": "Bedrock and versioned rules engine to catch scope, pricing and architecture gaps pre-delivery."
     },
     {
       "title": "Strands Calendar Agent",
       "label": "TypeScript · Strands Agents · SQLite",
       "url": "/calendar-agent/",
-      "body": "A deterministic safety pattern for agentic AI. Conflict checks run in code before any write, and a delete needs an explicit confirmation flag."
+      "body": "Deterministic safety pattern enforcing conflict checks and confirmation flags in code."
     },
     {
-      "title": "learnk8s: animated Kubernetes labs",
+      "title": "learnk8s",
       "label": "Kubernetes · Amazon EKS",
       "url": "https://schinchli.github.io/learnk8s/",
-      "body": "Animated, narrated Kubernetes labs from core concepts to production SRE scenarios."
+      "body": "Animated Kubernetes labs from core concepts to production SRE."
     }
   ],
   "videos": [
