@@ -22,21 +22,6 @@
     } else collapse.hide();
   });
 
-  // topic filter for talks. ponytail: keyword inference over entry text; add data-tags if topics get fuzzy.
-  var TOPICS = [['GenAI and agents', /bedrock|agent|genai|amazon q|duo|chatbot|memory layer|summarizer/i], ['Security', /security|zero trust|fortif/i], ['DevSecOps and Kubernetes', /gitops|gitlab|kubernetes|devsecops|duo/i]];
-  var rows = [].slice.call(document.querySelectorAll('#speaking .talk')), bar = document.getElementById('filters'), years = [].slice.call(document.querySelectorAll('#speaking .year:not(#also)'));
-  rows.forEach(function (r) { r._t = TOPICS.map(function (t, i) { return t[1].test(r.textContent) ? i : -1; }).filter(function (i) { return i >= 0; }); });
-  function show(i) {
-    rows.forEach(function (r) { r.hidden = i >= 0 && r._t.indexOf(i) < 0; });
-    years.forEach(function (y) { y.hidden = !y.querySelector('.talk:not([hidden])'); });
-    [].forEach.call(bar.children, function (b) { b.setAttribute('aria-pressed', String(+b.dataset.i === i)); });
-  }
-  [['All', -1, rows.length]].concat(TOPICS.map(function (t, i) { return [t[0], i, rows.filter(function (r) { return r._t.indexOf(i) >= 0; }).length]; })).forEach(function (d) {
-    var b = document.createElement('button'); b.type = 'button'; b.className = 'chip'; b.dataset.i = d[1];
-    b.innerHTML = d[0] + '<span class="n">' + d[2] + '</span>'; b.addEventListener('click', function () { show(d[1]); }); bar.appendChild(b);
-  });
-  show(-1);
-
   var navLinks = Array.from(nav.querySelectorAll('a.nav-link[href^="#"]'));
   function updateNavigation() {
     var current = null;
@@ -63,17 +48,4 @@
       var i = [].indexOf.call(el.parentNode.children, el); el.style.setProperty('--i', Math.min(i, 5)); el.classList.add('rv'); io.observe(el);
     });
   }
-  // tabs (Bootstrap): deep links like #videos open the right tab
-  var ids = ['articles', 'videos', 'open-source'];
-  function fromHash(first) {
-    var id = location.hash.slice(1);
-    var destination = document.getElementById(id);
-    var archive = destination && destination.closest('details');
-    if (archive) archive.open = true;
-    if (ids.indexOf(id) < 0) return;
-    bootstrap.Tab.getOrCreateInstance(document.getElementById('tab-' + id)).show();
-    document.getElementById('writing').scrollIntoView({ behavior: first ? 'instant' : 'smooth', block: 'start' });
-  }
-  fromHash(true); addEventListener('hashchange', function () { fromHash(false); });
-
 })();

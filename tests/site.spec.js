@@ -7,8 +7,8 @@ test('page loads clean with key content', async ({ page }) => {
   await page.goto('/');
   await expect(page).toHaveTitle(/Shashank Chinchli/);
   await expect(page.locator('h1')).toContainText('Shashank Chinchli');
-  await expect(page.locator('.role')).toContainText('GitLab');
-  await expect(page.locator('#expertise')).toContainText('Solutions engineering');
+  await expect(page.locator('.hero-title')).toContainText('GitLab');
+  await expect(page.locator('#expertise')).toContainText('solutions engineering');
   for (const id of ['#articles', '#talks', '#videos', '#open-source', '#community']) {
     await expect(page.locator(`${id} .hc`).first()).toBeVisible();
   }
@@ -19,7 +19,7 @@ test('every contribution card shows its image on the left of the title', async (
   await page.goto('/');
   const cards = page.locator('.hc:visible');
   expect(await cards.count()).toBeGreaterThan(20);
-  const [img, title] = await Promise.all([cards.first().locator('img').boundingBox(), cards.first().locator('h3').boundingBox()]);
+  const [img, title] = await Promise.all([cards.first().locator('img').first().boundingBox(), cards.first().locator('h3').boundingBox()]);
   expect(img.x).toBeLessThan(title.x);
   expect(await page.locator('.hc img:not([alt]), .hc img[alt=""]').count()).toBe(0);
 });
@@ -81,13 +81,24 @@ test('SEO metadata and JSON-LD', async ({ page }) => {
   expect(JSON.stringify(ld)).toContain('Person');
 });
 
-test('mentoring proof and content tabs work', async ({ page }) => {
+test('portfolio keeps experience, mentoring and speaking, and leaves the rest to other pages', async ({ page }) => {
+  const errors = [];
+  page.on('pageerror', e => errors.push(e.message));
   await page.goto('/portfolio/');
-  await expect(page.locator('.intro.proof')).toContainText('1,000+');
-  const tab = page.getByRole('tab', { name: /videos/i });
-  await tab.scrollIntoViewIfNeeded();
-  await tab.click();
-  await expect(tab).toHaveAttribute('aria-selected', 'true');
+  await expect(page.locator('main > section')).toHaveCount(5);
+  await expect(page.locator('#experience')).toContainText('AWS Solutions Architect');
+  await expect(page.locator('#also')).toBeVisible();
+  for (const h of await page.$$eval('a[href^="#"]', a => a.map(x => x.getAttribute('href')))) expect(await page.locator(h).count(), h).toBe(1);
+  expect(errors).toEqual([]);
+});
+
+test('homepage shows each talk once and search reaches the recap', async ({ page }) => {
+  await page.goto('/');
+  const recap = await page.locator('#talks-2026 .yr-title').allTextContents();
+  const cards = await page.locator('#talks .hc h3').allTextContents();
+  expect(cards.filter(t => recap.includes(t))).toEqual([]);
+  await page.locator('#q').fill('Orbit');
+  await expect(page.locator('#talks-2026 .yr-card:visible')).toHaveCount(1);
 });
 
 test('AWS showcase is reachable and separates merged contributions', async ({ page }) => {

@@ -51,11 +51,9 @@
     }
   ],
   "highlights": [
-    "AWS Golden Jacket",
+    "Ex-AWS GTM, 3.8 years as AWS Solutions Architect",
     "AWS Community Builder (AI)",
-    "AWS User Group Indore Co-lead",
-    "AWS Machine Learning Blog co-author",
-    "Ex-AWS Solutions Architect II & Technical Trainer"
+    "AWS User Group Indore Co-lead"
   ],
   "expertise": [
     {
@@ -79,25 +77,19 @@
       "period": "Jan 2026 – present",
       "role": "Senior Solutions Architect",
       "org": "GitLab",
-      "body": "Helps enterprise teams in India and ASEAN adopt DevSecOps: CI/CD, security scanning, compliance and GitOps. Brings agentic AI into the software lifecycle with GitLab Duo Agent Platform, including workshops with Amazon Bedrock. Spoke at AWS Summit Bengaluru and Mumbai 2026; two merge requests merged into GitLab itself."
+      "body": "Helps enterprise teams in India and ASEAN adopt DevSecOps and GitLab Duo Agent Platform, including workshops with Amazon Bedrock."
     },
     {
-      "period": "May 2024 – Jan 2026",
-      "role": "Solutions Architect II",
-      "org": "Amazon Web Services",
-      "body": "Designed cloud architectures with enterprise customers in financial services, healthcare and technology. Led Well-Architected reviews, migration assessments and AI/ML workload designs; ran Amazon Bedrock workshops and spoke at AWS Summit 2025."
-    },
-    {
-      "period": "Jul 2022 – May 2024",
-      "role": "Technical Trainer",
-      "org": "Amazon Web Services",
-      "body": "Taught architecture, security, machine learning and DevOps as a Champion Authorized Instructor for customer and partner teams. Spoke at AWS Community Days in Hyderabad, Vadodara and Mumbai."
+      "period": "Jul 2022 – Jan 2026",
+      "role": "AWS Solutions Architect",
+      "org": "Amazon Web Services (GTM)",
+      "body": "Designed cloud and AI/ML architectures with enterprise customers in financial services, healthcare and technology, led Well-Architected reviews and migration assessments, and taught customer and partner teams as a Champion Authorized Instructor."
     },
     {
       "period": "Feb 2021 – Jul 2022",
       "role": "Manager, Cloud Security Architect",
       "org": "KPMG India",
-      "body": "Led cloud security architecture and posture management for global enterprise clients: zero-trust, identity and compliance-automation programs across AWS, Azure and Google Cloud."
+      "body": "Led cloud security architecture for global enterprise clients: zero trust, identity and compliance automation across AWS, Azure and Google Cloud."
     }
   ],
   "education": "BTech, Information Technology, Gujarat University · Lean Six Sigma Green Belt",
@@ -111,8 +103,8 @@
       "body": "Developer, SysOps Administrator, Data Engineer, Machine Learning Engineer, AI Practitioner, Cloud Practitioner. Solutions Architect Professional and Associate held until February 2026"
     },
     {
-      "title": "Recognition & community",
-      "body": "AWS Golden Jacket holder, AWS Community Builder (AI), AWS User Group Indore Co-lead, AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"
+      "title": "Recognition",
+      "body": "AWS Golden Jacket holder, AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"
     },
     {
       "title": "Other credentials",
@@ -122,53 +114,33 @@
   "projects": [
     {
       "title": "AWS User Group Indore website",
-      "date": "2026",
       "label": "Web · AWS community",
       "url": "https://awsugindore.in",
-      "image": "/img/community/awsug-indore-website.jpg",
-      "imageAlt": "Exam prep guide series artwork from the AWS User Group Indore website",
-      "body": "The community site for AWS User Group Indore: event pages, the free seven-week SAA-C03 exam prep program and Meetup sign-up links. Built and maintained by me.",
-      "topics": "community certification"
+      "body": "The community site for AWS User Group Indore: event pages, the free seven-week SAA-C03 exam prep program and Meetup sign-up links. Built and maintained by me."
     },
     {
       "title": "AWS Solutions Architect learning path",
-      "date": "2026",
       "label": "CloudFormation · AWS CDK · Terraform",
       "url": "https://github.com/schinchli/How-to-Become-an-AWS-Solutions-Architect",
-      "image": "https://opengraph.githubassets.com/1/schinchli/How-to-Become-an-AWS-Solutions-Architect",
-      "imageAlt": "GitHub preview of the schinchli/How-to-Become-an-AWS-Solutions-Architect repository",
-      "body": "Four tested AWS labs paired with video sessions and handwritten notes, then generative and agentic AI. For the SAA-C03 exam, agentic AI architecture and AWS interview preparation.",
-      "topics": "certification architecture ai community"
+      "body": "Four tested AWS labs paired with video sessions and handwritten notes, then generative and agentic AI. For the SAA-C03 exam, agentic AI architecture and AWS interview preparation."
     },
     {
       "title": "AWS SOW Validator",
-      "date": "2026",
       "label": "Python · Amazon Bedrock AgentCore",
       "url": "/aws-sow-validator/",
-      "image": "https://opengraph.githubassets.com/1/schinchli/aws-sow-validator",
-      "imageAlt": "GitHub preview of the schinchli/aws-sow-validator repository",
-      "body": "A reference implementation for reviewing AWS scopes of work: a Bedrock model interprets the document, then versioned rules validate integrations, pricing and recommendations.",
-      "topics": "ai architecture"
+      "body": "A reference implementation for reviewing AWS scopes of work: a Bedrock model interprets the document, then versioned rules validate integrations, pricing and recommendations."
     },
     {
       "title": "Strands Calendar Agent",
-      "date": "2026",
       "label": "TypeScript · Strands Agents · SQLite",
       "url": "/calendar-agent/",
-      "image": "https://opengraph.githubassets.com/1/schinchli/strands-calendar-agent",
-      "imageAlt": "GitHub preview of the schinchli/strands-calendar-agent repository",
-      "body": "A reference agent with typed tools and SQLite. Calendar rules check conflicts in code before any write, and a delete runs only when the tool call carries an explicit confirmation flag.",
-      "topics": "ai architecture"
+      "body": "A reference agent with typed tools and SQLite. Calendar rules check conflicts in code before any write, and a delete runs only when the tool call carries an explicit confirmation flag."
     },
     {
       "title": "learnk8s: animated Kubernetes labs",
-      "date": "2026",
       "label": "Kubernetes · Amazon EKS",
       "url": "https://schinchli.github.io/learnk8s/",
-      "image": "https://opengraph.githubassets.com/1/schinchli/learnk8s",
-      "imageAlt": "GitHub preview of the schinchli/learnk8s repository",
-      "body": "Animated, narrated Kubernetes labs from core concepts to production SRE scenarios.",
-      "topics": "devsecops architecture"
+      "body": "Animated, narrated Kubernetes labs from core concepts to production SRE scenarios."
     }
   ],
   "videos": [

@@ -74,7 +74,7 @@
     const words = (input ? input.value : '').toLowerCase().trim().split(/\s+/).filter(Boolean);
     const filtering = Boolean(topic || words.length);
     let shown = 0;
-    document.querySelectorAll('.hc').forEach((card) => {
+    document.querySelectorAll('.hc, .yr-grid li').forEach((card) => {
       const topics = (card.dataset.topics || '').split(' ');
       const text = card.dataset.search || card.textContent.toLowerCase();
       const ok = (!topic || topics.includes(topic)) && words.every((w) => text.includes(w));

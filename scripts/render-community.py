@@ -82,7 +82,8 @@ def entry(record):
     if record.get('time'): when += ' · ' + esc(record['time'])
     where = esc(record.get('location') or record['host'])
     overview = f'<p class="contribution-summary"><span><strong>When</strong> {when}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>Where</strong> {where}</span> <span class="summary-separator" aria-hidden="true">·</span> <span><strong>How</strong> {role} — {esc(context)}</span></p>'
-    detail = f'<details class="contribution-detail"><summary>Know more</summary><div><p>{esc(record["body"])}</p>{facts}{learning}{mentions}</div></details>'
+    more = record['body'].removeprefix(context).strip()
+    detail = '' if not (more or facts or learning or mentions) else f'<details class="contribution-detail"><summary>Know more</summary><div>{f"<p>{esc(more)}</p>" if more else ""}{facts}{learning}{mentions}</div></details>'
     return f'''<article class="timeline-entry" data-ecosystems="{ecosystems}"><div class="entry-main"><span class="timeline-category">{esc(record['category'])}</span><h4>{title_html}</h4>{overview}<div class="links">{links}</div>{photos}{record.get('photo','')}{detail}</div></article>'''
 
 
@@ -117,7 +118,7 @@ counts = metrics(records)
 directory = '<details class="community-directory" id="community-sources"><summary>Explore the community event archives</summary><div class="community-source-grid">' + ''.join(f'<a href="{esc(c["archive"],quote=True)}"><strong>{esc(c["name"])}</strong><span>{esc(c["note"])}</span></a>' for c in data.get('communities',[])) + '</div></details>'
 tabs = [('speaking','Speaking & workshops','speaking-history'),('leadership','Indore co-lead','indore-leadership'),('code','Code contributions','code'),('resources','Articles & learning','learning-resources')]
 tablist = '<nav class="contribution-tabs" role="tablist" aria-label="Contribution categories">' + ''.join(f'<a href="#{pid}" role="tab" id="tab-{key}" aria-controls="{pid}" aria-selected="{str(key=="speaking").lower()}" tabindex="{0 if key=="speaking" else -1}">{esc(label)}<span>{sum(r["tab"]==key for r in records)}</span></a>' for key,label,pid in tabs) + '</nav>'
-panels = render_panel('speaking','Speaking & workshops','speaking-history','Talks, technical workshops, community hosting and teaching sessions, grouped by year and host. Browse the event cards by year and community. Choose Know more for my role, session topics, collaborators and recordings.')
+panels = render_panel('speaking','Speaking & workshops','speaking-history','Talks, technical workshops, community hosting and teaching sessions, grouped by year and host.')
 leadership = data['indoreLeadership']
 photo = leadership['photo']
 feature = f'''<div class="indore-lead-intro"><p>I co-lead AWS User Group Indore with Suyog Mittal, organizing practical AWS learning and the seven-week SAA-C03 study program.</p><div class="links"><a href="{esc(leadership['organizerSource'],quote=True)}">Meet the organizing team</a><a href="{esc(leadership['instagram'],quote=True)}">Instagram · @awsugindore</a><a href="https://www.youtube.com/playlist?list=PLMIo9wW6ySrA">Bootcamp recordings</a></div><p class="byline">As of {REVIEWED_LABEL}: 2 relaunch-day event listings and {counts['programWeeks']} bootcamp sessions, {counts['completedWeeks']} past and {counts['scheduledWeeks']} scheduled. The re:Invent 2026 re:Cap meetup is listed under Speaking &amp; workshops.</p></div>'''
@@ -169,6 +170,5 @@ page.write_text(link_sources(s))
 for filename in ('index.html','portfolio/index.html'):
     home = ROOT / filename
     text = home.read_text()
-    text = re.sub(r'<div class="proof-metrics">.*?</div>', lambda _: metric_cards(records, css='proof-metrics'), text, count=1, flags=re.S)
     home.write_text(link_sources(text))
 print(f'Rendered /community/: {len(records)} records ({aws_count} AWS) across 4 tabs; {len(speaking)} speaking records, {photo_count} photos, {mention_count} public mentions.')

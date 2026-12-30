@@ -1,35 +1,14 @@
 # Shashank Chinchli
-> Senior Solutions Architect in Bengaluru with 14+ years in AWS cloud architecture, generative AI and DevSecOps. Currently at GitLab; formerly Solutions Architect II at AWS, and KPMG. Enterprise cloud architecture, DevSecOps, cloud security and secure agentic AI. Based in Bengaluru, India; works with teams across India and ASEAN.
+> Senior Solutions Architect at GitLab in Bengaluru, India, with 14+ years in AWS cloud architecture, generative AI, cloud security and DevSecOps. Ex-AWS GTM, 3.8 years as an AWS Solutions Architect; earlier at KPMG India. Works with teams across India and ASEAN.
 
-- [Expertise](https://schinchli.github.io/#expertise): cloud platforms, enterprise DevSecOps and secure AI
-- [Experience](https://schinchli.github.io/#experience): GitLab, Amazon Web Services and KPMG India
-- [Articles and blog posts](https://schinchli.github.io/#articles): AWS Machine Learning Blog co-author, AWS Builder Center and this site's blog
-- [Talks and workshops](https://schinchli.github.io/#talks): AWS Summits, Community Days, user groups and webcasts
-- [Videos](https://schinchli.github.io/#videos): Mr Cloud Architect tutorials and talk recordings
-- [Open source and projects](https://schinchli.github.io/#open-source): AWS SOW Validator, Strands Calendar Agent, Strands Agents and GitLab contributions
-- [Community leadership](https://schinchli.github.io/#community): AWS User Group Indore Co-lead and the free SAA-C03 bootcamp
-- [Detailed experience and speaking](https://schinchli.github.io/portfolio/)
-- [Verified credentials and validity](https://www.credly.com/users/shashank-chinchli)
-- [LinkedIn](https://www.linkedin.com/in/shashankk/)
-- [YouTube: Mr Cloud Architect](https://www.youtube.com/@mr.cloudarchitect)
-- [Instagram: @mrcloudar](https://www.instagram.com/mrcloudar/)
-- [GitHub](https://github.com/schinchli)
-- [Mentoring](https://topmate.io/heyshashank/)
-
+- [Homepage](https://schinchli.github.io/): projects, experience, [talks](https://schinchli.github.io/#talks-2026), [articles](https://schinchli.github.io/#articles), [videos](https://schinchli.github.io/#videos), [open source](https://schinchli.github.io/#open-source) and [credentials](https://schinchli.github.io/#credentials)
+- [Portfolio](https://schinchli.github.io/portfolio/): detailed experience, mentoring and session formats
+- [Community and AWS contributions by year](https://schinchli.github.io/community/): AWS Community Builder (AI) and AWS User Group Indore Co-lead; talks, bootcamp, publications and merged pull requests
+- [Architecture blog](https://schinchli.github.io/blog/): original posts and links to published articles; [RSS](https://schinchli.github.io/blog/feed.xml)
 - [Architecture note: enforce calendar rules in code](https://schinchli.github.io/writing/reliable-ai-tools/): implementation, tradeoffs and validation for AI agent tools
-
-Credentials: 14x AWS Certified, GCP and Azure certifications, CCSP. See linked credential pages for validity.
-
-- [Free AWS learning paths](https://schinchli.github.io/portfolio/#learning): Mr Cloud Architect playlists for cloud fundamentals, networking, AI Practitioner and certification tips
 - [AWS Solutions Architect learning path](https://github.com/schinchli/How-to-Become-an-AWS-Solutions-Architect): open labs, videos and handwritten notes for the SAA-C03 exam, agentic AI architecture and AWS interviews; [write-up](https://schinchli.github.io/blog/aws-solutions-architect-learning-path/)
-- [AWS User Group Indore initiatives](https://schinchli.github.io/portfolio/#indore-initiatives): community relaunch and the free SAA-C03 bootcamp, 14 November 2026 to 2 January 2027
-- [Contribution directory](https://schinchli.github.io/portfolio/#contribution-directory): projects, articles, public GitHub PRs, GitLab contributions, talks and credentials; public PR status checked 28 November 2026
+- [About](https://schinchli.github.io/about/)
 
-- [AWS contributions by year](https://schinchli.github.io/community/): Shashank Chinchli — AWS Community Builder (AI), AWS User Group Indore Co-lead; chronological initiatives, teaching, publications, public open-source contributions and sessions
+Credentials: 14x AWS Certified, GCP and Azure certifications, CCSP. [Issuance and validity on Credly](https://www.credly.com/users/shashank-chinchli).
 
-Shashank is based in Bengaluru (Bangalore), India. His work includes solutions architecture, solutions engineering (SE), AWS and GenAI technical speaking, community emceeing and workshop facilitation.
-
-- [Detailed career, writing, videos, mentoring and credentials](https://schinchli.github.io/portfolio/): full evidence-backed contribution record
-
-- [Architecture blog](https://schinchli.github.io/blog/): original posts and links to published articles, searchable by topic; [RSS](https://schinchli.github.io/blog/feed.xml)
-- [About Shashank](https://schinchli.github.io/about/): Senior Solutions Architect in Bengaluru; career, specialisms and community work
+Elsewhere: [LinkedIn](https://www.linkedin.com/in/shashankk/), [GitHub](https://github.com/schinchli), [YouTube](https://www.youtube.com/@mr.cloudarchitect), [Instagram](https://www.instagram.com/mrcloudar/), [Mentoring](https://topmate.io/heyshashank/)
