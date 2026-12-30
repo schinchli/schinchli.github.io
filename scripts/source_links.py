@@ -51,7 +51,7 @@ class SourceLinks(HTMLParser):
             anchor = self.tags[self.anchors[-1]][1]
             # Card images (homepage .hc-media, blog .blog-media) open the same page as the card title;
             # the photo credit stays on the archive pages.
-            is_card = bool({'hc-media','blog-media'} & set((anchor.get('class') or '').split()))
+            is_card = bool({'hc-media','blog-media','yr-card'} & set((anchor.get('class') or '').split()))
             if source and not is_card: anchor['href'] = source
             if not is_card: anchor.setdefault('title','Open source in a new tab')
             anchor['target'] = '_blank'

@@ -166,6 +166,16 @@ article_cards = ''.join(card(
 talks = [r for r in records if r['tab'] == 'speaking' and 'SAA-C03' not in r['title'] and not r['readerLink']['url'].startswith('/portfolio/#also')]
 talks.sort(key=lambda r: r['date'], reverse=True)
 
+# In-person 2026 recap: past sessions with a venue, in date order
+PLACES = ['Bengaluru', 'Indore', 'Mumbai', 'Bhopal', 'CHARUSAT']
+recap = sorted((r for r in talks if r['date'].startswith('2026') and r['date'] <= TODAY and not r['location'].startswith('Online')), key=lambda r: r['date'])
+recap_place = {r['title']: next(p for p in PLACES if p in r['location']) for r in recap}
+recap_places = ''.join(f'<li><strong>{n}</strong> {p}</li>' for p in PLACES if (n := list(recap_place.values()).count(p)))
+recap_cards = ''.join(
+    f'<li><a class="yr-card" href="{e(r["readerLink"]["url"])}"><img src="{e(r["thumbnail"]["src"])}" alt="{e(r["thumbnail"]["alt"])}" width="480" height="270" loading="lazy" decoding="async">'
+    f'<span class="yr-meta"><time datetime="{e(r["date"])}">{nice_date(r["date"])}</time> · {recap_place[r["title"]]}</span>'
+    f'<strong class="yr-title">{e(r["title"])}</strong><span class="yr-event">{e(r["role"])} · {e(r["event"] if r["event"] != r["title"] else r["host"])}</span></a></li>' for r in recap)
+
 
 def record_card(r, cta=None, badge=None):
     thumb = r.get('thumbnail') or {}
@@ -563,6 +573,8 @@ html = f'''<!doctype html>
 <div class="filters" role="search"><label class="sr-only" for="q">Search all contributions</label><input id="q" type="search" placeholder="Search talks, articles, videos and code (e.g. Bedrock, security, Indore)" autocomplete="off">
 <div class="chips" role="group" aria-label="Filter by topic">{chips}</div><p id="filter-status" class="filter-status" role="status" aria-live="polite"></p></div>
 </div></section>
+
+<section id="talks-2026" class="sec alt" aria-labelledby="h-talks-2026"><div class="wrap"><p class="kicker">2026 recap</p><h2 id="h-talks-2026">2026 in person: {len(recap)} talks and workshops</h2><p class="sec-intro">Every session I presented, co-led or co-hosted on site this year, from April to December. Online sessions are not counted here.</p><ul class="yr-places" aria-label="Sessions by location">{recap_places}</ul><ol class="yr-grid">{recap_cards}</ol></div></section>
 
 {SECTIONS["talks"]}
 {SECTIONS["articles"]}

@@ -47,6 +47,19 @@ test('topic chips and search filter the contributions', async ({ page }) => {
   expect(await page.locator('.hc:visible').count()).toBeGreaterThan(0);
 });
 
+test('2026 recap lists only in-person talks', async ({ page }) => {
+  const records = require('../data/aws-contributions.json').records.filter(r => r.tab === 'speaking' && r.date.startsWith('2026') && !r.location.startsWith('Online'));
+  await page.goto('/');
+  await expect(page.locator('#talks-2026 .yr-card')).toHaveCount(records.length);
+  await expect(page.locator('#h-talks-2026')).toContainText(String(records.length));
+  await expect(page.locator('#talks-2026 .yr-grid')).not.toContainText(/SAA-C03|Online/);
+  for (const img of await page.locator('#talks-2026 img').all()) {
+    await img.scrollIntoViewIfNeeded();
+    await expect(img).toHaveJSProperty('complete', true);
+    expect(await img.evaluate(i => i.naturalWidth)).toBeGreaterThan(0);
+  }
+});
+
 test('no horizontal overflow', async ({ page }) => {
   await page.goto('/');
   const over = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth);
