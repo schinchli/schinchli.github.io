@@ -482,7 +482,7 @@ def sha(s: str) -> str:
 
 img_src = ' '.join(["'self'", 'data:', *sorted(image_hosts)])
 csp = (f"default-src 'self'; script-src 'self' {sha(INLINE_JS)}; style-src 'self' {sha(NOSCRIPT_CSS)}; font-src 'self'; "
-       f"img-src {img_src}; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'")
+       f"img-src {img_src}; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'none'")
 
 def asset_version(path: str) -> str:
     return hashlib.sha256((ROOT / path).read_bytes()).hexdigest()[:8]

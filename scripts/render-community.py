@@ -16,6 +16,23 @@ priority = ['AWS User Group Indore', 'AWS User Group Bengaluru', 'AWS User Group
 hosts = sorted({r['host'] for r in records}, key=lambda h: (priority.index(h) if h in priority else len(priority), h))
 years = sorted({r['date'][:4] for r in records}, reverse=True)
 
+def dims(src):
+    """width/height attributes for a local WebP, so the layout does not shift while it loads."""
+    path = ROOT / src.lstrip('/')
+    if not src.startswith('/') or path.suffix != '.webp' or not path.exists():
+        return ''
+    b = path.read_bytes()[:40]
+    kind = b[12:16]
+    if kind == b'VP8X':
+        w, h = 1 + int.from_bytes(b[24:27], 'little'), 1 + int.from_bytes(b[27:30], 'little')
+    elif kind == b'VP8L':
+        n = int.from_bytes(b[21:25], 'little'); w, h = 1 + (n & 0x3FFF), 1 + ((n >> 14) & 0x3FFF)
+    elif kind == b'VP8 ':
+        w, h = int.from_bytes(b[26:28], 'little') & 0x3FFF, int.from_bytes(b[28:30], 'little') & 0x3FFF
+    else:
+        return ''
+    return f' width="{w}" height="{h}"'
+
 def date_label(date):
     if len(date) == 4:
         return date + ' · exact date not recorded'
@@ -37,7 +54,7 @@ def entry(record):
     facts = '<dl class="event-facts">' + ''.join(f'<div><dt>{esc(label)}</dt><dd>{esc(value)}</dd></div>' for label, value in fields if value) + '</dl>' if record.get('event') else ''
     learning = ''.join('<div class="session-learning"><h5>'+esc(label)+'</h5><ul>'+''.join('<li>'+esc(v)+'</li>' for v in record.get(key,[]))+'</ul></div>' for key,label in [('concepts','Concepts presented'),('demonstrations','Walkthroughs & scenarios')] if record.get(key))
     if learning: learning += '<p class="byline">'+esc(record['contentEvidence'])+'</p>'
-    photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["src"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in record.get('photos', [])) + '</div>' if record.get('photos') else ''
+    photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["src"],quote=True)}"><img src="{esc(p["src"],quote=True)}"{dims(p["src"])} loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in record.get('photos', [])) + '</div>' if record.get('photos') else ''
     mentions = '<details class="session-evidence"><summary>Mentions &amp; community feedback</summary><ul>' + ''.join(f'<li><span class="evidence-kind">{esc(m["kind"])}</span><a href="{esc(m["url"],quote=True)}">{esc(m["author"])}</a><p>{esc(m["body"])}</p></li>' for m in record.get('mentions',[])) + '</ul></details>' if record.get('mentions') else ''
     if record['tab'] in ('speaking','leadership'):
         event_photos = record.get('photos', [])
@@ -47,8 +64,8 @@ def entry(record):
         media = ''
         if thumbnail:
             first = thumbnail
-            media = f'''<div class="col-md-3 event-card-media"><figure><a href="{esc(first['source'],quote=True)}" title="Open the linked event or recording in a new tab"><img src="{esc(first['src'],quote=True)}" alt="{esc(first['alt'],quote=True)}" loading="lazy" decoding="async"></a><figcaption>{esc(first['caption'])} · <a href="{esc(first['source'],quote=True)}">Source</a></figcaption></figure></div>'''
-        additional_photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["source"],quote=True)}"><img src="{esc(p["src"],quote=True)}" loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in [photo for photo in event_photos if photo['src'] != thumbnail['src']]) + '</div>' if any(photo['src'] != thumbnail['src'] for photo in event_photos) else ''
+            media = f'''<div class="col-md-3 event-card-media"><figure><a href="{esc(first['source'],quote=True)}" title="Open the linked event or recording in a new tab"><img src="{esc(first['src'],quote=True)}"{dims(first['src'])} alt="{esc(first['alt'],quote=True)}" loading="lazy" decoding="async"></a><figcaption>{esc(first['caption'])} · <a href="{esc(first['source'],quote=True)}">Source</a></figcaption></figure></div>'''
+        additional_photos = '<div class="event-gallery">' + ''.join(f'<figure><a href="{esc(p["source"],quote=True)}"><img src="{esc(p["src"],quote=True)}"{dims(p["src"])} loading="lazy" decoding="async" alt="{esc(p["alt"],quote=True)}"></a><figcaption>{esc(p["caption"])} · <a href="{esc(p["source"],quote=True)}">Source</a></figcaption></figure>' for p in [photo for photo in event_photos if photo['src'] != thumbnail['src']]) + '</div>' if any(photo['src'] != thumbnail['src'] for photo in event_photos) else ''
         when = f'<time datetime="{record["date"]}">{date_label(record["date"])}</time>'
         if record.get('time'): when += ' · ' + esc(record['time'])
         where = esc(record.get('location') or record['host'])
