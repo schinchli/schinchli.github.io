@@ -1,6 +1,10 @@
 const tabs = Array.from(document.querySelectorAll('[role="tab"]'));
 const panels = Array.from(document.querySelectorAll('.archive-panel'));
 
+const scopeButtons = Array.from(document.querySelectorAll('[data-scope]'));
+let awsOnly = new URLSearchParams(location.search).get('view') === 'aws';
+const inScope = entry => !awsOnly || entry.dataset.ecosystems.split(' ').includes('aws');
+
 function filterPanel(panel, expandMatches = false) {
   const host = panel.querySelector('[data-host-filter]').value;
   const yearFilter = panel.querySelector('[data-year-filter]').value;
@@ -13,7 +17,8 @@ function filterPanel(panel, expandMatches = false) {
       let groupCount = 0;
       group.querySelectorAll('.timeline-entry').forEach(entry => {
         const text = entry.textContent.toLocaleLowerCase();
-        const matches = (!host || group.dataset.host === host)
+        const matches = inScope(entry)
+          && (!host || group.dataset.host === host)
           && (!yearFilter || year.dataset.year === yearFilter)
           && terms.every(term => text.includes(term));
         entry.hidden = !matches;
@@ -27,13 +32,21 @@ function filterPanel(panel, expandMatches = false) {
     if (expandMatches && count) year.open = true;
     total += count;
   });
-  panel.querySelector('.archive-count').textContent = `${total} ${total === 1 ? 'contribution' : 'contributions'}${host ? ` · ${host}` : ''}${yearFilter ? ` · ${yearFilter}` : ''}`;
+  panel.querySelector('.archive-count').textContent = `${total} ${total === 1 ? 'contribution' : 'contributions'}${awsOnly ? ' · AWS only' : ''}${host ? ` · ${host}` : ''}${yearFilter ? ` · ${yearFilter}` : ''}`;
   panel.querySelector('.archive-empty').hidden = total !== 0;
 }
 
 function clearFilters(panel) {
   panel.querySelectorAll('[data-host-filter], [data-year-filter], [data-archive-search]').forEach(input => { input.value = ''; });
   filterPanel(panel, true);
+}
+
+function applyScope() {
+  scopeButtons.forEach(button => button.setAttribute('aria-pressed', String((button.dataset.scope === 'aws') === awsOnly)));
+  panels.forEach(panel => {
+    filterPanel(panel);
+    document.querySelector(`#${panel.getAttribute('aria-labelledby')} span`).textContent = Array.from(panel.querySelectorAll('.timeline-entry')).filter(inScope).length;
+  });
 }
 
 function activatePanel(id, focusTab = false) {
@@ -95,5 +108,14 @@ panels.forEach(panel => {
   panel.querySelector('[data-archive-search]').addEventListener('input', () => filterPanel(panel, true));
   panel.querySelector('[data-reset-filters]').addEventListener('click', () => clearFilters(panel));
 });
+scopeButtons.forEach(button => button.addEventListener('click', () => {
+  awsOnly = button.dataset.scope === 'aws';
+  const url = new URL(location.href);
+  if (awsOnly) url.searchParams.set('view', 'aws');
+  else url.searchParams.delete('view');
+  history.replaceState(null, '', url);
+  applyScope();
+}));
+if (awsOnly) applyScope();
 openHash();
 addEventListener('hashchange', openHash);

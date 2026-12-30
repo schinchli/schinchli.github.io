@@ -54,7 +54,7 @@ test('no horizontal overflow', async ({ page }) => {
 });
 
 test('Jeff Barr photo links to Instagram post', async ({ page }) => {
-  await page.goto('/aws-community/');
+  await page.goto('/community/');
   await expect(page.locator('a[href="https://www.instagram.com/p/DcFel3WNhsY/"]').first()).toBeAttached();
 });
 
@@ -79,19 +79,43 @@ test('mentoring proof and content tabs work', async ({ page }) => {
 
 test('AWS showcase is reachable and separates merged contributions', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('footer a[href="/aws-community/"]')).toBeAttached();
-  await page.goto('/aws-community/');
-  await expect(page.locator('h1')).toContainText('Year by year');
+  await expect(page.locator('footer a[href="/community/?view=aws"]')).toBeAttached();
+  await page.goto('/community/');
+  await expect(page.locator('h1')).toContainText('Community by community');
   await page.getByRole('tab', { name: /Code contributions/ }).click();
   await expect(page.locator('#code')).toBeVisible();
   await expect(page.locator('#speaking-history')).toBeHidden();
   await expect(page.locator('#year-2026')).toContainText('SAA-C03');
-  await expect(page.locator('.status.merged')).toHaveCount(5);
-  await expect(page.locator('.status.open')).toHaveCount(8);
+  await expect(page.locator('.status.merged')).toHaveCount(7);
+  await expect(page.locator('.status.open')).toHaveCount(0);
   await page.getByRole('tab', { name: /Speaking & workshops/ }).click();
   await page.locator('#host-filter').selectOption('AWS User Group Indore');
-  await expect(page.locator('.host-group:visible .timeline-entry')).toHaveCount(3);
+  await expect(page.locator('.host-group:visible .timeline-entry')).toHaveCount(5);
   await expect(page.locator('#speaking-history').getByRole('status')).toContainText('AWS User Group Indore');
+});
+
+test('AWS only filter hides other ecosystems and the old AWS address leads to it', async ({ page }) => {
+  await page.goto('/community/');
+  const other = page.locator('.timeline-entry:not([data-ecosystems~="aws"])');
+  const aws = page.getByRole('button', { name: /AWS only/ });
+  const total = Number(await page.locator('#tab-speaking span').textContent());
+  await expect(other).toHaveCount(1);
+  await expect(other).toBeVisible();
+  await aws.click();
+  await expect(aws).toHaveAttribute('aria-pressed', 'true');
+  await expect(page).toHaveURL(/\?view=aws$/);
+  await expect(other).toBeHidden();
+  await expect(page.locator('#tab-speaking span')).toHaveText(String(total - 1));
+  await page.locator('#speaking-history [data-reset-filters]').click();
+  await expect(other).toBeHidden();
+  await page.getByRole('button', { name: /All activities/ }).click();
+  await expect(other).toBeVisible();
+  await expect(page).toHaveURL(/\/community\/$/);
+  await page.goto('/aws-community/#code');
+  await expect(page).toHaveURL(/\/community\/\?view=aws#code$/);
+  await expect(page.locator('#code')).toBeVisible();
+  await expect(aws).toHaveAttribute('aria-pressed', 'true');
+  await expect(page.locator('link[rel=canonical]')).toHaveAttribute('href', 'https://schinchli.github.io/community/');
 });
 
 test('blog search, topics and original articles work', async ({ page }) => {

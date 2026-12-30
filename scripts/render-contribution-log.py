@@ -129,7 +129,7 @@ html = f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="/vendor/bootstrap.min.css"><link rel="stylesheet" href="/css/site.css"><link rel="stylesheet" href="/css/content.css"><link rel="stylesheet" href="/css/hallmark.css"><link rel="stylesheet" href="/css/contribution-log.css">
 </head><body class="content-page contribution-log"><a class="skip" href="#main">Skip to content</a>
-<nav class="content-nav" aria-label="Primary"><div class="container"><a class="content-brand" href="/">Shashank Chinchli</a><div><a href="/aws-community/">AWS contributions</a><a href="/blog/">Blog</a></div></div></nav>
+<nav class="content-nav" aria-label="Primary"><div class="container"><a class="content-brand" href="/">Shashank Chinchli</a><div><a href="/community/?view=aws">AWS contributions</a><a href="/blog/">Blog</a></div></div></nav>
 <main id="main"><header class="content-hero"><div class="container"><h1>AWS Community Builder contributions</h1><p class="log-lede">Talks, workshops, community organizing, open-source code and writing as an AWS Community Builder (AI) and AWS User Group Indore co-lead, with banners and session hours.</p>
 <p class="post-meta">Unlisted page: not linked from the site, kept out of search and the sitemap. Built {TODAY.strftime('%-d %b %Y')}.</p>
 <dl class="log-stats"><div><dt>Hours delivered</dt><dd>{delivered_h:g} h</dd><span>{len(delivered)} timed sessions</span></div>

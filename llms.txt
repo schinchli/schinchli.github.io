@@ -24,7 +24,7 @@ Credentials: 14x AWS Certified, GCP and Azure certifications, CCSP. See linked c
 - [AWS User Group Indore initiatives](https://schinchli.github.io/portfolio/#indore-initiatives): community relaunch and the free SAA-C03 bootcamp, 14 November 2026 to 2 January 2027
 - [Contribution directory](https://schinchli.github.io/portfolio/#contribution-directory): projects, articles, public GitHub PRs, GitLab contributions, talks and credentials; public PR status checked 28 November 2026
 
-- [AWS contributions by year](https://schinchli.github.io/aws-community/): Shashank Chinchli — AWS Community Builder (AI), AWS User Group Indore Co-lead; chronological initiatives, teaching, publications, public open-source contributions and sessions
+- [AWS contributions by year](https://schinchli.github.io/community/): Shashank Chinchli — AWS Community Builder (AI), AWS User Group Indore Co-lead; chronological initiatives, teaching, publications, public open-source contributions and sessions
 
 Shashank is based in Bengaluru (Bangalore), India. His work includes solutions architecture, solutions engineering (SE), AWS and GenAI technical speaking, community emceeing and workshop facilitation.
 

@@ -59,7 +59,7 @@ Contribution entries use one short when/where/how overview, with longer facts an
 
 Speaking and Indore leadership use Bootstrap event cards. Keep a short, source-grounded `intro` and a `readerLink` with a useful label. The first credited photograph appears on the left; additional photographs, full metadata and concepts stay under Know more. Entries without verified photos use the full text column. Do not imply a recording exists when linking to an event page.
 
-The community generator builds two static archives: `/aws-community/` includes only records with `aws` in `ecosystems`; `/community/` includes every documented DevRel contribution. Explicit tagging keeps third-party hosts with AWS-focused sessions in the AWS view while excluding unrelated talks. Every event needs a `thumbnail` with a source, alt text, caption and kind. Prefer credited event photos, official event artwork and recording thumbnails; generated session overview artwork must be labeled as such.
+The community generator builds one archive, `/community/`, with every documented contribution. Its “AWS only” filter (`/community/?view=aws`) shows records with `aws` in `ecosystems`, so tag every record. `/aws-community/` is a hand-written redirect to that view; keep it so old links work. Every event needs a `thumbnail` with a source, alt text, caption and kind. Prefer credited event photos, official event artwork and recording thumbnails; generated session overview artwork must be labeled as such.
 
 ## Public output metrics and architecture case studies
 

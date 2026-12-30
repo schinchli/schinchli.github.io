@@ -28,7 +28,7 @@ I write about architectural decisions and implementations, contribute to open-so
 
 I’m an AWS Community Builder in AI and AWS User Group Indore Co-lead. My contributions include community organizing, the free SAA-C03 bootcamp, hands-on workshops and university mentoring.
 
-[Browse my AWS contributions by year and community](/aws-community/)
+[Browse my AWS contributions by year and community](/community/?view=aws)
 
 My AWS learning includes certifications and the Golden Jacket recognition. [Credly](https://www.credly.com/users/shashank-chinchli/badges) records the issuance and current validity of individual credentials.
 
@@ -40,4 +40,4 @@ Views expressed on this website are my own.
 
 ## Public contribution record
 
-Explore [technical sessions, published writing and upstream work](/community/), or the focused [AWS contribution archive](/aws-community/). The yearly breakdown distinguishes completed work, scheduled sessions and merged or open code proposals.
+Explore [technical sessions, published writing and upstream work](/community/), or the focused [AWS contribution archive](/community/?view=aws). The yearly breakdown distinguishes completed work, scheduled sessions and merged or open code proposals.
