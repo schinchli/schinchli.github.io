@@ -19,7 +19,7 @@ test('page loads clean with key content', async ({ page }) => {
 test('every contribution card shows its image on the left of the title', async ({ page }) => {
   await page.goto('/');
   const cards = page.locator('.hc:visible');
-  expect(await cards.count()).toBeGreaterThan(20);
+  expect(await cards.count()).toBeGreaterThan(10);
   const [img, title] = await Promise.all([cards.first().locator('img').first().boundingBox(), cards.first().locator('h3').boundingBox()]);
   expect(img.x).toBeLessThan(title.x);
   expect(await page.locator('.hc img:not([alt]), .hc img[alt=""]').count()).toBe(0);
@@ -168,7 +168,7 @@ test('static files and internal links resolve', async ({ page, request }) => {
 
 test('hero shows the Golden Jacket persona, AWS badges and no résumé', async ({ page }) => {
   await page.goto('/');
-  await expect(page.locator('.hero .lede')).toContainText('AWS Golden Jacket · 14 AWS Certifications');
+  await expect(page.locator('.hero .lede')).toContainText('AWS Golden Jacket');
   await expect(page.locator('#h-credentials')).toHaveText('14 AWS certifications earned · AWS Golden Jacket holder');
   await expect(page.locator('.cert-wall img')).toHaveCount(14);
   await expect(page.locator('#follow a[rel~="me"]')).toHaveCount(8);
@@ -204,4 +204,11 @@ test('every page has one h1, no skipped heading level, described images and no e
     expect(await page.$$eval('img', a => a.filter(i => !i.alt.trim()).map(i => i.src)), path).toEqual([]);
     expect(await page.evaluate(() => document.title + document.body.textContent), path).not.toContain('\u2014');
   }
+});
+
+test('recognition explains and links each AWS program, and the page ends with one ask', async ({ page }) => {
+  await page.goto('/');
+  await expect(page.locator('#recognition h3 a')).toHaveCount(3);
+  for (const u of ['https://builder.aws.com/community/community-builders', 'https://builder.aws.com/community/user-groups']) await expect(page.locator(`#recognition h3 a[href="${u}"]`)).toHaveCount(1);
+  await expect(page.locator('#contact .btn')).toHaveCount(1);
 });

@@ -95,12 +95,8 @@
       "body": "Developer, SysOps Administrator, Data Engineer, Machine Learning Engineer, AI Practitioner, Cloud Practitioner. Solutions Architect Professional and Associate held until February 2026"
     },
     {
-      "title": "Recognition",
-      "body": "AWS Community Builder (AI), AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"
-    },
-    {
       "title": "Other credentials",
-      "body": "Google Cloud Generative AI Leader and Cloud Digital Leader, CCSP, CCSK v4, Microsoft Certified Trainer alumni"
+      "body": "Google Cloud Generative AI Leader and Cloud Digital Leader, CCSP, CCSK v4, Microsoft Certified Trainer alumni, AWS Cloud Clubs Certified Instructor, Well-Architected Proficient"
     }
   ],
   "projects": [
@@ -264,6 +260,35 @@
       "repo": "gitlab-org/gitlab",
       "url": "https://gitlab.com/gitlab-org/gitlab/-/merge_requests/230199",
       "body": "Clearer onboarding documentation for the GitLab Compliance Center."
+    }
+  ],
+  "recognition": [
+    {
+      "title": "AWS Golden Jacket",
+      "url": "https://aws.amazon.com/blogs/training-and-certification/navigate-your-aws-certification-journey-like-an-aws-pro/",
+      "what": "Recognition for holding all active AWS certifications.",
+      "means": "I can weigh networking, security, data and AI trade-offs in one conversation.",
+      "image": "/img/with-jeff-barr.jpg",
+      "alt": "Shashank Chinchli wearing his AWS Golden Jacket with Jeff Barr",
+      "source": "https://www.instagram.com/p/DcFel3WNhsY/"
+    },
+    {
+      "title": "AWS Community Builder (AI)",
+      "url": "https://builder.aws.com/community/community-builders",
+      "what": "An AWS program with limited places each year for people who share technical knowledge.",
+      "means": "What I learn about AI on AWS becomes public labs, talks and guides you can use.",
+      "image": "/img/community/aws-summit-bengaluru-ai-architect-2026.webp",
+      "alt": "Shashank Chinchli presenting on AI agents for AWS architecture at AWS Summit Bengaluru 2026",
+      "source": "/community/#speaking-history"
+    },
+    {
+      "title": "AWS User Group Co-lead",
+      "url": "https://builder.aws.com/community/user-groups",
+      "what": "Volunteers who run community-led AWS groups in their own city.",
+      "means": "I help engineers in Indore learn together, free of charge.",
+      "image": "/img/community/indore-relaunch-group-2026.webp",
+      "alt": "AWS User Group Indore members at the May 2026 relaunch, co-led by Shashank Chinchli",
+      "source": "#community"
     }
   ]
 }

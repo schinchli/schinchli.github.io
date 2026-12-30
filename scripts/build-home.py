@@ -212,7 +212,7 @@ for v in sorted(home['videos'], key=lambda v: v['date'], reverse=True):
 
 def vpanel(pid, label, cards, shown):
     return (f'<div class="vpanel" id="vp-{pid}" role="tabpanel" aria-labelledby="vt-{pid}"{"" if shown else " hidden"}>'
-            f'<h3 class="vpanel-h">{label}</h3><div class="hc-grid" data-limit="6">{cards}</div>'
+            f'<h3 class="vpanel-h">{label}</h3><div class="hc-grid" data-limit="3">{cards}</div>'
             f'<button type="button" class="show-more" hidden>Show all</button>'
             f'<p class="empty" hidden>Nothing here matches that filter.</p></div>')
 video_cards = ''
@@ -288,13 +288,15 @@ proof = [('14+', 'Years Experience', 'experience'),
 proof_html = ''.join(f'<div><dt>{e(n)}</dt><dd><a href="#{i}">{e(t)}</a></dd></div>' for n, t, i in proof)
 expertise = ''.join(f'<article class="xp"><h3>{e(x["title"])}</h3><p>{e(x["body"])}</p></article>' for x in home['expertise'])
 timeline = ''.join(f'<li><p class="tl-when">{e(x["period"])}</p><h3>{e(x["role"])}, <span>{e(x["org"])}</span></h3><p>{e(x["body"])}</p></li>' for x in home['experience'])
+recognition = ''.join(f'<article class="xp"><a href="{e(x["source"])}" tabindex="-1" aria-hidden="true"><img src="{e(x["image"])}" alt="{e(x["alt"])}" width="480" height="270" loading="lazy" decoding="async"></a>'
+                      f'<h3><a href="{e(x["url"])}">{e(x["title"])}</a></h3><p>{e(x["what"])}</p><p><strong>For you:</strong> {e(x["means"])}</p></article>' for x in home['recognition'])
 creds = ''.join(f'<article class="cred"><h3>{e(c["title"])}</h3><p>{e(c["body"])}</p></article>' for c in home['credentials'])
 playlists = ''.join(f'<a class="pill" href="{e(p["url"])}">{e(p["title"])}</a>' for p in home['playlists'])
 insta = next(s for s in home['social'] if s['icon'] == 'instagram')
 yt = next(s for s in home['social'] if s['icon'] == 'youtube')
 
 
-def section(sid, eyebrow, title, intro, cards, more=None, limit=6, alt=False, extra='', panels=''):
+def section(sid, eyebrow, title, intro, cards, more=None, limit=3, alt=False, extra='', panels=''):
     more_html = f'<p class="sec-more"><a href="{e(more[0])}">{e(more[1])} <span aria-hidden="true">↗</span></a></p>' if more else ''
     return (f'<section id="{sid}" class="sec{" alt" if alt else ""}" aria-labelledby="h-{sid}"><div class="wrap">'
             f'{"<span id=\"articles\"></span>" if sid == "writing" else ""}<p class="kicker">{e(eyebrow.title() if eyebrow.isupper() else eyebrow)}</p><h2 id="h-{sid}">{title}</h2>'
@@ -307,19 +309,19 @@ def section(sid, eyebrow, title, intro, cards, more=None, limit=6, alt=False, ex
 SECTIONS = {
     'articles': section('writing', 'Writing', 'Guides on architecture, security and certification',
             '',
-            article_cards, more=('/blog/', 'Browse the full blog'), limit=6, alt=True),
+            article_cards, more=('/blog/', 'Browse the full blog'), limit=3, alt=True),
     'talks': section('talks', 'Speaking archive', 'Earlier and online sessions',
             '',
-            talk_cards, more=('/community/#speaker', 'Full speaking archive with sources'), limit=6),
+            talk_cards, more=('/community/#speaker', 'Full speaking archive with sources'), limit=3),
     'videos': section('videos', 'Teaching', 'AWS architecture, explained on video',
             f'Free AWS tutorials on <a href="{e(yt["url"])}">Mr Cloud Architect ({e(yt["handle"])})</a>, event recordings, and reels on <a href="{e(insta["url"])}">Instagram ({e(insta["handle"])})</a>.',
-            video_cards, limit=6, panels=video_panels, alt=True, extra=f'<div class="pills" aria-label="YouTube playlists"><span>Playlists:</span>{playlists}</div>'),
+            video_cards, limit=3, panels=video_panels, alt=True, extra=f'<div class="pills" aria-label="YouTube playlists"><span>Playlists:</span>{playlists}</div>'),
     'open-source': section('open-source', 'Open source', 'Upstream fixes, accepted by maintainers',
             '',
-            code_cards, more=('https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aschinchli', 'All merged pull requests on GitHub'), limit=6),
+            code_cards, more=('https://github.com/pulls?q=is%3Apr+is%3Apublic+is%3Amerged+author%3Aschinchli', 'All merged pull requests on GitHub'), limit=3),
     'community': section('community', 'Community leadership', 'Leading AWS User Group Indore',
             'I co-lead the group, which we relaunched in May 2026. Our free seven-week SAA-C03 bootcamp runs on Saturdays, 14 November 2026 to 2 January 2027.',
-            community_cards, more=('https://www.awsugindore.in/', 'Visit AWS User Group Indore'), limit=6, alt=True,
+            community_cards, more=('https://www.awsugindore.in/', 'Visit AWS User Group Indore'), limit=3, alt=True,
             extra=f'<div class="pills" aria-label="Bootcamp sessions"><span>Bootcamp:</span>{week_pills}</div>'),
 }
 
@@ -531,13 +533,15 @@ html = f'''<!doctype html>
 <p class="hero-name">Shashank Chinchli</p>
 <p class="hero-title">Senior Solutions Architect · GitLab · Ex-AWS</p>
 <h1 id="h-name">Turning cloud, security and generative AI strategy into production architecture.</h1>
-<p class="lede">{proof[0][0]} years advising enterprise leaders across India &amp; ASEAN. AWS Golden Jacket · {len(AWS_CERTS)} AWS Certifications · AI Community Builder.</p>
+<p class="lede">I earned the <a href="#recognition">AWS Golden Jacket</a>, recognition for holding all active AWS certifications. I use that breadth to advise enterprises across India &amp; ASEAN.</p>
 <div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Connect on LinkedIn</a><a class="btn ghost" href="#built">See My Work</a><a class="btn ghost" href="{e(yt["url"])}">Watch on YouTube</a></div>
 </div>
 <figure class="portrait"><img src="/img/shashank-chinchli.jpg" width="512" height="512" fetchpriority="high" alt="Portrait of Shashank Chinchli, Senior Solutions Architect at GitLab, Bengaluru, India"></figure>
 </div>
 <div class="wrap"><dl class="proof" aria-label="At a glance">{proof_html}</dl></div>
 </section>
+
+<section id="recognition" class="sec alt" aria-labelledby="h-recognition"><div class="wrap"><p class="kicker">Recognition</p><h2 id="h-recognition">What my AWS recognition means for you</h2><div class="xp-grid recog">{recognition}</div></div></section>
 
 {built_html}
 
@@ -562,9 +566,9 @@ html = f'''<!doctype html>
 
 {SECTIONS["videos"]}
 
-<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><p class="kicker">Contact</p><h2 id="h-contact">Let's connect.</h2><p class="sec-intro">Architecture reviews, speaking or senior SA roles: message me on LinkedIn. AWS certifications and career mentorship: book a 1:1 on Topmate.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message on LinkedIn</a><a class="btn ghost" href="https://topmate.io/heyshashank/">Book mentoring</a><a class="btn ghost" href="/about/">About me</a></div></div></section>
+<section id="contact" class="sec contact" aria-labelledby="h-contact"><div class="wrap"><p class="kicker">Contact</p><h2 id="h-contact">Let's connect.</h2><p class="sec-intro">Have an architecture to review, a talk to plan or a role to discuss? Send me one line on LinkedIn.</p><div class="cta-row"><a class="btn" href="https://www.linkedin.com/in/shashankk/">Message me on LinkedIn</a></div></div></section>
 </main>
-<footer class="foot"><div class="wrap"><p id="follow" class="foot-follow"><span>Follow on socials</span>{follow_links}</p></div><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli. Views are my own and not of my employer. Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/community/?view=aws">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
+<footer class="foot"><div class="wrap"><p id="follow" class="foot-follow"><span>Follow on socials</span>{follow_links}</p></div><div class="wrap foot-in"><span>© {TODAY[:4]} Shashank Chinchli. Views are my own and not of my employer. Updated {nice_date(home["updated"])}</span><span class="foot-links"><a href="/about/">About</a><a href="/blog/">Blog</a><a href="/portfolio/">Full portfolio</a><a href="/community/">Community archive</a><a href="/community/?view=aws">AWS contributions</a><a href="{e(yt["url"])}">YouTube</a><a href="{e(insta["url"])}">Instagram</a><a href="/blog/feed.xml">RSS</a></span></div></footer>
 <script src="/js/home.js?v={asset_version('js/home.js')}" defer></script>
 </body>
 </html>

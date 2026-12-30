@@ -85,6 +85,12 @@ h3{letter-spacing:-.01em;line-height:1.25}
 .xp-grid{gap:18px}
 .xp,.cred{padding:var(--card-p);border-radius:var(--card-r)}
 @media (min-width:861px){.xp-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.recog{margin-top:1.8rem}
+.recog img{width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;object-position:50% 22%;border-radius:10px;margin-bottom:1rem}
+.recog h3 a{color:var(--text);text-decoration-color:var(--gold);text-underline-offset:4px}
+.recog h3 a:hover{color:var(--accent-h)}
+.recog strong{color:var(--text)}
+.lede a{color:var(--text);font-weight:600;text-decoration-color:var(--gold);text-underline-offset:4px}
 .xp h3,.cred h3{font-family:var(--display);font-weight:500;font-size:1.25rem}
 .timeline{margin-top:2rem;padding-left:28px;border-left:1px solid var(--hair);gap:34px}
 .timeline li::before{left:-35px;width:13px;height:13px;border:2px solid var(--gold);background:var(--bg)}
