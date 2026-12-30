@@ -1,6 +1,6 @@
 ---
 title: AWS SOW Validator — AI-Assisted Architecture Reviews
-description: Shashank Chinchli’s AWS SOW Validator uses an Amazon Bedrock model to interpret scope documents and deterministic Python rules to validate architecture and pricing.
+description: Shashank Chinchli’s AWS SOW Validator uses an Amazon Bedrock model to read scope documents and deterministic Python rules to check architecture and pricing.
 date: 2026-11-29
 slug: aws-sow-validator
 ---
